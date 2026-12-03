@@ -2,7 +2,7 @@ import { useState, useEffect, useMemo, useRef } from "react";
 import { collection, getDocs, doc, updateDoc, arrayUnion, deleteField, Timestamp, runTransaction, writeBatch } from "firebase/firestore";
 import { db } from "../firebase";
 import AdminOverview from "./AdminOverview";
-import { SUBJECT_LABELS, PAYMENT_METHODS, PROMO_PLAN, PLANS, LEGACY_PROMO_ID, getPlanById } from "../payments";
+import { SUBJECT_LABELS, PAYMENT_METHODS, PROMO_PLAN, PLANS, ALL_PLANS, LEGACY_PROMO_ID, getPlanById } from "../payments";
 import {
   TRIAL_DAYS, DAY_MS, serverNow, getTrialInfo, getAppAccessInfo,
   getAccess, formatTimeLeft, formatDateShort, getSubjectInfo, toMs,
@@ -17,7 +17,7 @@ const LEGACY_ACCESS_MONTHS = { M1: 1, M3: 3, M8: 8 };
 const METHOD_LABELS = Object.fromEntries(PAYMENT_METHODS.map((m) => [m.id, m.label]));
 const ALL_PLAN_LABELS = {
   ...SUBJECT_LABELS,
-  ...Object.fromEntries(PLANS.map((pl) => [pl.id, pl.label])),
+  ...Object.fromEntries(ALL_PLANS.map((pl) => [pl.id, pl.label])),
   [LEGACY_PROMO_ID]: "All Access Promo (old)",
 };
 

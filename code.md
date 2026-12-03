@@ -156,7 +156,14 @@ export default {
 
 ## File: ./frontend/public/sw.js
 ```
-// Service worker v7 — atomic precache, pero mas matibay.
+// Service worker v8 — atomic precache, pero mas matibay.
+//
+// Bago sa v8 (offline fixes):
+//  a. Ang customs_law.db ay hinihintay na rin sa install (hanggang 45s), para offline-ready agad pagka-install.
+//     Kapag mabagal ang net, tuloy pa rin ang install at tuloy ang download sa background.
+//  b. Kapag walang net at wala sa kasalukuyang cache ang page, ang PINAKABAGONG cache ang gagamitin
+//     (dati ang PINAKALUMA ang unang tinitingnan -> lumang version ang lumalabas).
+//  c. Kapag talagang wala pang naka-save, may malinaw na offline page (hindi blangko / freeze).
 //
 // Bago kumpara sa v6:
 // 1. Ang kailangan lang para mag-install ay ang CORE ng app (index.html, .js, .css, .wasm, .json).
@@ -225,6 +232,33 @@ async function fromOldCaches(url, names) {
   return null;
 }
 
+// Mga cache ng bawat build, PINAKABAGO muna. (caches.match() ay PINAKALUMA ang inuuna — iyon ang sanhi ng lumang version.)
+async function buildNamesNewestFirst() {
+  return (await caches.keys())
+    .filter((k) => k.startsWith(BUILD_PREFIX))
+    .sort((a, b) => Number(b.slice(BUILD_PREFIX.length)) - Number(a.slice(BUILD_PREFIX.length)));
+}
+
+async function fromAnyBuild(urls) {
+  for (const name of await buildNamesNewestFirst()) {
+    try {
+      const c = await caches.open(name);
+      for (const u of urls) {
+        const hit = await c.match(u, { ignoreSearch: true });
+        if (hit) return hit;
+      }
+    } catch (_) {}
+  }
+  return null;
+}
+
+const OFFLINE_PAGE =
+  '<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">' +
+  '<title>Offline</title></head><body style="font-family:system-ui,sans-serif;background:#0f172a;color:#f1f5f9;display:flex;min-height:100vh;align-items:center;justify-content:center;margin:0;padding:24px;text-align:center">' +
+  '<div><h2>Hindi pa naka-save ang app sa device na ito</h2>' +
+  '<p style="opacity:.8">Kumonekta sa internet at buksan ang app nang ilang segundo. Pagkatapos nito, gagana na ito kahit walang internet.</p>' +
+  '<button onclick="location.reload()" style="margin-top:12px;padding:10px 20px;border:0;border-radius:999px;background:#c9a227;color:#0f172a;font-weight:700">Subukan ulit</button></div></body></html>';
+
 async function loadFileList() {
   let lastErr;
   for (let i = 0; i < 3; i++) {
@@ -291,6 +325,11 @@ self.addEventListener("install", (event) => {
     if (failed.length) throw new Error("Precache incomplete: " + failed.slice(0, 5).join(", "));
     const cache = await caches.open(CACHE_NAME);
     await cache.put(readyUrl(), new Response("ok"));
+    // Ang customs_law.db ang puso ng app. Hintayin ito hanggang 45s para offline-ready agad.
+    // Hindi pumapalya ang install kung mabagal / pumalya (tuloy sa background at sa page).
+    try {
+      await Promise.race([syncFiles(files.filter(isDbFile), files), sleep(45000)]);
+    } catch (_) {}
   })());
 });
 
@@ -343,13 +382,14 @@ async function shell(request) {
     (await cache.match(scope + "index.html"));
   if (hit) return hit;
   try { return await fetch(request); } catch (_) {}
-  const any = (await caches.match(scope, { ignoreSearch: true })) || (await caches.match(scope + "index.html"));
-  return any || Response.error();
+  const any = await fromAnyBuild([scope, scope + "index.html"]);
+  if (any) return any;
+  return new Response(OFFLINE_PAGE, { status: 200, headers: { "Content-Type": "text/html; charset=utf-8" } });
 }
 
 async function smallFile(request, event) {
   const cache = await caches.open(CACHE_NAME);
-  const hit = (await cache.match(request, { ignoreSearch: true })) || (await caches.match(request, { ignoreSearch: true }));
+  const hit = (await cache.match(request, { ignoreSearch: true })) || (await fromAnyBuild([request.url]));
   if (hit) return hit;
   const res = await fetch(request);
   if (res && res.ok && !isHtmlForAsset(request.url, res)) {
@@ -12108,10 +12148,12 @@ const MAGIC = {
   wasm: [0x00, 0x61, 0x73, 0x6d],
 };
 const looksValid = (b, kind) => !!b && b.length > MAGIC[kind].length && MAGIC[kind].every((x, i) => b[i] === x);
-const isOnline = () => typeof navigator === "undefined" || navigator.onLine !== false;
 const isNative = () => {
   try { return !!(window.Capacitor && window.Capacitor.isNativePlatform && window.Capacitor.isNativePlatform()); } catch (_) { return false; }
 };
+// APK: ang db + wasm ay NASA LOOB NA ng app (https://localhost/...), kaya gumagana ang fetch
+// kahit walang internet. Dati, "offline" ang akala dito at hindi na sinubukan ang fetch -> error.
+const isOnline = () => isNative() || typeof navigator === "undefined" || navigator.onLine !== false;
 // APK (bundled na) at dev: walang cache, kapareho ng dati.
 const cacheOn = () => typeof caches !== "undefined" && !isNative() && !import.meta.env.DEV;
 
@@ -12128,7 +12170,15 @@ async function readCached(key, kind, loose) {
 }
 
 async function fetchValid(url, kind) {
-  const res = await fetch(url, { cache: "no-cache" });
+  // Timeout sa pagkuha ng response: iwas "lie-fi" (may wifi pero walang load) na nakabitin nang walang hanggan.
+  const ctl = typeof AbortController !== "undefined" ? new AbortController() : null;
+  const timer = ctl ? setTimeout(() => ctl.abort(), 30000) : null;
+  let res;
+  try {
+    res = await fetch(url, { cache: "no-cache", signal: ctl ? ctl.signal : undefined });
+  } finally {
+    if (timer) clearTimeout(timer);
+  }
   if (!res.ok) throw new Error("HTTP " + res.status);
   const bytes = new Uint8Array(await res.arrayBuffer());
   if (!looksValid(bytes, kind)) throw new Error("invalid file");
@@ -12154,6 +12204,7 @@ async function store(key, bytes, kind) {
 export async function loadOfflineBytes(key, kind) {
   const cached = await readCached(key, kind, false);
   if (cached) return cached;
+  const native = isNative();
   const online = isOnline();
   let netErr = null;
   if (online) {
@@ -12166,9 +12217,11 @@ export async function loadOfflineBytes(key, kind) {
   const old = await readCached(key, kind, true); // kahit lumang copy, mas okay kaysa wala
   if (old) return old;
   const err = new Error(
-    online
-      ? "Could not download the CMTA data" + (netErr ? " (" + netErr.message + ")" : "") + ". Check your connection and try again."
-      : "The CMTA data isn't saved on this device yet. Connect to the internet and open the app once — after that it works fully offline."
+    native
+      ? "Could not load the CMTA data bundled in the app" + (netErr ? " (" + netErr.message + ")" : "") + ". Please reinstall the latest APK."
+      : online
+        ? "Could not download the CMTA data" + (netErr ? " (" + netErr.message + ")" : "") + ". Check your connection and try again."
+        : "The CMTA data isn't saved on this device yet. Connect to the internet and open the app once — after that it works fully offline."
   );
   err.offline = !online;
   throw err;
@@ -12186,16 +12239,21 @@ export async function ensureOffline(items) {
   }
 }
 
+// Hinahanap sa LAHAT ng cache: ang wasm ay puwedeng nasa build cache (sw.js) at hindi sa data cache.
+async function anyCacheHas(re) {
+  for (const n of await caches.keys()) {
+    const keys = await (await caches.open(n)).keys();
+    if (keys.some((r) => re.test(r.url))) return true;
+  }
+  return false;
+}
+
 // Tinitignan kung kumpleto na ang offline data (sql.js wasm + customs_law.db) —
 // gamitin ito bago maniwala na "offline-ready na" base lang sa UI.
 export async function isOfflineDataReady() {
   if (!cacheOn()) return isNative(); // APK (bundled na) = laging "ready"
   try {
-    const cache = await caches.open(DATA_CACHE);
-    const keys = await cache.keys();
-    const hasDb = keys.some((r) => /\.db(\?|$)/i.test(r.url));
-    const hasWasm = keys.some((r) => /\.wasm(\?|$)/i.test(r.url));
-    return hasDb && hasWasm;
+    return (await anyCacheHas(/\.db(\?|$)/i)) && (await anyCacheHas(/\.wasm(\?|$)/i));
   } catch (_) {
     return false;
   }

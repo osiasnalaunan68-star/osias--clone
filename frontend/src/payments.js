@@ -1,6 +1,5 @@
 // Payment method list, reference-code generator, and the Firestore
 // write for the manual GCash / Maya / MariBank purchase flow.
-// Two All Access plans can be purchased: 1 month and 3 months.
 
 import gcashQr from "./assets/payment/gcash-qr.png";
 import mayaQr from "./assets/payment/maya-qr.png";
@@ -17,10 +16,25 @@ export const SUBJECT_LABELS = {
 };
 
 // ── ALL ACCESS PLANS ─────────────────────────────────────────────────
-// Both plans unlock everything; only the length and price differ.
-// Existing subscribers are not affected (their data is untouched).
+// Lahat ng plan ay nag-a-unlock ng lahat; haba at presyo lang ang magkaiba.
 const ALL_SUBJECTS = ["CL", "TL", "CDP", "PC", "TCP"];
 
+// >>> SWITCH: true = Christmas promo LANG ang makikita.
+// >>> Sa susunod na taon: gawing false para bumalik ang 50/1mo at 150/3mo.
+export const XMAS_PROMO_ACTIVE = true;
+
+export const PLAN_XMAS = {
+  id: "XMAS99",
+  kind: "promo",
+  label: "Christmas Promo · All Access",
+  tagline: "🎄 Everything unlocked for 3 days.",
+  price: 99,
+  days: 3,
+  months: 0,
+  subjects: ALL_SUBJECTS,
+};
+
+// HINDI BINURA — naka-hide lang habang XMAS_PROMO_ACTIVE = true.
 export const PLAN_1M = {
   id: "ALL1M",
   kind: "promo",
@@ -43,7 +57,11 @@ export const PLAN_3M = {
   subjects: ALL_SUBJECTS,
 };
 
-export const PLANS = [PLAN_1M, PLAN_3M];
+// Lahat ng plan (para sa admin lookup ng lumang pending requests).
+export const ALL_PLANS = [PLAN_XMAS, PLAN_1M, PLAN_3M];
+
+// Ito lang ang NAKIKITA ng users sa listahan.
+export const PLANS = XMAS_PROMO_ACTIVE ? [PLAN_XMAS] : [PLAN_1M, PLAN_3M];
 
 // Older app builds saved purchases under the id "PROMO". Those pending
 // requests can still be approved: they are treated as the 3-month plan
@@ -52,7 +70,7 @@ export const LEGACY_PROMO_ID = "PROMO";
 
 export function getPlanById(id) {
   if (id === LEGACY_PROMO_ID) return PLAN_3M;
-  return PLANS.find((p) => p.id === id) || null;
+  return ALL_PLANS.find((p) => p.id === id) || null;
 }
 
 // Default plan for the admin Restart buttons = the 3-month plan.
