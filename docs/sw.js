@@ -1,4 +1,10 @@
-// Service worker v8 — atomic precache, pero mas matibay.
+// Service worker v9 — atomic precache, pero mas matibay.
+//
+// Bago sa v9 (offline/"freeze" fix):
+//  d. Lahat ng runtime fetch() (shell, smallFile, bigFile) ay may deadline (timeout) na ngayon.
+//     Dati, kapag "may signal" raw ang device pero walang totoong connection (lie-fi / captive
+//     portal / "connected pero walang internet"), puwedeng manatiling nakabitin (freeze) ang
+//     pag-load dahil walang timeout ang mga network call na ito.
 //
 // Bago sa v8 (offline fixes):
 //  a. Ang customs_law.db ay hinihintay na rin sa install (hanggang 45s), para offline-ready agad pagka-install.
@@ -18,7 +24,7 @@
 //    Kapag pumalya, tuloy ang lumang version at susubukan ulit ng page (updateCheck.js).
 // 5. Pag-open ng app: galing agad sa cache, kahit walang internet / walang load.
 // 6. Pag na-activate, sinasabihan ang page (SW_ACTIVATED) para lumabas ang "New version" banner.
-const SW_BUILD = "1795734794950";
+const SW_BUILD = "1798427165843";
 const DB_HASH = "d0eeac62fe";
 const BUILD_PREFIX = "cmta-build-";
 const CACHE_NAME = BUILD_PREFIX + SW_BUILD;
@@ -29,6 +35,15 @@ const scopeUrl = (p) => new URL(p, self.registration.scope).href;
 const readyUrl = () => scopeUrl("__ready"); // marka: kumpleto ang CORE ng build na ito
 const fullUrl = () => scopeUrl("__full"); // marka: kumpleto na pati images/fonts/db
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+
+// Runtime fetch na may deadline: iwas "freeze" kapag "may signal" raw pero walang totoong
+// load (lie-fi / captive portal). Ang dating runtime fetch() dito ay walang timeout kaya
+// puwedeng manatiling nakabitin kung ilang segundo (o higit pa) bago mag-fail.
+function fetchTimeout(request, ms) {
+  const ctl = new AbortController();
+  const timer = setTimeout(() => ctl.abort(), ms);
+  return fetch(request, { signal: ctl.signal }).finally(() => clearTimeout(timer));
+}
 
 const isDbFile = (f) => /\.db$/i.test(f);
 const isShellFile = (f) => f === "./" || /(^|\/)index\.html$/i.test(f);
@@ -223,7 +238,7 @@ async function shell(request) {
     (await cache.match(scope)) ||
     (await cache.match(scope + "index.html"));
   if (hit) return hit;
-  try { return await fetch(request); } catch (_) {}
+  try { return await fetchTimeout(request, 8000); } catch (_) {}
   const any = await fromAnyBuild([scope, scope + "index.html"]);
   if (any) return any;
   return new Response(OFFLINE_PAGE, { status: 200, headers: { "Content-Type": "text/html; charset=utf-8" } });
@@ -233,23 +248,31 @@ async function smallFile(request, event) {
   const cache = await caches.open(CACHE_NAME);
   const hit = (await cache.match(request, { ignoreSearch: true })) || (await fromAnyBuild([request.url]));
   if (hit) return hit;
-  const res = await fetch(request);
-  if (res && res.ok && !isHtmlForAsset(request.url, res)) {
-    const copy = res.clone();
-    event.waitUntil(cache.put(request, copy).catch(() => {}));
+  try {
+    const res = await fetchTimeout(request, 8000);
+    if (res && res.ok && !isHtmlForAsset(request.url, res)) {
+      const copy = res.clone();
+      event.waitUntil(cache.put(request, copy).catch(() => {}));
+    }
+    return res;
+  } catch (_) {
+    return new Response("", { status: 504, statusText: "Offline" });
   }
-  return res;
 }
 
 async function bigFile(request, event, storeName) {
   const hit = await caches.match(request);
   if (hit) return hit;
-  const res = await fetch(request);
-  if (res && res.ok && !isHtmlForAsset(request.url, res)) {
-    const copy = res.clone();
-    event.waitUntil(caches.open(storeName).then((c) => c.put(request, copy)).catch(() => {}));
+  try {
+    const res = await fetchTimeout(request, 15000); // mas malaki ang db/wasm, bigyan ng mas mahabang deadline
+    if (res && res.ok && !isHtmlForAsset(request.url, res)) {
+      const copy = res.clone();
+      event.waitUntil(caches.open(storeName).then((c) => c.put(request, copy)).catch(() => {}));
+    }
+    return res;
+  } catch (_) {
+    return new Response("", { status: 504, statusText: "Offline" });
   }
-  return res;
 }
 
 self.addEventListener("fetch", (event) => {

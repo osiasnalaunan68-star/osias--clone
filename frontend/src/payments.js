@@ -24,12 +24,24 @@ const ALL_SUBJECTS = ["CL", "TL", "CDP", "PC", "TCP"];
 export const XMAS_PROMO_ACTIVE = true;
 
 export const PLAN_XMAS = {
+  id: "XMAS100",
+  kind: "promo",
+  label: "Christmas Promo · All Access",
+  tagline: "🎄 Everything unlocked for 6 months.",
+  price: 100,
+  days: 180,
+  months: 0,
+  subjects: ALL_SUBJECTS,
+};
+
+// Lumang Christmas plan (99 / 90 days). Naka-hide; para lang sa lumang pending requests.
+export const PLAN_XMAS99 = {
   id: "XMAS99",
   kind: "promo",
   label: "Christmas Promo · All Access",
-  tagline: "🎄 Everything unlocked for 3 days.",
+  tagline: "🎄 Everything unlocked for 3 months.",
   price: 99,
-  days: 3,
+  days: 90,
   months: 0,
   subjects: ALL_SUBJECTS,
 };
@@ -58,7 +70,7 @@ export const PLAN_3M = {
 };
 
 // Lahat ng plan (para sa admin lookup ng lumang pending requests).
-export const ALL_PLANS = [PLAN_XMAS, PLAN_1M, PLAN_3M];
+export const ALL_PLANS = [PLAN_XMAS, PLAN_XMAS99, PLAN_1M, PLAN_3M];
 
 // Ito lang ang NAKIKITA ng users sa listahan.
 export const PLANS = XMAS_PROMO_ACTIVE ? [PLAN_XMAS] : [PLAN_1M, PLAN_3M];

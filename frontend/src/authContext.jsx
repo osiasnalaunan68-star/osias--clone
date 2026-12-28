@@ -13,6 +13,12 @@ const DEVICE_ID_KEY = "cuble_deviceId";
 const PENDING_SIGNIN_KEY = "cuble_pendingSignIn";
 const PROFILE_CACHE_KEY = "cuble_profileCache_";
 const LEGAL_KEY = "cuble_legalAccepted_";
+const LAST_UID_KEY = "cuble_lastUid";
+// Minsan, pag-open ng app, unang sinasabi ni Firebase na "walang naka-login" (null) habang
+// kinukuha pa niya mula sa indexedDB ang totoong naka-save na session — kahit may totoong
+// naka-login na account. Kung may alam tayong dating naka-login (LAST_UID_KEY), huwag agad
+// tanggapin ang unang "null": hintayin ang GRACE_MS na ito baka may susunod pang balita.
+const AUTH_FLASH_GRACE_MS = 1500;
 
 function readLocalLegal(uid) {
   if (!uid) return null;
@@ -197,17 +203,10 @@ export function AuthProvider({ children }) {
     const data = snap.data();
     try { localStorage.setItem(PROFILE_CACHE_KEY + fbUser.uid, JSON.stringify(data)); } catch (_) {}
     const devices = data.devices || [];
-    const already = devices.find((d) => d.id === currentDeviceId);
-
-    if (already) {
-      const updated = devices.map((d) =>
-        d.id === currentDeviceId ? { ...d, lastActive: Date.now() } : d
-      );
-      // Huwag hintayin ang server: kapag offline o mahina ang signal, mahahang ang app dito.
-      // Ipinipila ng Firestore ang write at ipapadala kapag bumalik ang connection.
-      if (!already.lastActive || Date.now() - already.lastActive > 6 * 60 * 60 * 1000) {
-        updateDoc(ref, { devices: updated }).catch((e) => console.warn("device update failed:", e));
-      }
+    const existingIdx = devices.findIndex((d) => d.id === currentDeviceId);
+    if (existingIdx !== -1) {
+      const updated = [...devices];
+      updated[existingIdx] = { ...updated[existingIdx], lastActive: Date.now() };
       setProfile({ ...data, devices: updated });
       setDeviceLimitReached(false);
     } else if (devices.length < 2) {
@@ -248,9 +247,15 @@ export function AuthProvider({ children }) {
   }, [currentDeviceId]);
 
   useEffect(() => {
-    const unsub = onAuthStateChanged(auth, async (fbUser) => {
+    const loadGuard = setTimeout(() => setLoading(false), 8000);
+    let settled = false; // naka-commit na ba tayo sa isang totoong auth state?
+    let graceTimer = null;
+
+    const commit = async (fbUser) => {
+      settled = true;
       setUser(fbUser);
       if (fbUser) {
+        try { localStorage.setItem(LAST_UID_KEY, fbUser.uid); } catch (_) {}
         let hasCached = false;
         try {
           const cached = localStorage.getItem(PROFILE_CACHE_KEY + fbUser.uid);
@@ -269,19 +274,41 @@ export function AuthProvider({ children }) {
           setLoading(false);
         }
       } else {
+        try { localStorage.removeItem(LAST_UID_KEY); } catch (_) {}
         setProfile(null);
         setProfileError(null);
         setNeedsFullName(false);
         setDeviceLimitReached(false);
         setLoading(false);
       }
+    };
+
+    const unsub = onAuthStateChanged(auth, (fbUser) => {
+      if (graceTimer) { clearTimeout(graceTimer); graceTimer = null; }
+      if (!settled && !fbUser) {
+        // Baka "flash-null" lang ito mula sa unang balita ni Firebase. Kung may dating
+        // naka-login tayo (LAST_UID_KEY), huwag agad ipakita ang "login screen" — hintayin
+        // muna nang saglit baka may susunod na balita (ang totoong naka-save na user).
+        // Habang naghihintay, nananatiling "loading" ang app (Splash lang ang lumalabas).
+        let hadSession = false;
+        try { hadSession = !!localStorage.getItem(LAST_UID_KEY); } catch (_) {}
+        if (hadSession) {
+          graceTimer = setTimeout(() => { graceTimer = null; commit(null); }, AUTH_FLASH_GRACE_MS);
+          return;
+        }
+      }
+      commit(fbUser);
     });
-    return unsub;
+    return () => { clearTimeout(loadGuard); if (graceTimer) clearTimeout(graceTimer); unsub(); };
   }, [syncProfile]);
 
   // Catch the result of signInWithRedirect after the page navigates back.
   useEffect(() => {
     const wasPending = localStorage.getItem(PENDING_SIGNIN_KEY) === "1";
+    if (!wasPending) return;
+    const clearPending = () => { try { localStorage.removeItem(PENDING_SIGNIN_KEY); } catch (_) {} setSigningIn(false); };
+    if (typeof navigator !== "undefined" && navigator.onLine === false) { clearPending(); return; }
+    const redirectGuard = setTimeout(clearPending, 10000);
     getRedirectResult(auth)
       .catch((err) => {
         console.warn("getRedirectResult error:", err);
@@ -290,6 +317,7 @@ export function AuthProvider({ children }) {
         setAuthError(`[${code}] ${msg || "Sign-in could not be completed. Please try again."}`);
       })
       .finally(() => {
+        clearTimeout(redirectGuard);
         if (wasPending) {
           localStorage.removeItem(PENDING_SIGNIN_KEY);
           setSigningIn(false);

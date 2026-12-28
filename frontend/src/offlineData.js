@@ -34,10 +34,13 @@ async function readCached(key, kind, loose) {
   return null;
 }
 
-async function fetchValid(url, kind) {
-  // Timeout sa pagkuha ng response: iwas "lie-fi" (may wifi pero walang load) na nakabitin nang walang hanggan.
+async function fetchValid(url, kind, timeoutMs = 30000) {
+  // Timeout sa pagkuha ng response: iwas "lie-fi" (may wifi/signal pero walang totoong
+  // connection) na nakabitin nang walang hanggan. Ang haba ng paghihintay ay depende sa
+  // tumatawag: mas maikli kapag may lumang copy naman tayong maipapakita, mas mahaba
+  // kapag ito lang talaga ang pag-asa (unang beses, walang saved copy).
   const ctl = typeof AbortController !== "undefined" ? new AbortController() : null;
-  const timer = ctl ? setTimeout(() => ctl.abort(), 30000) : null;
+  const timer = ctl ? setTimeout(() => ctl.abort(), timeoutMs) : null;
   let res;
   try {
     res = await fetch(url, { cache: "no-cache", signal: ctl ? ctl.signal : undefined });
@@ -49,6 +52,14 @@ async function fetchValid(url, kind) {
   if (!looksValid(bytes, kind)) throw new Error("invalid file");
   return bytes;
 }
+
+// Kapag may lumang saved copy na tayo, 6s lang ang hihintayin sa bagong bersyon bago
+// gamitin ang luma (mas mabilis mag-recover kapag "online" raw ayon sa navigator.onLine
+// pero walang totoong load — ang dating sanhi ng 30s na "freeze"). Kapag wala pang
+// anumang na-save (talagang unang beses), 30s pa rin ang hintay dahil wala tayong
+// ibang maipapakita kundi ito.
+const REVALIDATE_TIMEOUT_MS = 6000;
+const FRESH_TIMEOUT_MS = 30000;
 
 async function store(key, bytes, kind) {
   if (!cacheOn()) return;
@@ -67,20 +78,26 @@ async function store(key, bytes, kind) {
 }
 
 export async function loadOfflineBytes(key, kind) {
-  const cached = await readCached(key, kind, false);
-  if (cached) return cached;
+  const exact = await readCached(key, kind, false); // kasalukuyang bersyon mismo — instant, walang network
+  if (exact) return exact;
+
   const native = isNative();
   const online = isOnline();
+  // Kunin agad kung may ANUMANG lumang saved copy tayo (kahit ibang bersyon). Ito ang
+  // magpapabilis sa fallback sa halip na maghintay ng buong 30s bago malaman kung meron.
+  const stale = await readCached(key, kind, true);
   let netErr = null;
+
   if (online) {
     try {
-      const bytes = await fetchValid(key, kind);
+      const bytes = await fetchValid(key, kind, stale ? REVALIDATE_TIMEOUT_MS : FRESH_TIMEOUT_MS);
       await store(key, bytes, kind);
       return bytes;
     } catch (e) { netErr = e; }
   }
-  const old = await readCached(key, kind, true); // kahit lumang copy, mas okay kaysa wala
-  if (old) return old;
+
+  if (stale) return stale; // may lumang copy tayo — gamitin na, wag nang patagalin ang hintay
+
   const err = new Error(
     native
       ? "Could not load the CMTA data bundled in the app" + (netErr ? " (" + netErr.message + ")" : "") + ". Please reinstall the latest APK."
