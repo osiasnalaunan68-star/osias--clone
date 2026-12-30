@@ -133,7 +133,7 @@ function SubjectCard({ subjectId, expanded, onToggle, onPlay }) {
   };
 
   return (
-    <div className={`overflow-hidden rounded-lg border border-parchment-200 bg-parchment-50 transition-all dark:border-navy-700 dark:bg-navy-800 ${expanded ? "col-span-2" : ""}`}>
+    <div className={`overflow-hidden rounded-lg border border-parchment-200 bg-parchment-50 transition-all dark:border-navy-700 dark:bg-navy-800 ${expanded || subjectId === "cl" ? "col-span-2" : ""}`}>
       <button onClick={onToggle} className="flex w-full items-center gap-3 p-4 text-left active:bg-parchment dark:active:bg-navy-700/50">
         <ProgressCircle progress={stats.percentAnswered} size={44} strokeWidth={5} color="#22c55e" />
         <div className="min-w-0 flex-1">
@@ -264,7 +264,7 @@ export default function QuizHub({ onExit, limited = false }) {
               onSelectTitle={() => setActiveView({ type: "ra10863-titles" })}
             />
             {!limited && <IssuanceQuizCard onOpen={() => setActiveView({ type: "issuance-quiz" })} />}
-            {["tl", "cdp", "pc", "tcp"].map((id) =>
+            {["cl", "tl", "cdp", "pc", "tcp"].map((id) =>
               DISABLED_SUBJECTS[id] ? (
                 <DisabledSubjectCard
                   key={id}
