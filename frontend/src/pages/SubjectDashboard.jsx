@@ -64,7 +64,7 @@ function FlatQuizQuestion({ item, onAnswer, answered, selected }) {
   const [inputValue, setInputValue] = useState("");
   const choices = item?.choices && typeof item.choices === "object" ? item.choices : null;
   const correct = item?.correct || "";
-  const reason = item?.reason || "";
+  const reason = item?.reason || item?.note || "";
   const isRight = answersMatch(selected, correct);
 
   if (!choices) {
