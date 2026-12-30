@@ -1,5 +1,5 @@
 {
-  "_batch": "CDP Mock Board Exams (verified subset — see _verification_note)",
+  "_batch": "CDP practice questions for CuBLE 2027: original file plus 150 new questions",
   "1002": {
     "question": "Derelicts and goods salvaged from foreign vessels are prima facie dutiable. What is an example of such goods that are dutiable?",
     "choices": {
@@ -1125,7 +1125,8 @@
       "C": "Security equal to 100% of ascertained D&T conditioned to re-exportation within 6 months from acceptance of import entry or payment of D&T",
       "D": "The ATA Carnet shall be cancelled."
     },
-    "correct": "C"
+    "correct": "D",
+    "note": "Answer changed from C to D. CMTA Sec. 800(d) does require security of 100% and re-export within six months; cancelling the ATA Carnet is not a requirement."
   },
   "1332": {
     "question": "What is the maximum amount that qualified Filipinos while abroad may send balikbayan boxes which contain personal and household effects only and are not in commercial quantities intended for barter, sale or for hire?",
@@ -1145,7 +1146,8 @@
       "C": "Six (6) months from acceptance of goods declaration which may be extended for another six (6) months from the expiration of the original period.",
       "D": "None of the choices"
     },
-    "correct": "A"
+    "correct": "D",
+    "note": "Answer changed from A to D. CMTA Sec. 800 counts the three months from the expiration of the consultant's term or contract, not from acceptance of the goods declaration."
   },
   "1334": {
     "question": "In the case of photographic and cinematographic films, undeveloped, exposed outside the Philippines by resident Filipino citizens or by producing companies of Philippine registry where the principal actors and artists are employed for the production are Filipinos upon re-importation may enter conditionally free. Aside from identification what is the other requirement so that the goods may enter conditionally free?",
@@ -1155,7 +1157,8 @@
       "C": "Affidavit by a disinterested party that the exposed films are the same films previously exported from the Philippines.",
       "D": "Any of the choices is proper"
     },
-    "correct": "D"
+    "correct": "A",
+    "note": "Answer changed from D to A. CMTA Sec. 800(k) requires an affidavit by the importer, plus identification."
   },
   "1339": {
     "question": "An equipment was sent abroad for repair after compliance with procedures under Section 800 of CMTA. After repair the equipment was returned to the Philippines through consolidated shipment and covered by a HBL. To repair the equipment some old screws were replaced at a cost of US$100.00, the stand of the equipment was also replaced at a cost of US$200.00 and cost of labor amounted to US$200.00. How shall the customs duty be computed?",
@@ -1186,7 +1189,8 @@
       "C": "The statement is correct if vessel is of Philippine registry.",
       "D": "The statement is correct if crew of vessel are all Filipinos."
     },
-    "correct": "A"
+    "correct": "C",
+    "note": "Answer changed from A to C. CMTA Sec. 800(a): aquatic products must be gathered by Philippine-registered vessels and imported in them or in attached crafts."
   },
   "1344": {
     "question": "A balikbayan brings household appliances beyond the duty-free privilege value. What is the proper treatment?",
@@ -1532,5 +1536,1655 @@
     },
     "correct": "B"
   },
-  "_verification_note": "This file was checked against the full text of RA 10863 (CMTA, Sec. 100-800[l]), CMO 06-2020 (Informal Entry/SVI/CPRS), CAO 06-2016 & CMO 15-2017 (Returning Residents/OFW), CAO 02-2022 (ATA Carnet), CAO 01-2017 (traveler de minimis), the Florence Agreement/book duty exemption rules, and official BOC/DOF pages. 11 answers were corrected (each has its own 'note' field with the source). Questions whose specific tested fact (a number, office, form, box, code, or CMTA sub-section beyond 800(l)) could not be confirmed against any of those sources were removed rather than left unverified."
+  "2001": {
+    "question": "When does importation begin under the CMTA?",
+    "choices": {
+      "A": "When the goods declaration is lodged electronically",
+      "B": "When the duties and taxes are paid",
+      "C": "When the last package is discharged from the carrying vessel or aircraft",
+      "D": "When the carrying vessel or aircraft enters Philippine territory with the intention to unload therein"
+    },
+    "correct": "D",
+    "note": "CMTA Sec. 103."
+  },
+  "2002": {
+    "question": "Duties and taxes on a dutiable shipment have been paid at the port of entry and the legal permit for withdrawal has been granted. What is the status of the importation?",
+    "choices": {
+      "A": "It is deemed abandoned if not withdrawn on the same day",
+      "B": "It is deemed terminated",
+      "C": "It is deemed to have just begun",
+      "D": "It remains pending until a post clearance audit is finished"
+    },
+    "correct": "B",
+    "note": "CMTA Sec. 103(a)."
+  },
+  "2003": {
+    "question": "Which CMTA section covers Advance Lodgement and Clearance?",
+    "choices": {
+      "A": "Sec. 409",
+      "B": "Sec. 412",
+      "C": "Sec. 403",
+      "D": "Sec. 407"
+    },
+    "correct": "A",
+    "note": "CMTA Sec. 409."
+  },
+  "2004": {
+    "question": "Unless relieved by laws or regulations, the importer's liability for duties, taxes and charges attaching on importation is:",
+    "choices": {
+      "A": "A personal debt due to the government, dischargeable only by payment in full",
+      "B": "A liability that ends once the goods leave the carrying vessel",
+      "C": "A debt of the carrier that the importer merely guarantees",
+      "D": "A liability limited to the declared value of the goods"
+    },
+    "correct": "A",
+    "note": "CMTA Sec. 405."
+  },
+  "2005": {
+    "question": "While imported goods are still in customs custody, how may the government enforce unpaid duties and taxes against the goods themselves?",
+    "choices": {
+      "A": "Through a retention right of the arrastre operator",
+      "B": "Through a pledge held by the customs broker",
+      "C": "Through a lien on the imported goods",
+      "D": "Through a mortgage voluntarily signed by the importer"
+    },
+    "correct": "C",
+    "note": "CMTA Sec. 405."
+  },
+  "2006": {
+    "question": "A wallet bought online with an FOB value of P9,800 arrives in the Philippines. What is the duty and tax treatment?",
+    "choices": {
+      "A": "Full duties and taxes are collected because it was bought online",
+      "B": "Only VAT is collected",
+      "C": "No duty or tax is collected because it is within the de minimis value",
+      "D": "Only customs duty is collected"
+    },
+    "correct": "C",
+    "note": "CMTA Sec. 423; CAO 01-2025."
+  },
+  "2007": {
+    "question": "Under CAO 01-2025 on e-commerce, goods with an FOB value of P25,000 fall under which category?",
+    "choices": {
+      "A": "Category 2 - Low-Value, Non-Dutiable Goods",
+      "B": "Category 3 - Low-Value, Dutiable Goods",
+      "C": "Category 4 - High-Value Goods",
+      "D": "Category 1 - Correspondence and Documents"
+    },
+    "correct": "B",
+    "note": "CAO 01-2025, Sec. 3: above de minimis but below P50,000."
+  },
+  "2008": {
+    "question": "Under CAO 01-2025, an e-commerce shipment with an FOB value of exactly P50,000 is classified as:",
+    "choices": {
+      "A": "Low-Value, Non-Dutiable Goods",
+      "B": "Correspondence and Documents",
+      "C": "Low-Value, Dutiable Goods",
+      "D": "High-Value Goods"
+    },
+    "correct": "D",
+    "note": "CAO 01-2025: High-Value means P50,000 or more."
+  },
+  "2009": {
+    "question": "Under CAO 01-2025, business documents with no commercial value fall under:",
+    "choices": {
+      "A": "Category 4",
+      "B": "Category 1",
+      "C": "Category 2",
+      "D": "Category 3"
+    },
+    "correct": "B",
+    "note": "CAO 01-2025, Sec. 3."
+  },
+  "2010": {
+    "question": "Which of the following is NOT covered by CAO 02-2021 on the informal entry process?",
+    "choices": {
+      "A": "Personal and household effects not in commercial quantity",
+      "B": "De minimis importations",
+      "C": "Commercial goods with FOB value below P50,000",
+      "D": "Informal entry goods subject to duties and taxes"
+    },
+    "correct": "B",
+    "note": "CAO 02-2021 excludes accompanied baggage, de minimis importations and relief consignments."
+  },
+  "2011": {
+    "question": "A commercial shipment has an FCA value of exactly P50,000. Which entry process applies?",
+    "choices": {
+      "A": "De minimis release",
+      "B": "Informal entry process",
+      "C": "Either one, at the option of the importer",
+      "D": "Formal entry process"
+    },
+    "correct": "D",
+    "note": "CMTA Sec. 402: informal entry covers commercial goods of LESS than P50,000."
+  },
+  "2012": {
+    "question": "When does an assessment become final?",
+    "choices": {
+      "A": "Fifteen (15) days after discharge of the goods",
+      "B": "Thirty (30) days after lodgement of the goods declaration",
+      "C": "Upon release of the goods from customs custody",
+      "D": "Fifteen (15) days after the importer or consignee receives the notice of assessment"
+    },
+    "correct": "D",
+    "note": "CMTA Sec. 429."
+  },
+  "2013": {
+    "question": "Absent fraud, the finality of a duty assessment becomes conclusive upon all parties after:",
+    "choices": {
+      "A": "Three (3) years from final payment, or upon completion of the post clearance audit",
+      "B": "One (1) year from release of the goods",
+      "C": "Ten (10) years from importation",
+      "D": "Five (5) years from lodgement of the goods declaration"
+    },
+    "correct": "A",
+    "note": "CMTA Sec. 430."
+  },
+  "2014": {
+    "question": "An importer disputes the assessment made by the customs officer. How may the goods be released while the dispute is pending?",
+    "choices": {
+      "A": "The District Collector may release them upon security covering the disputed amount",
+      "B": "They are released free of any security",
+      "C": "The customs broker may release them upon a written undertaking alone",
+      "D": "They cannot be released until the Court of Tax Appeals decides"
+    },
+    "correct": "A",
+    "note": "CMTA Sec. 425: the assessment is tentative."
+  },
+  "2015": {
+    "question": "Under the CMTA, when may express air shipments be released before payment of duties and taxes?",
+    "choices": {
+      "A": "When the consignee is an individual",
+      "B": "At any time, as express shipments are exempt",
+      "C": "Upon posting of sufficient security",
+      "D": "Upon presentation of the air waybill only"
+    },
+    "correct": "C",
+    "note": "CMTA Sec. 439."
+  },
+  "2016": {
+    "question": "As a general rule, imported goods shall be released from customs custody when:",
+    "choices": {
+      "A": "The goods declaration has been lodged",
+      "B": "The vessel has filed its manifest",
+      "C": "Duties and taxes are paid or secured and legal requirements are complied with",
+      "D": "The goods have been discharged and inventoried"
+    },
+    "correct": "C",
+    "note": "CMTA Sec. 431."
+  },
+  "2017": {
+    "question": "How shall goods exported from the Philippines be declared?",
+    "choices": {
+      "A": "Through a verbal declaration to the arrastre operator",
+      "B": "Through an import goods declaration marked 'for export'",
+      "C": "No declaration is required for exports",
+      "D": "Through an electronically signed export declaration lodged with a competent customs office"
+    },
+    "correct": "D",
+    "note": "CMTA Sec. 500."
+  },
+  "2018": {
+    "question": "Who may self-certify the origin of goods for export?",
+    "choices": {
+      "A": "Any exporter, without conditions",
+      "B": "The carrier of the goods",
+      "C": "An exporter accredited to do so",
+      "D": "The foreign buyer"
+    },
+    "correct": "C",
+    "note": "CMTA Sec. 503."
+  },
+  "2019": {
+    "question": "Goods in customs transit from the port of entry to a customs bonded warehouse are:",
+    "choices": {
+      "A": "Not charged duties and taxes at the port of entry",
+      "B": "Fully assessed and paid at the port of entry",
+      "C": "Charged half of the duties at the port of entry",
+      "D": "Treated as abandoned upon leaving the port"
+    },
+    "correct": "A",
+    "note": "CMTA Sec. 601."
+  },
+  "2020": {
+    "question": "What is the minimum general transportation security that carriers of goods in customs transit must post?",
+    "choices": {
+      "A": "P10,000",
+      "B": "P500,000",
+      "C": "P100,000",
+      "D": "P50,000"
+    },
+    "correct": "D",
+    "note": "CMTA Sec. 602."
+  },
+  "2021": {
+    "question": "Goods admitted for transshipment must be exported within what period from arrival, unless extended?",
+    "choices": {
+      "A": "One (1) year",
+      "B": "Thirty (30) days",
+      "C": "Sixty (60) days",
+      "D": "Fifteen (15) days"
+    },
+    "correct": "B",
+    "note": "CMTA Sec. 603."
+  },
+  "2022": {
+    "question": "What is the duty treatment of goods properly entered for transshipment?",
+    "choices": {
+      "A": "They pay 50% of the regular duty",
+      "B": "They pay duties and taxes upon arrival, refundable on export",
+      "C": "They are not subject to the payment of duties and taxes",
+      "D": "They pay only VAT"
+    },
+    "correct": "C",
+    "note": "CMTA Sec. 603."
+  },
+  "2023": {
+    "question": "Goods entered for immediate re-exportation were covered by security. When is the security released?",
+    "choices": {
+      "A": "Upon lodgement of the export declaration",
+      "B": "Thirty (30) days after departure of the vessel",
+      "C": "Upon loading of the goods on the carrying vessel",
+      "D": "Upon proof that the goods were landed outside the Philippines"
+    },
+    "correct": "D",
+    "note": "CMTA Sec. 604."
+  },
+  "2024": {
+    "question": "What is the maximum storage period of non-perishable goods in a customs bonded warehouse, counted from arrival?",
+    "choices": {
+      "A": "Six (6) months",
+      "B": "Three (3) years",
+      "C": "Three (3) months",
+      "D": "One (1) year"
+    },
+    "correct": "D",
+    "note": "CMTA Sec. 811."
+  },
+  "2025": {
+    "question": "A shipment of perishable goods is stored in a customs bonded warehouse. What is the storage period and possible extension?",
+    "choices": {
+      "A": "Three (3) months from arrival, extendible for another three (3) months upon written request",
+      "B": "One (1) month from arrival, not extendible",
+      "C": "One (1) year from arrival, extendible for another year",
+      "D": "Six (6) months from arrival, extendible for another six (6) months"
+    },
+    "correct": "A",
+    "note": "CMTA Sec. 811."
+  },
+  "2026": {
+    "question": "Goods entered for warehousing are not withdrawn within the storage period allowed by law. What happens?",
+    "choices": {
+      "A": "They are released free of duties",
+      "B": "They are deemed abandoned",
+      "C": "The storage period renews automatically",
+      "D": "They are converted to goods in transit"
+    },
+    "correct": "B",
+    "note": "CMTA Secs. 811 and 1129."
+  },
+  "2027": {
+    "question": "The security required upon entry of goods for warehousing shall be equal to:",
+    "choices": {
+      "A": "The full value of the goods",
+      "B": "One hundred fifty percent (150%) of the duties and taxes",
+      "C": "The computed duties and taxes",
+      "D": "Fifty percent (50%) of the dutiable value"
+    },
+    "correct": "C",
+    "note": "CMTA Sec. 808."
+  },
+  "2028": {
+    "question": "When is a warehouse operator liable for duties and taxes on goods lost in the warehouse?",
+    "choices": {
+      "A": "When the loss is due to the operator's gross negligence or willful misconduct",
+      "B": "Only when the importer proves the operator profited",
+      "C": "Never, since the Bureau controls the warehouse",
+      "D": "Only when the loss happens after the storage period"
+    },
+    "correct": "A",
+    "note": "CMTA Sec. 805."
+  },
+  "2029": {
+    "question": "Which of the following is a NON-manufacturing type of customs bonded warehouse?",
+    "choices": {
+      "A": "Common manufacturing bonded warehouse",
+      "B": "Industry-specific manufacturing bonded warehouse",
+      "C": "Public bonded warehouse",
+      "D": "Miscellaneous manufacturing bonded warehouse"
+    },
+    "correct": "C",
+    "note": "CMTA Secs. 802-803."
+  },
+  "2030": {
+    "question": "Goods in a free zone are to be withdrawn into the customs territory. When is the goods declaration required?",
+    "choices": {
+      "A": "At the time of withdrawal",
+      "B": "Only upon admission into the free zone",
+      "C": "No declaration is needed",
+      "D": "One (1) year after withdrawal"
+    },
+    "correct": "A",
+    "note": "CMTA Sec. 814."
+  },
+  "2031": {
+    "question": "Fish caught by a Philippine-registered fishing vessel were brought to the Philippines by a foreign-registered cargo vessel not attached to the fishing vessel. Do they qualify as conditionally exempt under Sec. 800(a)?",
+    "choices": {
+      "A": "No, they must be imported on the same Philippine vessel or crafts attached to it",
+      "B": "Yes, provided the crew of the carrying vessel are Filipinos",
+      "C": "Yes, because the fishing vessel is of Philippine registry",
+      "D": "Yes, provided the fish were not processed"
+    },
+    "correct": "A",
+    "note": "CMTA Sec. 800(a)."
+  },
+  "2032": {
+    "question": "Undeveloped films exposed abroad by resident Filipino citizens are re-imported. Aside from identification that they are the same films previously exported, what is required?",
+    "choices": {
+      "A": "Affidavit by the leading actors",
+      "B": "Affidavit by a disinterested third party",
+      "C": "Affidavit by the importer",
+      "D": "Certificate of Origin from the foreign country"
+    },
+    "correct": "C",
+    "note": "CMTA Sec. 800(k)."
+  },
+  "2033": {
+    "question": "A foreign consultant's contract with the Philippine government ends. Within what period must the conditionally exempt goods be exported, without extension?",
+    "choices": {
+      "A": "Thirty (30) days after the expiration of the contract",
+      "B": "Three (3) months from acceptance of the goods declaration",
+      "C": "Six (6) months from arrival in the Philippines",
+      "D": "Three (3) months after the expiration of the term or contract"
+    },
+    "correct": "D",
+    "note": "CMTA Sec. 800, paragraph on foreign consultants and experts."
+  },
+  "2034": {
+    "question": "A foreign machine is brought in for reconditioning and will be re-exported. What security is required?",
+    "choices": {
+      "A": "Fifty percent (50%) of the duties, taxes and other charges",
+      "B": "One hundred percent (100%) of the duties, taxes and other charges",
+      "C": "No security, since the machine is for re-export",
+      "D": "One hundred fifty percent (150%) of the duties and taxes"
+    },
+    "correct": "B",
+    "note": "CMTA Sec. 800(d)."
+  },
+  "2035": {
+    "question": "Salvage equipment not available locally was admitted with security. What is the re-export period and possible extension?",
+    "choices": {
+      "A": "Six (6) months from acceptance of the goods declaration, extendible by not more than six (6) months",
+      "B": "Three (3) months from discharge, not extendible",
+      "C": "Three (3) months from acceptance, extendible by three (3) months",
+      "D": "One (1) year from arrival, extendible by one (1) year"
+    },
+    "correct": "A",
+    "note": "CMTA Sec. 800(b)."
+  },
+  "2036": {
+    "question": "A returning resident stayed abroad for three (3) years and has not used the privilege in the past six (6) months. What is the maximum value of personal and household effects exempt from duty and tax?",
+    "choices": {
+      "A": "P350,000",
+      "B": "P250,000",
+      "C": "P150,000",
+      "D": "P100,000"
+    },
+    "correct": "C",
+    "note": "CMTA Sec. 800(f): less than five years abroad."
+  },
+  "2037": {
+    "question": "The duty-free personal and household effects of a returning resident must arrive not later than how many days after the owner's return?",
+    "choices": {
+      "A": "Ninety (90) days",
+      "B": "Sixty (60) days",
+      "C": "Fifteen (15) days",
+      "D": "One hundred eighty (180) days"
+    },
+    "correct": "B",
+    "note": "CMTA Sec. 800(f)."
+  },
+  "2038": {
+    "question": "Goods donated to a relief organization for free distribution to the needy are claimed as duty exempt. Certification may come from which agencies, as applicable?",
+    "choices": {
+      "A": "DOF, BIR or BSP",
+      "B": "DTI, DOLE or DILG",
+      "C": "DFA, DND or DOJ",
+      "D": "DSWD, DepEd or DOH"
+    },
+    "correct": "D",
+    "note": "CMTA Sec. 800(m)."
+  },
+  "2039": {
+    "question": "An importer states in writing to the District Collector the intention to abandon a shipment. What is the effect?",
+    "choices": {
+      "A": "The carrier becomes the owner of the goods",
+      "B": "The goods are returned to the supplier automatically",
+      "C": "The goods become property of the government",
+      "D": "The importer may reclaim them any time before auction"
+    },
+    "correct": "C",
+    "note": "CMTA Secs. 1129(a) and 1130."
+  },
+  "2040": {
+    "question": "The importer paid the assessed duties but, after due notice, did not claim the goods. After how many days from payment are they deemed abandoned?",
+    "choices": {
+      "A": "Fifteen (15) days",
+      "B": "Thirty (30) days",
+      "C": "Sixty (60) days",
+      "D": "Ninety (90) days"
+    },
+    "correct": "B",
+    "note": "CMTA Sec. 1129(d)."
+  },
+  "2041": {
+    "question": "Goods were impliedly abandoned but the Bureau has not yet disposed of them. Within what period after the prescribed period lapses may the owner reclaim them?",
+    "choices": {
+      "A": "Sixty (60) days",
+      "B": "One (1) year",
+      "C": "Five (5) days",
+      "D": "Thirty (30) days"
+    },
+    "correct": "D",
+    "note": "CMTA Sec. 1130: all legal requirements, duties, taxes, fees and expenses must be settled."
+  },
+  "2042": {
+    "question": "A consignee receives due notice but still fails to file the goods declaration within the period allowed by law. The shipment is:",
+    "choices": {
+      "A": "Expressly abandoned",
+      "B": "Converted into a warehousing entry",
+      "C": "Automatically released under tentative assessment",
+      "D": "Impliedly abandoned"
+    },
+    "correct": "D",
+    "note": "CMTA Sec. 1129(b)."
+  },
+  "2043": {
+    "question": "A protest against the assessment must be filed with the Commissioner:",
+    "choices": {
+      "A": "When payment is made or within fifteen (15) days thereafter",
+      "B": "Within one (1) year from lodgement",
+      "C": "Within sixty (60) days from release of the goods",
+      "D": "Within thirty (30) days from discharge of the goods"
+    },
+    "correct": "A",
+    "note": "CMTA Sec. 1106."
+  },
+  "2044": {
+    "question": "A party adversely affected by an appealable ruling of the Commissioner may appeal to the Court of Tax Appeals within:",
+    "choices": {
+      "A": "Ninety (90) days",
+      "B": "Thirty (30) days",
+      "C": "Ten (10) days",
+      "D": "Sixty (60) days"
+    },
+    "correct": "B",
+    "note": "CMTA Sec. 1104."
+  },
+  "2045": {
+    "question": "An overpayment of duty due to an error in assessment amounts to P3,000. Under the CMTA, will a refund be granted?",
+    "choices": {
+      "A": "No, because the amount is below P5,000",
+      "B": "Yes, any overpayment is refundable",
+      "C": "Yes, but only as a tax credit",
+      "D": "No, because assessment errors are never refundable"
+    },
+    "correct": "A",
+    "note": "CMTA Sec. 903; the P5,000 floor may be adjusted by the Secretary of Finance."
+  },
+  "2046": {
+    "question": "To claim drawback on imported materials used in manufactured goods, exportation must be made within what period from importation?",
+    "choices": {
+      "A": "Six (6) months",
+      "B": "One (1) year",
+      "C": "Three (3) years",
+      "D": "Two (2) years"
+    },
+    "correct": "B",
+    "note": "CMTA Sec. 900."
+  },
+  "2047": {
+    "question": "The drawback or refund of duty on imported fuel used to propel vessels engaged in trade with foreign countries shall not exceed:",
+    "choices": {
+      "A": "99% of the duty",
+      "B": "110% of the duty",
+      "C": "50% of the duty",
+      "D": "75% of the duty"
+    },
+    "correct": "A",
+    "note": "CMTA Sec. 900(a)."
+  },
+  "2048": {
+    "question": "A post clearance audit may cover a goods declaration within how many years from final payment of duties and taxes or customs clearance?",
+    "choices": {
+      "A": "Five (5) years",
+      "B": "Three (3) years",
+      "C": "Ten (10) years",
+      "D": "One (1) year"
+    },
+    "correct": "B",
+    "note": "CMTA Sec. 1000."
+  },
+  "2049": {
+    "question": "How long must a customs broker keep records of a goods declaration?",
+    "choices": {
+      "A": "Ten (10) years from registration with the BOC",
+      "B": "Three (3) years from the date of filing of the goods declaration",
+      "C": "Five (5) years from arrival of the vessel",
+      "D": "One (1) year from release of the goods"
+    },
+    "correct": "B",
+    "note": "CMTA Sec. 1003."
+  },
+  "2050": {
+    "question": "A post clearance audit finds a deficiency due to the importer's negligence. What is the fine?",
+    "choices": {
+      "A": "Six (6) times the revenue loss",
+      "B": "50% of the revenue loss",
+      "C": "125% of the revenue loss",
+      "D": "250% of the revenue loss"
+    },
+    "correct": "C",
+    "note": "CMTA Sec. 1005."
+  },
+  "2051": {
+    "question": "The reduction or cancellation, in whole or in part, of duties and taxes that have not yet been paid is called:",
+    "choices": {
+      "A": "Compromise",
+      "B": "Drawback",
+      "C": "Abatement",
+      "D": "Refund"
+    },
+    "correct": "C",
+    "note": "CMTA Sec. 102(a)."
+  },
+  "2052": {
+    "question": "The return, in whole or in part, of duties and taxes already paid is called:",
+    "choices": {
+      "A": "Reexportation",
+      "B": "Refund",
+      "C": "Abatement",
+      "D": "Security"
+    },
+    "correct": "B",
+    "note": "CMTA Sec. 102."
+  },
+  "2053": {
+    "question": "Goods in free circulation in the Philippines that leave the country to stay permanently abroad undergo:",
+    "choices": {
+      "A": "Actual or outright exportation",
+      "B": "Transshipment",
+      "C": "Customs transit",
+      "D": "Reexportation"
+    },
+    "correct": "A",
+    "note": "CMTA Sec. 102(b)."
+  },
+  "2054": {
+    "question": "The act of bringing imported goods, directly or through transit, into a free zone is called:",
+    "choices": {
+      "A": "Lodgement",
+      "B": "Admission",
+      "C": "Release",
+      "D": "Clearance"
+    },
+    "correct": "B",
+    "note": "CMTA Sec. 102(c)."
+  },
+  "2055": {
+    "question": "Which term means an accredited trade participant that meets international standards for a secure supply chain?",
+    "choices": {
+      "A": "Authorized Economic Operator",
+      "B": "Value Added Service Provider",
+      "C": "Non-Vessel Operating Common Carrier",
+      "D": "Super Green Lane broker"
+    },
+    "correct": "A",
+    "note": "CMTA Sec. 102(g)."
+  },
+  "2056": {
+    "question": "The completion of customs formalities needed to let goods enter for consumption, be warehoused, transit, be exported or move to another procedure is called:",
+    "choices": {
+      "A": "Clearance",
+      "B": "Assessment",
+      "C": "Lodgement",
+      "D": "Appraisal"
+    },
+    "correct": "A",
+    "note": "CMTA Sec. 102(k)."
+  },
+  "2057": {
+    "question": "Which best describes a 'customs officer' under the CMTA?",
+    "choices": {
+      "A": "Any employee of the Department of Finance",
+      "B": "Any clerical employee assigned at a port",
+      "C": "A licensed customs broker dealing with the Bureau",
+      "D": "A Bureau official who exercises discretion and is not doing purely clerical work"
+    },
+    "correct": "D",
+    "note": "CMTA Sec. 102(p)."
+  },
+  "2058": {
+    "question": "Registering a goods declaration with the Bureau is known as:",
+    "choices": {
+      "A": "Liquidation",
+      "B": "Release",
+      "C": "Assessment",
+      "D": "Lodgement"
+    },
+    "correct": "D",
+    "note": "CMTA Sec. 102(dd)."
+  },
+  "2059": {
+    "question": "A carrier that issues its own transport documents, often for less-than-container-load shipments, with or without owning vessels is a:",
+    "choices": {
+      "A": "Customs broker",
+      "B": "Non-Vessel Operating Common Carrier",
+      "C": "Customs facility operator",
+      "D": "Arrastre operator"
+    },
+    "correct": "B",
+    "note": "CMTA Sec. 102(ee)."
+  },
+  "2060": {
+    "question": "Importing goods without the required documents or without clearance through customs, to evade duties and taxes, is:",
+    "choices": {
+      "A": "Misclassification",
+      "B": "Constructive importation",
+      "C": "Outright smuggling",
+      "D": "Technical smuggling"
+    },
+    "correct": "C",
+    "note": "CMTA Sec. 102(ff)."
+  },
+  "2061": {
+    "question": "An importer declares a false quantity and value in the goods declaration to lower the taxes due. This is:",
+    "choices": {
+      "A": "Transshipment",
+      "B": "Technical smuggling",
+      "C": "Abandonment",
+      "D": "Outright smuggling"
+    },
+    "correct": "B",
+    "note": "CMTA Sec. 102(pp)."
+  },
+  "2062": {
+    "question": "The action by the Bureau that places goods under clearance at the disposal of the party concerned is:",
+    "choices": {
+      "A": "Admission",
+      "B": "Release of goods",
+      "C": "Entry",
+      "D": "Lodgement"
+    },
+    "correct": "B",
+    "note": "CMTA Sec. 102(kk)."
+  },
+  "2063": {
+    "question": "Releasing goods that are the subject of a dispute after a cash bond equal to the duties and taxes due is posted is called:",
+    "choices": {
+      "A": "Advance clearance",
+      "B": "Tentative release",
+      "C": "Conditional importation",
+      "D": "Provisional lodgement"
+    },
+    "correct": "B",
+    "note": "CMTA Sec. 102(qq)."
+  },
+  "2064": {
+    "question": "The movement of goods under customs control from one customs office to another is called:",
+    "choices": {
+      "A": "Admission",
+      "B": "Reexportation",
+      "C": "Transshipment",
+      "D": "Transit"
+    },
+    "correct": "D",
+    "note": "CMTA Sec. 102(rr)."
+  },
+  "2065": {
+    "question": "Goods are moved under customs control from the importing means of transport to the exporting one within the same customs office. This is:",
+    "choices": {
+      "A": "Warehousing",
+      "B": "Transshipment",
+      "C": "Admission",
+      "D": "Transit"
+    },
+    "correct": "B",
+    "note": "CMTA Sec. 102(ss)."
+  },
+  "2066": {
+    "question": "A person who deals with the Bureau for and on behalf of another in importing, exporting, moving or storing goods is a:",
+    "choices": {
+      "A": "Traveler",
+      "B": "Foreign exporter",
+      "C": "Customs officer",
+      "D": "Third party"
+    },
+    "correct": "D",
+    "note": "CMTA Sec. 102(uu)."
+  },
+  "2067": {
+    "question": "The place where a vessel or aircraft unloads shipments for dispatch to the consignees is the:",
+    "choices": {
+      "A": "Port of loading",
+      "B": "Free zone",
+      "C": "Port of discharge",
+      "D": "Customs warehouse"
+    },
+    "correct": "C",
+    "note": "CMTA Sec. 102(ii)."
+  },
+  "2068": {
+    "question": "Which statement about conditional importation is correct?",
+    "choices": {
+      "A": "The goods may be freely sold once released",
+      "B": "The goods become permanently duty free upon arrival",
+      "C": "Duties are relieved on condition that the goods are re-exported within a set period without substantial change",
+      "D": "The goods must be substantially transformed before re-export"
+    },
+    "correct": "C",
+    "note": "CMTA Sec. 102(m)."
+  },
+  "2069": {
+    "question": "Unpaid duties and taxes accrue legal interest from final assessment at what rate?",
+    "choices": {
+      "A": "25% per annum",
+      "B": "6% per annum",
+      "C": "20% per annum",
+      "D": "12% per annum"
+    },
+    "correct": "C",
+    "note": "CMTA Sec. 104."
+  },
+  "2070": {
+    "question": "As a rule, imported goods for consumption are subject to the duty rates in force on:",
+    "choices": {
+      "A": "The date of importation",
+      "B": "The date of shipment from the exporting country",
+      "C": "The date the goods leave customs custody",
+      "D": "The date of the purchase order"
+    },
+    "correct": "A",
+    "note": "CMTA Sec. 105."
+  },
+  "2071": {
+    "question": "For goods withdrawn from a warehouse for consumption, the applicable duty rate is the one in force on:",
+    "choices": {
+      "A": "The date of withdrawal",
+      "B": "The date the goods were loaded abroad",
+      "C": "The date of the warehouse operator's accreditation",
+      "D": "The date of the commercial invoice"
+    },
+    "correct": "A",
+    "note": "CMTA Sec. 105."
+  },
+  "2072": {
+    "question": "Goods are sold at a customs public auction. Which duty rate applies?",
+    "choices": {
+      "A": "The rate in force on the date of seizure",
+      "B": "The rate in force on the date of importation",
+      "C": "The rate in force on the date of the auction",
+      "D": "The rate in force on the date of abandonment"
+    },
+    "correct": "C",
+    "note": "CMTA Sec. 105."
+  },
+  "2073": {
+    "question": "Which of the following is NOT listed as a possible declarant?",
+    "choices": {
+      "A": "The importer",
+      "B": "An authorized customs broker",
+      "C": "The exporter",
+      "D": "The arrastre operator"
+    },
+    "correct": "D",
+    "note": "CMTA Sec. 106."
+  },
+  "2074": {
+    "question": "A licensed customs broker signs a goods declaration for an importer. Which statement is correct?",
+    "choices": {
+      "A": "The broker answers for the accuracy of the declaration but not for payment of the duties and taxes",
+      "B": "The broker answers for both and the importer for neither",
+      "C": "The broker answers for payment but not for accuracy",
+      "D": "The broker answers for neither accuracy nor payment"
+    },
+    "correct": "A",
+    "note": "CMTA Sec. 107."
+  },
+  "2075": {
+    "question": "How does the CMTA treat inadvertent errors in a goods declaration made without fraud or gross negligence?",
+    "choices": {
+      "A": "No substantial penalties are imposed",
+      "B": "The goods are automatically forfeited",
+      "C": "A 500% surcharge is imposed",
+      "D": "The declarant's accreditation is revoked"
+    },
+    "correct": "A",
+    "note": "CMTA Sec. 108."
+  },
+  "2076": {
+    "question": "A decision or advance ruling requested from the Bureau is due within how many days from submission of the required documents?",
+    "choices": {
+      "A": "Ninety (90) days",
+      "B": "Ten (10) days",
+      "C": "Thirty (30) days",
+      "D": "Sixty (60) days"
+    },
+    "correct": "C",
+    "note": "CMTA Sec. 113."
+  },
+  "2077": {
+    "question": "A party adversely affected by a decision of the Bureau has how long from receipt to appeal under the general right of appeal?",
+    "choices": {
+      "A": "Forty-five (45) days",
+      "B": "Sixty (60) days",
+      "C": "Five (5) days",
+      "D": "Fifteen (15) days"
+    },
+    "correct": "D",
+    "note": "CMTA Sec. 114."
+  },
+  "2078": {
+    "question": "Which statement about free importation and exportation is correct?",
+    "choices": {
+      "A": "Goods may move without permits or licenses unless a law or regulation provides otherwise",
+      "B": "Permits are required only for goods above P50,000",
+      "C": "All goods need an import permit",
+      "D": "Only government goods may move without permits"
+    },
+    "correct": "A",
+    "note": "CMTA Sec. 116."
+  },
+  "2079": {
+    "question": "Which of the following is a PROHIBITED importation under Sec. 118?",
+    "choices": {
+      "A": "Adulterated or misbranded food or drugs",
+      "B": "Lottery and sweepstakes tickets",
+      "C": "Firearms and ammunition",
+      "D": "Opium pipes"
+    },
+    "correct": "A",
+    "note": "CMTA Secs. 118-119: the other three are listed as restricted."
+  },
+  "2080": {
+    "question": "Which of the following is a RESTRICTED importation, allowed only when authorized by law or regulation?",
+    "choices": {
+      "A": "Materials advocating treason or rebellion",
+      "B": "Obscene or immoral materials",
+      "C": "Explosives and firearms",
+      "D": "Infringing goods"
+    },
+    "correct": "C",
+    "note": "CMTA Secs. 118-119."
+  },
+  "2081": {
+    "question": "After a declaration of calamity, which treatment applies to relief consignments?",
+    "choices": {
+      "A": "Priority and simplified procedures, including clearance outside regular working hours",
+      "B": "Formal entry with no provisional declaration allowed",
+      "C": "Automatic forfeiture if unclaimed within one day",
+      "D": "Full physical examination of every package"
+    },
+    "correct": "A",
+    "note": "CMTA Sec. 120."
+  },
+  "2082": {
+    "question": "Relief consignments are exempt from duties and taxes when imported:",
+    "choices": {
+      "A": "At any time by any private company",
+      "B": "Only if carried by a Philippine vessel",
+      "C": "Only for resale at low prices",
+      "D": "During a state of calamity and intended for a specific calamity area for its victims"
+    },
+    "correct": "D",
+    "note": "CMTA Sec. 121."
+  },
+  "2083": {
+    "question": "District Collectors and assessors may not be assigned in the same area for more than:",
+    "choices": {
+      "A": "Three (3) years",
+      "B": "Six (6) years",
+      "C": "Five (5) years",
+      "D": "One (1) year"
+    },
+    "correct": "A",
+    "note": "CMTA Sec. 201."
+  },
+  "2084": {
+    "question": "Interpretations of the CMTA made by the Commissioner are subject to review by the:",
+    "choices": {
+      "A": "Tariff Commission",
+      "B": "Secretary of Trade and Industry",
+      "C": "Secretary of Finance",
+      "D": "District Collector"
+    },
+    "correct": "C",
+    "note": "CMTA Sec. 201."
+  },
+  "2085": {
+    "question": "Who may open or close a port of entry?",
+    "choices": {
+      "A": "The Commissioner of Customs alone",
+      "B": "The District Collector, with approval of the port authority",
+      "C": "The President, upon recommendation of the Secretary of Finance",
+      "D": "The Secretary of Transportation"
+    },
+    "correct": "C",
+    "note": "CMTA Sec. 208."
+  },
+  "2086": {
+    "question": "The designation of an acting District Collector must be reported to the Commissioner within:",
+    "choices": {
+      "A": "Three (3) days",
+      "B": "Five (5) days",
+      "C": "Twenty-four (24) hours",
+      "D": "Fifteen (15) days"
+    },
+    "correct": "C",
+    "note": "CMTA Sec. 211."
+  },
+  "2087": {
+    "question": "Customs officers need to search a dwelling house. What is required?",
+    "choices": {
+      "A": "A mission order from the Commissioner only",
+      "B": "A search warrant issued by a judge",
+      "C": "A written order of the District Collector only",
+      "D": "No authority, as customs police power covers dwellings"
+    },
+    "correct": "B",
+    "note": "CMTA Sec. 220."
+  },
+  "2088": {
+    "question": "A pursuit of a vessel begins in Philippine territorial waters and the vessel flees to the high seas. What may customs do?",
+    "choices": {
+      "A": "End the pursuit at the territorial limit",
+      "B": "Wait until the vessel returns to port",
+      "C": "Refer the matter only to the flag state",
+      "D": "Continue the pursuit and seize the vessel on the high seas"
+    },
+    "correct": "D",
+    "note": "CMTA Sec. 300."
+  },
+  "2089": {
+    "question": "Who may declare premises to be subject to customs jurisdiction, by executive order?",
+    "choices": {
+      "A": "The Secretary of Finance",
+      "B": "The District Collector",
+      "C": "The Commissioner of Customs",
+      "D": "The President"
+    },
+    "correct": "D",
+    "note": "CMTA Sec. 304."
+  },
+  "2090": {
+    "question": "Who appoints the Commissioner of Customs?",
+    "choices": {
+      "A": "The Secretary of Finance",
+      "B": "The President",
+      "C": "The Civil Service Commission",
+      "D": "The Commission on Appointments"
+    },
+    "correct": "B",
+    "note": "CMTA Sec. 200."
+  },
+  "2091": {
+    "question": "Vessels and aircraft engaged in foreign trade must use:",
+    "choices": {
+      "A": "Private wharves only",
+      "B": "Any port chosen by the master",
+      "C": "Any free zone pier",
+      "D": "Designated ports of entry"
+    },
+    "correct": "D",
+    "note": "CMTA Sec. 1201."
+  },
+  "2092": {
+    "question": "Unauthorized tugboats and other craft must keep what minimum distance from an arriving vessel in foreign trade?",
+    "choices": {
+      "A": "10 meters",
+      "B": "50 meters",
+      "C": "500 meters",
+      "D": "100 meters"
+    },
+    "correct": "B",
+    "note": "CMTA Sec. 1202."
+  },
+  "2093": {
+    "question": "Which of these must the master present to the boarding officers when the vessel enters?",
+    "choices": {
+      "A": "The goods declaration of each consignee",
+      "B": "The Tax Exemption Indorsement",
+      "C": "The stowage plan",
+      "D": "The importer's income tax return"
+    },
+    "correct": "C",
+    "note": "CMTA Sec. 1203."
+  },
+  "2094": {
+    "question": "How must the electronic copy of the cargo manifest from a foreign port be submitted?",
+    "choices": {
+      "A": "After assessment of all goods declarations",
+      "B": "Only upon request of the consignee",
+      "C": "In advance, within the cut-off period set by the Bureau",
+      "D": "Thirty (30) days after unloading"
+    },
+    "correct": "C",
+    "note": "CMTA Sec. 1204."
+  },
+  "2095": {
+    "question": "At which port or ports are TWO hard copies of the manifest required?",
+    "choices": {
+      "A": "Subic and Clark only",
+      "B": "All ports of entry",
+      "C": "Port of Cebu and Port of Davao",
+      "D": "Port of Manila and Manila International Container Port"
+    },
+    "correct": "D",
+    "note": "CMTA Sec. 1204: other ports require one."
+  },
+  "2096": {
+    "question": "A cargo manifest is written in a foreign language other than English. What is required?",
+    "choices": {
+      "A": "The vessel must be denied entry",
+      "B": "It must come with an English translation",
+      "C": "It is accepted as is",
+      "D": "It must be rewritten in Filipino only"
+    },
+    "correct": "B",
+    "note": "CMTA Sec. 1205."
+  },
+  "2097": {
+    "question": "A vessel departs before entry is made and no weather or other necessity forced it. What may the District Collector do?",
+    "choices": {
+      "A": "Forfeit all cargo of other ports",
+      "B": "Nothing, since it has not yet entered",
+      "C": "Cancel the master's passport",
+      "D": "Arrest the vessel and bring it back"
+    },
+    "correct": "D",
+    "note": "CMTA Sec. 1209."
+  },
+  "2098": {
+    "question": "Physical inspection of goods covered by an alert order must be done within:",
+    "choices": {
+      "A": "12 hours",
+      "B": "5 days",
+      "C": "48 hours",
+      "D": "15 days"
+    },
+    "correct": "C",
+    "note": "CMTA Sec. 1111."
+  },
+  "2099": {
+    "question": "For PERISHABLE goods, within what period must the District Collector issue a release order or a warrant of seizure?",
+    "choices": {
+      "A": "Fifteen (15) days",
+      "B": "Five (5) days",
+      "C": "Two (2) days",
+      "D": "Ten (10) days"
+    },
+    "correct": "C",
+    "note": "CMTA Sec. 1116: five days for other goods."
+  },
+  "2100": {
+    "question": "Who has authority to issue a warrant of seizure and detention, upon probable cause?",
+    "choices": {
+      "A": "The District Collector",
+      "B": "The arrastre operator",
+      "C": "The customs examiner",
+      "D": "The Secretary of Trade and Industry"
+    },
+    "correct": "A",
+    "note": "CMTA Sec. 1117."
+  },
+  "2101": {
+    "question": "No owner or agent of seized property appears within how many days after service of the warrant before it is forfeited?",
+    "choices": {
+      "A": "Thirty (30) days",
+      "B": "Fifteen (15) days",
+      "C": "Sixty (60) days",
+      "D": "Five (5) days"
+    },
+    "correct": "B",
+    "note": "CMTA Sec. 1121."
+  },
+  "2102": {
+    "question": "In forfeiture proceedings, who carries the burden of proof?",
+    "choices": {
+      "A": "The customs examiner",
+      "B": "The District Collector",
+      "C": "The Commissioner",
+      "D": "The claimant"
+    },
+    "correct": "D",
+    "note": "CMTA Sec. 1123."
+  },
+  "2103": {
+    "question": "In which case is settlement of a forfeiture by payment of fine NOT allowed?",
+    "choices": {
+      "A": "When the goods arrived by air",
+      "B": "When the goods are machinery",
+      "C": "When the importer is a first-time importer",
+      "D": "When there is fraud"
+    },
+    "correct": "D",
+    "note": "CMTA Sec. 1124."
+  },
+  "2104": {
+    "question": "The fine offered to settle a forfeiture case is equivalent to what percentage of the landed cost?",
+    "choices": {
+      "A": "10%",
+      "B": "30%",
+      "C": "50%",
+      "D": "100%"
+    },
+    "correct": "B",
+    "note": "CMTA Sec. 1124."
+  },
+  "2105": {
+    "question": "The redemption value of forfeited goods is what percentage of the landed cost?",
+    "choices": {
+      "A": "30%",
+      "B": "50%",
+      "C": "250%",
+      "D": "100%"
+    },
+    "correct": "D",
+    "note": "CMTA Sec. 1124."
+  },
+  "2106": {
+    "question": "Whose approval is needed to settle a forfeiture case by fine or redemption?",
+    "choices": {
+      "A": "The Commissioner of Customs",
+      "B": "The port operator",
+      "C": "The Tariff Commission",
+      "D": "The President"
+    },
+    "correct": "A",
+    "note": "CMTA Sec. 1124."
+  },
+  "2107": {
+    "question": "Within how many days from receipt of the District Collector's decision in a forfeiture case (non-perishable goods) may the party appeal to the Commissioner?",
+    "choices": {
+      "A": "Fifteen (15) days",
+      "B": "Thirty (30) days",
+      "C": "Sixty (60) days",
+      "D": "Five (5) days"
+    },
+    "correct": "A",
+    "note": "CMTA Sec. 1126: five days for perishable goods."
+  },
+  "2108": {
+    "question": "A District Collector's forfeiture decision is adverse to the government. What happens?",
+    "choices": {
+      "A": "It is reviewed only if the claimant appeals",
+      "B": "It goes directly to the Supreme Court",
+      "C": "It is automatically reviewed by the Commissioner",
+      "D": "It becomes final at once"
+    },
+    "correct": "C",
+    "note": "CMTA Sec. 1127."
+  },
+  "2109": {
+    "question": "A goods declaration was filed but, after due notice, the assessed duties remain unpaid. After how many days from final assessment are the goods deemed abandoned?",
+    "choices": {
+      "A": "Forty-five (45) days",
+      "B": "Five (5) days",
+      "C": "Fifteen (15) days",
+      "D": "Ninety (90) days"
+    },
+    "correct": "C",
+    "note": "CMTA Sec. 1129(c)."
+  },
+  "2110": {
+    "question": "Which of the following CANNOT be the subject of compromise by the Commissioner?",
+    "choices": {
+      "A": "Forfeiture cases",
+      "B": "Fines",
+      "C": "Surcharges",
+      "D": "Fines and surcharges approved by the Secretary of Finance"
+    },
+    "correct": "A",
+    "note": "CMTA Sec. 1131."
+  },
+  "2111": {
+    "question": "Distraint and levy are NOT allowed when the duties and taxes involved are not more than:",
+    "choices": {
+      "A": "P5,000",
+      "B": "P10,000",
+      "C": "P100,000",
+      "D": "P50,000"
+    },
+    "correct": "B",
+    "note": "CMTA Sec. 1132."
+  },
+  "2112": {
+    "question": "When may the Commissioner place a delinquent importer's property under constructive distraint?",
+    "choices": {
+      "A": "When the importer changes customs brokers",
+      "B": "When the importer is retiring from business, leaving, or concealing assets",
+      "C": "When the importer pays under protest",
+      "D": "When the importer files an appeal on time"
+    },
+    "correct": "B",
+    "note": "CMTA Sec. 1133."
+  },
+  "2113": {
+    "question": "No criminal case under the CMTA may be filed without the approval of the:",
+    "choices": {
+      "A": "District Collector",
+      "B": "Commissioner of Customs",
+      "C": "Tariff Commission",
+      "D": "Secretary of Foreign Affairs"
+    },
+    "correct": "B",
+    "note": "CMTA Sec. 1138."
+  },
+  "2114": {
+    "question": "Which of the following is NOT subject to disposition by the Bureau?",
+    "choices": {
+      "A": "Goods under a provisional declaration still within the period to complete it",
+      "B": "Abandoned goods",
+      "C": "Forfeited goods after liability is established",
+      "D": "Warehoused goods not withdrawn within the allowed period"
+    },
+    "correct": "A",
+    "note": "CMTA Sec. 1139."
+  },
+  "2115": {
+    "question": "Public auction of goods for disposition is held within 30 days after a posted and published notice of how many days?",
+    "choices": {
+      "A": "Ten (10) days",
+      "B": "Three (3) days",
+      "C": "Forty-five (45) days",
+      "D": "Twenty (20) days"
+    },
+    "correct": "A",
+    "note": "CMTA Sec. 1141."
+  },
+  "2116": {
+    "question": "Which persons are barred from bidding in customs auctions?",
+    "choices": {
+      "A": "All government employees",
+      "B": "Customs officers, their spouses, and relatives within the fourth degree",
+      "C": "All accredited importers",
+      "D": "All licensed customs brokers"
+    },
+    "correct": "B",
+    "note": "CMTA Sec. 1142."
+  },
+  "2117": {
+    "question": "In applying the proceeds of an auction of abandoned goods, which is paid first?",
+    "choices": {
+      "A": "Freight and lighterage",
+      "B": "Arrastre and storage charges",
+      "C": "Appraisal and sale costs",
+      "D": "Customs duties"
+    },
+    "correct": "D",
+    "note": "CMTA Sec. 1143."
+  },
+  "2118": {
+    "question": "Certified perishable goods may be sold at auction after a notice of how many days?",
+    "choices": {
+      "A": "Fifteen (15) days",
+      "B": "Thirty (30) days",
+      "C": "Ten (10) days",
+      "D": "Three (3) days"
+    },
+    "correct": "D",
+    "note": "CMTA Sec. 1144."
+  },
+  "2119": {
+    "question": "To which agency are forfeited explosives turned over?",
+    "choices": {
+      "A": "Armed Forces of the Philippines",
+      "B": "Department of Trade and Industry",
+      "C": "Dangerous Drugs Board",
+      "D": "Bangko Sentral ng Pilipinas"
+    },
+    "correct": "A",
+    "note": "CMTA Sec. 1147."
+  },
+  "2120": {
+    "question": "To which agency are forfeited narcotics and opium pipes turned over?",
+    "choices": {
+      "A": "Armed Forces of the Philippines",
+      "B": "Dangerous Drugs Board",
+      "C": "Tariff Commission",
+      "D": "Bangko Sentral ng Pilipinas"
+    },
+    "correct": "B",
+    "note": "CMTA Sec. 1147."
+  },
+  "2121": {
+    "question": "Unsold goods may be donated, officially used, re-exported or sold by negotiation after how many failed public biddings?",
+    "choices": {
+      "A": "Three (3)",
+      "B": "Two (2)",
+      "C": "One (1)",
+      "D": "Five (5)"
+    },
+    "correct": "B",
+    "note": "CMTA Sec. 1149, with approval of the Secretary of Finance."
+  },
+  "2122": {
+    "question": "Net proceeds of customs auctions, after the lawful deductions and claims, go to the:",
+    "choices": {
+      "A": "Port operator",
+      "B": "Forfeiture Fund",
+      "C": "Informer's personal account",
+      "D": "District Collector's office fund"
+    },
+    "correct": "B",
+    "note": "CMTA Sec. 1151."
+  },
+  "2123": {
+    "question": "What surcharge applies to misdeclaration, misclassification or undervaluation found without intent to defraud, where a surcharge is due?",
+    "choices": {
+      "A": "250% of the duty and tax due",
+      "B": "500% of the duty and tax due",
+      "C": "25% of the duty and tax due",
+      "D": "125% of the duty and tax due"
+    },
+    "correct": "A",
+    "note": "CMTA Sec. 1400."
+  },
+  "2124": {
+    "question": "The misdeclaration is intentional or fraudulent. What surcharge applies?",
+    "choices": {
+      "A": "500% of the duty and tax due",
+      "B": "250% of the duty and tax due",
+      "C": "100% of the duty and tax due",
+      "D": "300% of the duty and tax due"
+    },
+    "correct": "A",
+    "note": "CMTA Sec. 1400."
+  },
+  "2125": {
+    "question": "No surcharge for misdeclaration is imposed when the discrepancy in duty is:",
+    "choices": {
+      "A": "Less than 50%",
+      "B": "Less than 30%",
+      "C": "Less than 10%",
+      "D": "More than 30%"
+    },
+    "correct": "C",
+    "note": "CMTA Sec. 1400."
+  },
+  "2126": {
+    "question": "A discrepancy of more than what percentage is prima facie evidence of fraud?",
+    "choices": {
+      "A": "50%",
+      "B": "10%",
+      "C": "20%",
+      "D": "30%"
+    },
+    "correct": "D",
+    "note": "CMTA Sec. 1400."
+  },
+  "2127": {
+    "question": "A person refuses to produce records required by the Bureau. What surcharge applies on the dutiable value?",
+    "choices": {
+      "A": "50%",
+      "B": "20%",
+      "C": "100%",
+      "D": "5%"
+    },
+    "correct": "B",
+    "note": "CMTA Sec. 1402."
+  },
+  "2128": {
+    "question": "Dutiable goods found in baggage were not declared. They may be released upon payment of duties plus a surcharge of:",
+    "choices": {
+      "A": "10% of the landed cost",
+      "B": "30% of the landed cost",
+      "C": "250% of the landed cost",
+      "D": "100% of the landed cost"
+    },
+    "correct": "B",
+    "note": "CMTA Sec. 1404."
+  },
+  "2129": {
+    "question": "Unlawful importation where the appraised value exceeds P200 million is punished with:",
+    "choices": {
+      "A": "A fine of P300,000 only",
+      "B": "Suspension of accreditation only",
+      "C": "Six (6) months of imprisonment only",
+      "D": "Reclusion perpetua and a fine of at least P50 million"
+    },
+    "correct": "D",
+    "note": "CMTA Sec. 1401."
+  },
+  "2130": {
+    "question": "What surcharge applies to unauthorized withdrawal of goods from a bonded warehouse?",
+    "choices": {
+      "A": "25%",
+      "B": "10%",
+      "C": "50%",
+      "D": "125%"
+    },
+    "correct": "C",
+    "note": "CMTA Sec. 1422."
+  },
+  "2131": {
+    "question": "Assessed duties are not paid within 15 days of final assessment. What surcharge for late payment initially applies?",
+    "choices": {
+      "A": "30%",
+      "B": "2%",
+      "C": "10%",
+      "D": "50%"
+    },
+    "correct": "C",
+    "note": "CMTA Sec. 1425: 25% if delinquent for more than a year."
+  },
+  "2132": {
+    "question": "Which penalty covers failure to keep the records required by law?",
+    "choices": {
+      "A": "A written reprimand only",
+      "B": "Imprisonment of 1 to 30 days only",
+      "C": "Imprisonment of 3 years and 1 day to 6 years and/or a fine of P1 million",
+      "D": "A fine of P5,000 only"
+    },
+    "correct": "C",
+    "note": "CMTA Sec. 1427."
+  },
+  "2133": {
+    "question": "A general violation of the CMTA or its rules with no specific penalty carries a fine of:",
+    "choices": {
+      "A": "P100,000 to P300,000",
+      "B": "P1,000 to P5,000",
+      "C": "P1 million to P10 million",
+      "D": "P10,000 to P25,000"
+    },
+    "correct": "A",
+    "note": "CMTA Sec. 1430, which also allows imprisonment."
+  },
+  "2134": {
+    "question": "Besides imprisonment and fine, a customs officer convicted of the offenses in Sec. 1431 also suffers:",
+    "choices": {
+      "A": "Perpetual disqualification from public office",
+      "B": "Loss of one year of leave credits",
+      "C": "Suspension for thirty days",
+      "D": "Reassignment to another port"
+    },
+    "correct": "A",
+    "note": "CMTA Sec. 1431."
+  },
+  "2135": {
+    "question": "Customs takes samples of goods during examination. What must be done?",
+    "choices": {
+      "A": "The samples are automatically forfeited",
+      "B": "The importer must buy them back",
+      "C": "Nothing needs to be recorded",
+      "D": "A receipt must be issued for the samples"
+    },
+    "correct": "D",
+    "note": "CMTA Sec. 416."
+  },
+  "2136": {
+    "question": "As a general rule, who bears the expense of customs examination?",
+    "choices": {
+      "A": "The Secretary of Finance",
+      "B": "The foreign exporter in all cases",
+      "C": "The customs examiner",
+      "D": "The importer"
+    },
+    "correct": "D",
+    "note": "CMTA Secs. 419-422."
+  },
+  "2137": {
+    "question": "As a general rule, duty shall not be assessed on:",
+    "choices": {
+      "A": "More than the entered value",
+      "B": "Imported machinery",
+      "C": "Less than the entered value",
+      "D": "The transaction value"
+    },
+    "correct": "C",
+    "note": "CMTA Sec. 428, subject to its exceptions."
+  },
+  "2138": {
+    "question": "For which postal items is a separate goods declaration required?",
+    "choices": {
+      "A": "All postcards",
+      "B": "Items of no commercial value",
+      "C": "Ordinary letters",
+      "D": "Prohibited or regulated goods"
+    },
+    "correct": "D",
+    "note": "CMTA Sec. 438."
+  },
+  "2139": {
+    "question": "The advance clearance program for containerized cargo is:",
+    "choices": {
+      "A": "Limited to government cargo",
+      "B": "Limited to perishable air cargo",
+      "C": "Mandatory for all importers",
+      "D": "Voluntary"
+    },
+    "correct": "D",
+    "note": "CMTA Sec. 440."
+  },
+  "2140": {
+    "question": "What document is required for goods to move under customs transit?",
+    "choices": {
+      "A": "Transit permit",
+      "B": "Tax Exemption Indorsement",
+      "C": "Export declaration",
+      "D": "Certificate of Origin"
+    },
+    "correct": "A",
+    "note": "CMTA Sec. 600."
+  },
+  "2141": {
+    "question": "What is needed to withdraw goods from a customs bonded warehouse?",
+    "choices": {
+      "A": "A search warrant",
+      "B": "A withdrawal permit",
+      "C": "An alert order",
+      "D": "A tax credit certificate"
+    },
+    "correct": "B",
+    "note": "CMTA Sec. 809."
+  },
+  "2142": {
+    "question": "Goods kept in a bonded warehouse within the storage period and not withdrawn for consumption or another dutiable movement are:",
+    "choices": {
+      "A": "Not yet subjected to duty",
+      "B": "Taxed monthly at the full rate",
+      "C": "Charged twice the duty",
+      "D": "Deemed forfeited"
+    },
+    "correct": "A",
+    "note": "CMTA Sec. 812."
+  },
+  "2143": {
+    "question": "How long are bonded warehouse records kept available to the District Collector?",
+    "choices": {
+      "A": "Three (3) years",
+      "B": "Five (5) years",
+      "C": "One (1) year",
+      "D": "Ten (10) years"
+    },
+    "correct": "A",
+    "note": "CMTA Sec. 813."
+  },
+  "2144": {
+    "question": "Which is the general rule for goods in free zones?",
+    "choices": {
+      "A": "They pay half the regular duty",
+      "B": "They are not subject to duty and tax unless another law provides otherwise",
+      "C": "They are exempt only for thirty days",
+      "D": "They pay full duty upon admission"
+    },
+    "correct": "B",
+    "note": "CMTA Sec. 815."
+  },
+  "2145": {
+    "question": "Eligible drawback claims are paid or credited within how many days from receipt of a properly completed claim?",
+    "choices": {
+      "A": "One hundred twenty (120) days",
+      "B": "One (1) year",
+      "C": "Sixty (60) days",
+      "D": "Fifteen (15) days"
+    },
+    "correct": "C",
+    "note": "CMTA Sec. 901."
+  },
+  "2146": {
+    "question": "Obvious clerical errors in the computation of duties may be corrected if discovered within what period after release from customs custody?",
+    "choices": {
+      "A": "Six (6) months",
+      "B": "Fifteen (15) days",
+      "C": "Three (3) years",
+      "D": "One (1) year"
+    },
+    "correct": "D",
+    "note": "CMTA Sec. 912."
+  },
+  "2147": {
+    "question": "An application for an advance ruling must be filed at least how many days before importation?",
+    "choices": {
+      "A": "Thirty (30) days",
+      "B": "One hundred eighty (180) days",
+      "C": "Fifteen (15) days",
+      "D": "Ninety (90) days"
+    },
+    "correct": "D",
+    "note": "CMTA Sec. 1103."
+  },
+  "2148": {
+    "question": "Within how many days from receiving a protest must the Commissioner decide it?",
+    "choices": {
+      "A": "Ten (10) days",
+      "B": "Sixty (60) days",
+      "C": "Thirty (30) days",
+      "D": "Ninety (90) days"
+    },
+    "correct": "C",
+    "note": "CMTA Sec. 1110."
+  },
+  "2149": {
+    "question": "During a post clearance audit, the importer denies access to records. What is the effect?",
+    "choices": {
+      "A": "The declared value is accepted as final",
+      "B": "The goods declaration is deemed withdrawn",
+      "C": "A presumption arises that the transaction value is inaccurate",
+      "D": "The audit is closed"
+    },
+    "correct": "C",
+    "note": "CMTA Sec. 1002."
+  },
+  "2150": {
+    "question": "A protest under the CMTA is limited to which goods?",
+    "choices": {
+      "A": "All goods carried by the same vessel",
+      "B": "The goods covered by one goods declaration",
+      "C": "Any goods of the same tariff heading at any port",
+      "D": "All shipments of the importer within the year"
+    },
+    "correct": "B",
+    "note": "CMTA Sec. 1108."
+  },
+  "_verification_note": "IDs 1002-1444 are the original file; its questions were not all re-checked, and only 1331, 1333, 1334 and 1341 had their answers changed (see each 'note'). IDs 2001-2150 are new and cite their basis in 'note' (RA 10863 from the Supreme Court E-Library copy, CAO 01-2025, and CAO 02-2021 as reported by PortCalls; checked December 2026). Recheck for newer issuances before the exam. Earlier note from the original file: This file was checked against the full text of RA 10863 (CMTA, Sec. 100-800[l]), CMO 06-2020 (Informal Entry/SVI/CPRS), CAO 06-2016 & CMO 15-2017 (Returning Residents/OFW), CAO 02-2022 (ATA Carnet), CAO 01-2017 (traveler de minimis), the Florence Agreement/book duty exemption rules, and official BOC/DOF pages. 11 answers were corrected (each has its own 'note' field with the source). Questions whose specific tested fact (a number, office, form, box, code, or CMTA sub-section beyond 800(l)) could not be confirmed against any of those sources were removed rather than left unverified."
 }

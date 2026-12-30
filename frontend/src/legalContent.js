@@ -145,7 +145,7 @@ export const LEGAL_SECTIONS = [
           "Device limit. One account can be signed in on up to 2 devices at a time.",
           "No copying or scraping. Do not copy, redistribute, resell or scrape the app's explanations, quizzes or other compiled content.",
           "Trial and plans. New accounts get a free trial. After that, access is time-limited and depends on the plan you pay for. Prices, plans and what each plan includes may change.",
-          "Manual payments. Payments are confirmed manually by the admin, so unlocking access may take some time. Keep your reference code until your access is confirmed.",
+          "Manual payments. Payments are confirmed manually by the admin, so unlocking access may take some time. Keep your payment receipt until your access is confirmed.",
           "Service provided \"as is\". We try to keep the app accurate and available, but we make no warranty that it is error-free, uninterrupted or fit for any particular purpose.",
           "Limit of liability. To the extent allowed by law, the developer is not liable for any loss or damage arising from your use of, or reliance on, the app or its content, including AI-generated content.",
           "Misuse. We may suspend or remove access for abuse, sharing, or attempts to bypass the trial, device limit or payment checks.",

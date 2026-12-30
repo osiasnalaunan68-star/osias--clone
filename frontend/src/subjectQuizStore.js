@@ -255,18 +255,47 @@ const defaultDataMap = {
   tcp: defaultTCP,
 };
 
+// Ang JSON na kasama sa app ang "source of truth": kapag nagbago ang laman nito,
+// PINAPALITAN (hindi mine-merge) ang naka-save sa device.
+function hashText(text) {
+  let h = 5381;
+  for (let i = 0; i < text.length; i++) h = (Math.imul(h, 33) + text.charCodeAt(i)) | 0;
+  return String(h);
+}
+
 export function seedDefaultQuizzes() {
   for (const [subjectId, data] of Object.entries(defaultDataMap)) {
-    const existing = getAllEntries(subjectId);
-    if (Object.keys(existing).length === 0) {
+    try {
+      const json = JSON.stringify(data);
+      const hash = hashText(json);
+      const hashKey = `customsLaw_subjectSeed_${subjectId}`;
+      const oldStore = loadStore(subjectId);
+      if (localStorage.getItem(hashKey) === hash && Object.keys(oldStore.entries).length > 0) continue;
+
+      const progress = getSubjectProgress(subjectId);
+      let result;
       try {
-        const jsonString = JSON.stringify(data);
-        const result = importSubjectQuizJson(subjectId, jsonString);
-        const skippedNote = result.skipped.length ? `, skipped ${result.skipped.length} invalid: ${result.skipped.join(", ")}` : "";
-        console.log(`✅ Seeded default quiz for ${subjectId} (${result.count} items${skippedNote})`);
+        clearAllImports(subjectId);
+        result = importSubjectQuizJson(subjectId, json);
       } catch (e) {
-        console.warn(`Failed to seed ${subjectId}:`, e);
+        saveStore(subjectId, oldStore); // ibalik ang luma kung pumalya
+        throw e;
       }
+
+      // Itira lang ang sagot sa mga tanong na hindi nagbago.
+      const entries = getAllEntries(subjectId);
+      const answers = {};
+      for (const [id, answer] of Object.entries(progress.answers)) {
+        if (entries[id] && oldStore.entries[id]?.question === entries[id].question) answers[id] = answer;
+      }
+      const lastIndex = Math.max(0, Object.keys(entries).length - 1);
+      saveSubjectProgress(subjectId, { answers, currentIndex: Math.min(progress.currentIndex, lastIndex) });
+      localStorage.setItem(hashKey, hash);
+
+      const skippedNote = result.skipped.length ? `, skipped ${result.skipped.length} invalid: ${result.skipped.join(", ")}` : "";
+      console.log(`✅ Seeded default quiz for ${subjectId} (${result.count} items${skippedNote})`);
+    } catch (e) {
+      console.warn(`Failed to seed ${subjectId}:`, e);
     }
   }
 }

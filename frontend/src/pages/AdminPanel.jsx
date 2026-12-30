@@ -201,7 +201,7 @@ export default function AdminPanel() {
           const info = getSubjectInfo(d, code, now);
           if (info.lifetime) return; // never shorten a legacy lifetime subject
           const base = info.active ? info.expiresAt : now;
-          const end = base + span;
+          const end = plan.until ? Math.max(base, plan.until) : base + span;
           upd["subscriptions." + code] = true;
           upd["subscriptionExpiry." + code] = end;
           subsPatch[code] = true;
@@ -209,7 +209,8 @@ export default function AdminPanel() {
         });
 
         const curApp = getAppAccessInfo(d, now);
-        const appExpiresAt = (curApp.active ? curApp.expiresAt : now) + span;
+        const from = curApp.active ? curApp.expiresAt : now;
+        const appExpiresAt = plan.until ? Math.max(from, plan.until) : from + span;
         upd.appAccess = { plan: p.plan, expiresAt: appExpiresAt };
         upd.appAccessHistory = arrayUnion({ plan: p.plan, price: 0, referenceCode: p.referenceCode, method: "practice-purchase", approvedAt: now, expiresAt: appExpiresAt, days });
 
@@ -297,6 +298,7 @@ export default function AdminPanel() {
   // now, replacing any remaining time (does not stack). Legacy lifetime subjects
   // are left untouched.
   const restartAccess = async (u) => {
+    if (u.appAccess?.plan === "EXAM2027") { alert("Exam Pass ito, hindi puwedeng i-restart."); return; }
     if (!window.confirm("Restart " + (u.fullName || u.email) + " to a fresh " + PROMO_PLAN.days + " days? Any remaining time will be replaced, not added to.")) return;
     await txn(u.uid + ":acc", u, (d) => {
       const now = serverNow();
@@ -342,7 +344,7 @@ export default function AdminPanel() {
       const fresh = await loadUsers();
       const now = serverNow();
       const expiresAt = now + PROMO_PLAN.days * DAY_MS;
-      const eligible = fresh.filter((u) => !u.isAdmin && getAppAccessInfo(u, now).active);
+      const eligible = fresh.filter((u) => !u.isAdmin && u.appAccess?.plan !== "EXAM2027" && getAppAccessInfo(u, now).active);
 
       if (eligible.length === 0) {
         alert("Walang currently-paid user na ire-restart.");
@@ -507,11 +509,11 @@ export default function AdminPanel() {
     const mismatch = !!planDef && p.price !== planDef.price;
     const copyRef = async () => {
       try {
-        await navigator.clipboard.writeText(p.referenceCode);
+        await navigator.clipboard.writeText(u.email);
         setCopiedRef(p.referenceCode);
         setTimeout(() => setCopiedRef(""), 1200);
       } catch (_) {
-        window.prompt("Copy this:", p.referenceCode);
+        window.prompt("Copy this:", u.email);
       }
     };
     const warn = "rounded-full bg-red-100 px-2 py-0.5 text-[11px] font-semibold text-red-700 dark:bg-red-900/30 dark:text-red-300";
@@ -528,8 +530,7 @@ export default function AdminPanel() {
           {ALL_PLAN_LABELS[p.plan] || p.plan} · ₱{p.price} · {METHOD_LABELS[p.method] || p.method}
         </p>
         <div className="mt-0.5 flex flex-wrap items-center gap-x-2 gap-y-1 text-xs text-slate-500 dark:text-slate-400">
-          <span>Ref: <span className="font-semibold">{p.referenceCode}</span></span>
-          <button onClick={copyRef} className="rounded-full border border-slate-300 px-2 py-0.5 text-[11px] font-semibold text-slate-600 active:bg-slate-100 dark:border-slate-600 dark:text-slate-300">{copiedRef === p.referenceCode ? "Copied ✓" : "Copy"}</button>
+          <button onClick={copyRef} className="rounded-full border border-slate-300 px-2 py-0.5 text-[11px] font-semibold text-slate-600 active:bg-slate-100 dark:border-slate-600 dark:text-slate-300">{copiedRef === p.referenceCode ? "Copied ✓" : "Copy email"}</button>
           <span>· {formatDateTime(p.requestedAt)}</span>
         </div>
         <div className="mt-1.5 flex flex-wrap gap-1.5">
@@ -552,7 +553,7 @@ export default function AdminPanel() {
       <div>
         <h1 className="text-2xl font-bold text-navy-900 dark:text-slate-50">👑 Admin Panel</h1>
         <p className="text-sm text-slate-500 dark:text-slate-400">
-          All Access plans ({PLANS.map((pl) => "₱" + pl.price + "/" + pl.days + "d").join(" · ")}) — grant months, restart to {PROMO_PLAN.days} days, or approve pending payments below.
+          All Access plans ({PLANS.map((pl) => "₱" + pl.price + " (" + pl.validity + ")").join(" · ")}) — grant months, restart to {PROMO_PLAN.days} days, or approve pending payments below.
         </p>
       </div>
 

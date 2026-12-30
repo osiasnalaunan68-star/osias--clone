@@ -1,1 +1,2776 @@
-{}
+{
+  "_batch": "CuBLE 2027 Practice - CL (Customs Laws, Rules, Regulations, Ethics and Customs Broker Practices) - complete set",
+  "_verification_note": "Customs Administration Essentials: IDs 2001-2062. Administrative and Judicial Proceedings: 2101-2154 and 2301 onward. Ethics and Practice: 2201-2230 and 2401 onward. Based on the 2017 PRC syllabus. Sources: RA 10863, RA 9280 and RA 10912 text (some CMTA sections from study-site copies and excerpts); Code of Ethics from a study-site copy; PRC Res. 2286 and BOC issuances from news and agency reports, not the full issuances. Not an official PRC question set.",
+  "2001": {
+    "question": "Which of the following is a declared policy of the State under the CMTA?",
+    "choices": {
+      "A": "To transfer customs administration to private operators",
+      "B": "To raise import duties on all goods to the highest rate",
+      "C": "To require import permits for all goods entering the country",
+      "D": "To protect and enhance government revenue"
+    },
+    "correct": "D",
+    "note": "CMTA Sec. 101"
+  },
+  "2002": {
+    "question": "The reduction or diminution, in whole or in part, of duties and taxes where payment has not been made is called:",
+    "choices": {
+      "A": "Abatement",
+      "B": "Refund",
+      "C": "Drawback",
+      "D": "Compromise"
+    },
+    "correct": "A",
+    "note": "CMTA Sec. 102(a)"
+  },
+  "2003": {
+    "question": "The return, in whole or in part, of duties and taxes already paid on goods is known as:",
+    "choices": {
+      "A": "Abatement",
+      "B": "Refund",
+      "C": "Deferment",
+      "D": "Remission"
+    },
+    "correct": "B",
+    "note": "CMTA Sec. 102(ll)"
+  },
+  "2004": {
+    "question": "The customs procedure applicable to goods in free circulation which leave Philippine territory and are intended to remain permanently outside it is:",
+    "choices": {
+      "A": "Actual or outright exportation",
+      "B": "Reexportation",
+      "C": "Customs transit",
+      "D": "Customs transshipment"
+    },
+    "correct": "A",
+    "note": "CMTA Sec. 102(b)"
+  },
+  "2005": {
+    "question": "The act of bringing imported goods directly or through transit into a free zone is called:",
+    "choices": {
+      "A": "Admission",
+      "B": "Entry",
+      "C": "Clearance",
+      "D": "Lodgement"
+    },
+    "correct": "A",
+    "note": "CMTA Sec. 102(c)"
+  },
+  "2006": {
+    "question": "Areas in the Philippines where customs and tariff laws may be enforced are referred to as:",
+    "choices": {
+      "A": "Customs premises",
+      "B": "Customs territory",
+      "C": "Customs district",
+      "D": "Port of entry"
+    },
+    "correct": "B",
+    "note": "CMTA Sec. 102(q)"
+  },
+  "2007": {
+    "question": "What distinguishes a customs officer from a clerk or employee under the CMTA?",
+    "choices": {
+      "A": "The officer must be a licensed customs broker",
+      "B": "The officer is appointed directly by the President",
+      "C": "The officer's duty involves the exercise of discretion",
+      "D": "The officer's duty is mainly clerical or manual"
+    },
+    "correct": "C",
+    "note": "CMTA Sec. 102(p)"
+  },
+  "2008": {
+    "question": "Under the CMTA, an Authorized Economic Operator (AEO) is accredited by the:",
+    "choices": {
+      "A": "Philippine Economic Zone Authority",
+      "B": "Bureau of Customs",
+      "C": "Tariff Commission",
+      "D": "Department of Trade and Industry"
+    },
+    "correct": "B",
+    "note": "CMTA Sec. 102(g)"
+  },
+  "2009": {
+    "question": "Importing goods without complete customs prescribed importation documents, or without clearance from customs or regulatory agencies, to evade duties and taxes is:",
+    "choices": {
+      "A": "Outright smuggling",
+      "B": "Misclassification",
+      "C": "Technical smuggling",
+      "D": "Undervaluation"
+    },
+    "correct": "A",
+    "note": "CMTA Sec. 102(ff)"
+  },
+  "2010": {
+    "question": "Importing goods by means of a fraudulent, falsified or erroneous declaration of their nature, kind, quality, quantity or weight to reduce or avoid duties and taxes is:",
+    "choices": {
+      "A": "Unlawful transshipment",
+      "B": "Customs diversion",
+      "C": "Outright smuggling",
+      "D": "Technical smuggling"
+    },
+    "correct": "D",
+    "note": "CMTA Sec. 102(pp)"
+  },
+  "2011": {
+    "question": "Goods are transferred under customs control from the importing means of transport to the exporting means of transport within the area of one customs office. This procedure is:",
+    "choices": {
+      "A": "Transshipment",
+      "B": "Transit",
+      "C": "Admission",
+      "D": "Reexportation"
+    },
+    "correct": "A",
+    "note": "CMTA Sec. 102(ss)"
+  },
+  "2012": {
+    "question": "Any person who deals directly with the Bureau for and on behalf of another person regarding the importation, exportation, movement or storage of goods is a:",
+    "choices": {
+      "A": "Carrier",
+      "B": "Freight forwarder",
+      "C": "Consignee",
+      "D": "Third party"
+    },
+    "correct": "D",
+    "note": "CMTA Sec. 102(uu)"
+  },
+  "2013": {
+    "question": "The chief port of entry of a Customs District and the permanent station of its District Collector is the:",
+    "choices": {
+      "A": "Inland customs office",
+      "B": "Principal port of entry",
+      "C": "Port of discharge",
+      "D": "Subport of entry"
+    },
+    "correct": "B",
+    "note": "CMTA Sec. 102(hh)"
+  },
+  "2014": {
+    "question": "Under the flexible clause, an increased protective tariff rate shall in no case be higher than:",
+    "choices": {
+      "A": "200% ad valorem",
+      "B": "100% ad valorem",
+      "C": "10% ad valorem",
+      "D": "50% ad valorem"
+    },
+    "correct": "B",
+    "note": "CMTA Sec. 102(u)"
+  },
+  "2015": {
+    "question": "Under the flexible clause, the additional duty that may be imposed on all imports shall not exceed:",
+    "choices": {
+      "A": "100% ad valorem",
+      "B": "10% ad valorem",
+      "C": "25% ad valorem",
+      "D": "5% ad valorem"
+    },
+    "correct": "B",
+    "note": "CMTA Sec. 102(u)"
+  },
+  "2016": {
+    "question": "When does importation begin?",
+    "choices": {
+      "A": "When the carrying vessel or aircraft enters Philippine territory intending to unload there",
+      "B": "When the goods are discharged at the port of entry",
+      "C": "When the goods declaration is lodged with the Bureau",
+      "D": "When the goods are loaded at the port of exportation on a vessel bound for the Philippines"
+    },
+    "correct": "A",
+    "note": "CMTA Sec. 103"
+  },
+  "2017": {
+    "question": "For dutiable goods, importation is deemed terminated when duties, taxes and other charges have been paid or secured at the port of entry and:",
+    "choices": {
+      "A": "The vessel has completed unloading its cargo",
+      "B": "The goods have been physically examined",
+      "C": "The goods declaration has been lodged",
+      "D": "A legal permit for withdrawal has been granted"
+    },
+    "correct": "D",
+    "note": "CMTA Sec. 103"
+  },
+  "2018": {
+    "question": "Goods previously exported from the Philippines and then imported back are, as a general rule:",
+    "choices": {
+      "A": "Subject to duty upon importation",
+      "B": "Automatically exempt from duty",
+      "C": "Treated as goods in transit",
+      "D": "Prohibited from reentry"
+    },
+    "correct": "A",
+    "note": "CMTA Sec. 104"
+  },
+  "2019": {
+    "question": "Goods admitted into a free zone are later withdrawn into the customs territory. Which duty rate applies?",
+    "choices": {
+      "A": "The rate at the time of exportation to the Philippines",
+      "B": "The rate at the time of admission into the free zone",
+      "C": "The rate at the time of withdrawal",
+      "D": "The lower of the admission and withdrawal rates"
+    },
+    "correct": "C",
+    "note": "CMTA Sec. 105"
+  },
+  "2020": {
+    "question": "For goods sold at customs public auction, the applicable duty rate is the rate on the date of the:",
+    "choices": {
+      "A": "Auction",
+      "B": "Lodgement of the goods declaration",
+      "C": "Abandonment of the goods",
+      "D": "Arrival of the carrying vessel"
+    },
+    "correct": "A",
+    "note": "CMTA Sec. 105"
+  },
+  "2021": {
+    "question": "Which of the following may lodge a goods declaration as declarant?",
+    "choices": {
+      "A": "An arrastre operator that has physical custody of the goods",
+      "B": "A warehouse operator without authority from the holder",
+      "C": "A customs broker acting under the authority of the importer",
+      "D": "A carrier relying only on its inward manifest"
+    },
+    "correct": "C",
+    "note": "CMTA Sec. 106"
+  },
+  "2022": {
+    "question": "Regarding a goods declaration, the licensed customs broker is responsible for:",
+    "choices": {
+      "A": "Payment of duties and taxes, but not its accuracy",
+      "B": "Neither its accuracy nor the payment of duties and taxes",
+      "C": "Both its accuracy and the payment of duties and taxes",
+      "D": "Its accuracy, but not the payment of duties and taxes"
+    },
+    "correct": "D",
+    "note": "CMTA Sec. 107"
+  },
+  "2023": {
+    "question": "When the declarant is assisted by a licensed customs broker, who must sign the goods declaration?",
+    "choices": {
+      "A": "The broker and the District Collector",
+      "B": "The customs broker only",
+      "C": "The declarant only",
+      "D": "Both the declarant and the customs broker"
+    },
+    "correct": "D",
+    "note": "CMTA Sec. 107"
+  },
+  "2024": {
+    "question": "The Bureau shall not impose substantial penalties for errors in a goods declaration when they are:",
+    "choices": {
+      "A": "Inadvertent, without fraudulent intent or gross negligence",
+      "B": "Committed by a first-time importer, whatever the intent",
+      "C": "Discovered only after the goods have been released",
+      "D": "Admitted in writing by the importer before payment"
+    },
+    "correct": "A",
+    "note": "CMTA Sec. 108"
+  },
+  "2025": {
+    "question": "A designated third party transacting business with the Bureau has:",
+    "choices": {
+      "A": "Only those rights approved by the District Collector for each shipment",
+      "B": "Fewer rights but the same obligations as the designating party",
+      "C": "Rights only, while all obligations stay with the designating party",
+      "D": "The same rights and obligations as the designating party"
+    },
+    "correct": "D",
+    "note": "CMTA Sec. 110"
+  },
+  "2026": {
+    "question": "As far as practicable, changes in customs law, procedures or requirements shall be made readily available:",
+    "choices": {
+      "A": "Within 30 days after implementation",
+      "B": "Upon submission of the Bureau's annual report",
+      "C": "Prior to their effective date of implementation",
+      "D": "Only upon written request of a stakeholder"
+    },
+    "correct": "C",
+    "note": "CMTA Sec. 111"
+  },
+  "2027": {
+    "question": "A ruling or decision requested by an interested party under Section 113 shall be issued by the Bureau within how many days from submission of the necessary documents and information?",
+    "choices": {
+      "A": "45 days",
+      "B": "60 days",
+      "C": "30 days",
+      "D": "15 days"
+    },
+    "correct": "C",
+    "note": "CMTA Sec. 113"
+  },
+  "2028": {
+    "question": "Imported goods are deemed \"entered\" for consumption when the goods declaration is:",
+    "choices": {
+      "A": "Printed and certified by a customs officer",
+      "B": "Finally assessed and the duties are paid",
+      "C": "Electronically lodged with the required supporting documents",
+      "D": "Signed by both the declarant and the broker"
+    },
+    "correct": "C",
+    "note": "CMTA Sec. 115"
+  },
+  "2029": {
+    "question": "Unless otherwise provided by law or regulation, all goods may be imported and exported:",
+    "choices": {
+      "A": "Without import or export permits, clearances or licenses",
+      "B": "Subject to prior clearance from the Department of Finance",
+      "C": "Only through an accredited importer with a license",
+      "D": "Only after securing a permit from the Bureau"
+    },
+    "correct": "A",
+    "note": "CMTA Sec. 116"
+  },
+  "2030": {
+    "question": "For regulated goods, when may requirements be submitted after arrival but before release from customs custody?",
+    "choices": {
+      "A": "In all cases, upon posting of a cash bond",
+      "B": "In all cases, upon the importer's written undertaking",
+      "C": "Whenever the District Collector is absent",
+      "D": "Only in cases provided for by governing laws or regulations"
+    },
+    "correct": "D",
+    "note": "CMTA Sec. 117"
+  },
+  "2031": {
+    "question": "Which of the following is a PROHIBITED importation?",
+    "choices": {
+      "A": "Roulette wheels and marked cards",
+      "B": "Lottery and sweepstakes tickets",
+      "C": "Drugs and instruments designed for producing unlawful abortion",
+      "D": "Firearms and parts thereof"
+    },
+    "correct": "C",
+    "note": "CMTA Sec. 118; the other choices are restricted goods under Sec. 119"
+  },
+  "2032": {
+    "question": "Which of the following is a RESTRICTED, rather than prohibited, importation?",
+    "choices": {
+      "A": "Paintings of an obscene or immoral character",
+      "B": "Infringing goods under the Intellectual Property Code",
+      "C": "Dynamite, gunpowder and ammunitions",
+      "D": "Written matter inciting rebellion against the government"
+    },
+    "correct": "C",
+    "note": "CMTA Sec. 119; the other choices are prohibited under Sec. 118"
+  },
+  "2033": {
+    "question": "Goods made of gold or silver are prohibited importations when:",
+    "choices": {
+      "A": "They are imported in commercial quantities",
+      "B": "They were not purchased through a letter of credit",
+      "C": "They are consigned to a private individual",
+      "D": "Their mark does not indicate the actual fineness of the metal"
+    },
+    "correct": "D",
+    "note": "CMTA Sec. 118(d)"
+  },
+  "2034": {
+    "question": "Narcotics may be legally imported by the government or a person authorized by the Dangerous Drugs Board for:",
+    "choices": {
+      "A": "Transshipment to another country",
+      "B": "Industrial purposes",
+      "C": "Medicinal purposes",
+      "D": "Display in public expositions"
+    },
+    "correct": "C",
+    "note": "CMTA Sec. 119(d)"
+  },
+  "2035": {
+    "question": "The restriction on the import or export of goods listed in Section 119 also includes restriction on their:",
+    "choices": {
+      "A": "Transit",
+      "B": "Duty drawback",
+      "C": "Local manufacture",
+      "D": "Domestic sale only"
+    },
+    "correct": "A",
+    "note": "CMTA Sec. 119"
+  },
+  "2036": {
+    "question": "The Bureau of Customs is headed by a Commissioner assisted by:",
+    "choices": {
+      "A": "Exactly five Deputy Commissioners",
+      "B": "At least two but not more than four Deputy Commissioners",
+      "C": "At least six but not more than eight Deputy Commissioners",
+      "D": "At least four but not more than six Deputy Commissioners"
+    },
+    "correct": "D",
+    "note": "CMTA Sec. 200"
+  },
+  "2037": {
+    "question": "Which statement about Deputy Commissioners is correct?",
+    "choices": {
+      "A": "The President appoints them, and none may come from the ranks of the Bureau",
+      "B": "The Commissioner appoints them, and a majority come from the private sector",
+      "C": "The Secretary of Finance appoints them, and all come from the ranks of the Bureau",
+      "D": "The President appoints them, and at least a majority come from the ranks of the Bureau"
+    },
+    "correct": "D",
+    "note": "CMTA Sec. 200"
+  },
+  "2038": {
+    "question": "The Commissioner's exclusive and original jurisdiction to interpret the CMTA is subject to review by the:",
+    "choices": {
+      "A": "President",
+      "B": "Secretary of Finance",
+      "C": "Court of Appeals",
+      "D": "Tariff Commission"
+    },
+    "correct": "B",
+    "note": "CMTA Sec. 201(a)"
+  },
+  "2039": {
+    "question": "Which power of the Commissioner may NOT be delegated?",
+    "choices": {
+      "A": "Compromise or abatement of customs obligations",
+      "B": "Collection of customs revenue",
+      "C": "Supervision of cargo examination",
+      "D": "Assessment of duties and taxes"
+    },
+    "correct": "A",
+    "note": "CMTA Sec. 201(e)"
+  },
+  "2040": {
+    "question": "Delegable powers of the Commissioner may be delegated to a customs officer with a rank equivalent to at least:",
+    "choices": {
+      "A": "Section chief",
+      "B": "Deputy Commissioner",
+      "C": "District Collector",
+      "D": "Division chief"
+    },
+    "correct": "D",
+    "note": "CMTA Sec. 201(e)"
+  },
+  "2041": {
+    "question": "District Collectors and other customs officers performing assessment functions shall not remain in the same area of assignment for more than:",
+    "choices": {
+      "A": "Five years",
+      "B": "One year",
+      "C": "Three years",
+      "D": "Six years"
+    },
+    "correct": "C",
+    "note": "CMTA Sec. 201(f)"
+  },
+  "2042": {
+    "question": "Over which cases does the Bureau of Customs exercise exclusive original jurisdiction?",
+    "choices": {
+      "A": "Administrative cases against customs brokers' licenses",
+      "B": "Forfeiture cases under the CMTA",
+      "C": "Appeals from the Court of Tax Appeals",
+      "D": "Criminal prosecutions for smuggling"
+    },
+    "correct": "B",
+    "note": "CMTA Sec. 202(j)"
+  },
+  "2043": {
+    "question": "Which of the following is NOT a function of the Bureau of Customs?",
+    "choices": {
+      "A": "Supervision over the handling of foreign mails",
+      "B": "Registration and licensing of customs brokers",
+      "C": "Control over the entrance and clearance of vessels in foreign commerce",
+      "D": "Border control to prevent entry of smuggled goods"
+    },
+    "correct": "B",
+    "note": "CMTA Sec. 202; licensing is under the PRC (RA 9280)"
+  },
+  "2044": {
+    "question": "The Commissioner's annual report on the performance of the Bureau must be submitted on or before:",
+    "choices": {
+      "A": "April 15 of the following year",
+      "B": "January 31 of the following year",
+      "C": "March 31 of the following year",
+      "D": "June 30 of the following year"
+    },
+    "correct": "C",
+    "note": "CMTA Sec. 203"
+  },
+  "2045": {
+    "question": "Rules and regulations to enforce the CMTA are promulgated by the:",
+    "choices": {
+      "A": "Secretary of Finance, subject to the approval of the Congress",
+      "B": "District Collector, subject to the approval of the Commissioner",
+      "C": "Commissioner, subject to the approval of the Secretary of Finance",
+      "D": "Commissioner, subject to the approval of the Tariff Commission"
+    },
+    "correct": "C",
+    "note": "CMTA Sec. 204"
+  },
+  "2046": {
+    "question": "Which office is NOT among those regularly furnished electronic copies of goods declarations under Section 205?",
+    "choices": {
+      "A": "Philippine Statistics Authority",
+      "B": "Bureau of Internal Revenue",
+      "C": "Tariff Commission",
+      "D": "Bangko Sentral ng Pilipinas"
+    },
+    "correct": "D",
+    "note": "CMTA Sec. 205"
+  },
+  "2047": {
+    "question": "Who may open or close a port of entry?",
+    "choices": {
+      "A": "The Secretary of Finance, upon recommendation of the Commissioner",
+      "B": "The President, upon recommendation of the Secretary of Finance",
+      "C": "The Commissioner, upon approval of the Secretary of Finance",
+      "D": "The Congress, upon recommendation of the District Collector"
+    },
+    "correct": "B",
+    "note": "CMTA Sec. 208"
+  },
+  "2048": {
+    "question": "Which of the following is named in the CMTA as a principal port of entry?",
+    "choices": {
+      "A": "Puerto Princesa",
+      "B": "Dumaguete",
+      "C": "Tagbilaran",
+      "D": "Limay"
+    },
+    "correct": "D",
+    "note": "CMTA Sec. 207"
+  },
+  "2049": {
+    "question": "A District Collector who designates a senior customs officer as temporary successor must report it to the Commissioner within:",
+    "choices": {
+      "A": "24 hours",
+      "B": "48 hours",
+      "C": "15 days",
+      "D": "5 days"
+    },
+    "correct": "A",
+    "note": "CMTA Sec. 211"
+  },
+  "2050": {
+    "question": "Members of the AFP and national law enforcement agencies may exercise police authority under the CMTA:",
+    "choices": {
+      "A": "At any time, without any authorization",
+      "B": "Upon authorization of the Commissioner",
+      "C": "Upon order of the District Prosecutor",
+      "D": "Upon request of the importer"
+    },
+    "correct": "B",
+    "note": "CMTA Sec. 214(b)"
+  },
+  "2051": {
+    "question": "A dwelling house may be entered and searched only upon:",
+    "choices": {
+      "A": "An alert order duly served on the occupant",
+      "B": "A mission order issued by the Commissioner",
+      "C": "A warrant issued by a judge of a competent court",
+      "D": "A written authority of the District Collector"
+    },
+    "correct": "C",
+    "note": "CMTA Sec. 220"
+  },
+  "2052": {
+    "question": "A security guard lives inside a warehouse used for storage of goods. For purposes of search under the CMTA, the warehouse is:",
+    "choices": {
+      "A": "Not considered a dwelling house",
+      "B": "Searchable only with a judge's warrant",
+      "C": "Searchable only in the owner's presence",
+      "D": "Considered a dwelling house"
+    },
+    "correct": "A",
+    "note": "CMTA Sec. 219"
+  },
+  "2053": {
+    "question": "A person fails to produce proof of payment of duties on imported goods openly offered for sale. The goods may be seized if proof is not produced within:",
+    "choices": {
+      "A": "45 days",
+      "B": "15 days",
+      "C": "30 days",
+      "D": "5 days"
+    },
+    "correct": "B",
+    "note": "CMTA Sec. 224"
+  },
+  "2054": {
+    "question": "A vessel subject to seizure flees while being pursued from within Philippine territorial waters. The Bureau may:",
+    "choices": {
+      "A": "Continue the pursuit and seize the vessel on the high seas",
+      "B": "Pursue only up to the limit of territorial waters",
+      "C": "Pursue beyond territorial waters only with a court warrant",
+      "D": "Seize it only after it returns to a Philippine port"
+    },
+    "correct": "A",
+    "note": "CMTA Sec. 300"
+  },
+  "2055": {
+    "question": "Which goods are subject to customs control?",
+    "choices": {
+      "A": "Only goods covered by a formal entry process",
+      "B": "All goods entering or leaving the customs territory, whether dutiable or not",
+      "C": "Only regulated, restricted and prohibited goods",
+      "D": "Only imported goods that are liable to duties and taxes"
+    },
+    "correct": "B",
+    "note": "CMTA Sec. 301"
+  },
+  "2056": {
+    "question": "When public interest requires, who may declare by executive order a public wharf or street in a port of entry as necessary for customs purposes?",
+    "choices": {
+      "A": "Secretary of Finance",
+      "B": "President",
+      "C": "Commissioner",
+      "D": "District Collector"
+    },
+    "correct": "B",
+    "note": "CMTA Sec. 304"
+  },
+  "2057": {
+    "question": "A party requests a ruling and the Bureau has issued it. Within how many days from issuance must the requesting party be notified?",
+    "choices": {
+      "A": "10 days",
+      "B": "15 days",
+      "C": "3 days",
+      "D": "30 days"
+    },
+    "correct": "C",
+    "note": "CMTA Sec. 1501"
+  },
+  "2058": {
+    "question": "Customs dues, fees and charges under Section 1300 are collected for:",
+    "choices": {
+      "A": "Internal revenue taxes on domestic sales",
+      "B": "Arrastre services rendered by private port operators",
+      "C": "Penalties imposed on customs brokers by the PRC",
+      "D": "Services rendered and documents issued by the Bureau"
+    },
+    "correct": "D",
+    "note": "CMTA Sec. 1300"
+  },
+  "2059": {
+    "question": "Who may increase or decrease the dues, fees and charges collectible by the Bureau?",
+    "choices": {
+      "A": "The Secretary of Finance, upon recommendation of the Commissioner",
+      "B": "The President, upon recommendation of the Tariff Commission",
+      "C": "The Commissioner, upon recommendation of the District Collector",
+      "D": "The District Collector, upon approval of the Commissioner"
+    },
+    "correct": "A",
+    "note": "CMTA Sec. 1301"
+  },
+  "2060": {
+    "question": "For easy reference of published rulings, each application for ruling is assigned:",
+    "choices": {
+      "A": "A title and unique ruling number",
+      "B": "A goods declaration number",
+      "C": "A warrant and docket number",
+      "D": "A barcode and tariff heading"
+    },
+    "correct": "A",
+    "note": "CMTA Sec. 1502"
+  },
+  "2061": {
+    "question": "The cash reward to informers or whistleblowers instrumental in collecting additional revenues is equivalent to:",
+    "choices": {
+      "A": "10% of actual proceeds or additional collection",
+      "B": "20% of actual proceeds or additional collection",
+      "C": "30% of the landed cost of the goods",
+      "D": "50% of the fines and surcharges imposed"
+    },
+    "correct": "B",
+    "note": "CMTA Sec. 1512"
+  },
+  "2062": {
+    "question": "The Bureau may outsource its non-sovereign and ancillary functions to a private entity, subject to the approval of the:",
+    "choices": {
+      "A": "District Collector",
+      "B": "Commission on Audit",
+      "C": "Secretary of Finance",
+      "D": "President"
+    },
+    "correct": "C",
+    "note": "CMTA Sec. 1513"
+  },
+  "2101": {
+    "question": "A party adversely affected by a decision or omission of the Bureau on an importation shall have the right to appeal within:",
+    "choices": {
+      "A": "10 days from receipt of the decision or order",
+      "B": "30 days from receipt of the decision or order",
+      "C": "15 days from receipt of the decision or order",
+      "D": "45 days from receipt of the decision or order"
+    },
+    "correct": "C",
+    "note": "CMTA Sec. 114"
+  },
+  "2102": {
+    "question": "The importer disputes the duties and taxes initially assessed. The assessment is deemed:",
+    "choices": {
+      "A": "Provisional and unappealable",
+      "B": "Final",
+      "C": "Tentative",
+      "D": "Void"
+    },
+    "correct": "C",
+    "note": "CMTA Sec. 425"
+  },
+  "2103": {
+    "question": "The District Collector may release goods under tentative assessment upon posting of security covering:",
+    "choices": {
+      "A": "Twice the total landed cost of the goods",
+      "B": "The duties and taxes equivalent to the disputed amount",
+      "C": "Thirty percent of the disputed amount",
+      "D": "The full dutiable value of the goods"
+    },
+    "correct": "B",
+    "note": "CMTA Sec. 425"
+  },
+  "2104": {
+    "question": "Assessment shall be deemed final how many days after the importer or consignee receives the notice of assessment?",
+    "choices": {
+      "A": "60 days",
+      "B": "15 days",
+      "C": "30 days",
+      "D": "10 days"
+    },
+    "correct": "B",
+    "note": "CMTA Sec. 429"
+  },
+  "2105": {
+    "question": "Without fraud, after final assessment and release, the assessment becomes conclusive on all parties how long from final payment or upon completion of post clearance audit?",
+    "choices": {
+      "A": "1 year",
+      "B": "10 years",
+      "C": "5 years",
+      "D": "3 years"
+    },
+    "correct": "D",
+    "note": "CMTA Sec. 430"
+  },
+  "2106": {
+    "question": "An appraisal approved by the District Collector may be altered upon statement of error, within how long after payment of duties?",
+    "choices": {
+      "A": "6 months",
+      "B": "3 years",
+      "C": "1 year",
+      "D": "15 days"
+    },
+    "correct": "C",
+    "note": "CMTA Sec. 427(1)"
+  },
+  "2107": {
+    "question": "The District Collector finds the appraisal low and requests reappraisal from the Commissioner. This must be done within how long after payment?",
+    "choices": {
+      "A": "30 days",
+      "B": "15 days",
+      "C": "5 days",
+      "D": "1 year"
+    },
+    "correct": "B",
+    "note": "CMTA Sec. 427(2)"
+  },
+  "2108": {
+    "question": "While the final determination of dutiable value is delayed, the importer may secure release upon sufficient security. Which goods can never be released this way?",
+    "choices": {
+      "A": "Goods valued under Method Six",
+      "B": "Perishable goods",
+      "C": "Prohibited goods",
+      "D": "Goods bought from a related seller"
+    },
+    "correct": "C",
+    "note": "CMTA Sec. 707"
+  },
+  "2109": {
+    "question": "Before taking a final decision that the declared value cannot be accepted, the District Collector must:",
+    "choices": {
+      "A": "Forward the records to the Court of Tax Appeals",
+      "B": "Communicate the grounds for doubt and give the importer a chance to respond",
+      "C": "Issue a warrant of seizure and set the case for hearing",
+      "D": "Declare the goods abandoned after due notice"
+    },
+    "correct": "B",
+    "note": "CMTA Sec. 707"
+  },
+  "2110": {
+    "question": "In compulsory acquisition, the government pays a price equal to the goods':",
+    "choices": {
+      "A": "Total landed cost plus 20% legal interest",
+      "B": "Declared customs value plus any duties already paid",
+      "C": "Current domestic market value less duties",
+      "D": "Appraised value plus a 30% margin"
+    },
+    "correct": "B",
+    "note": "CMTA Sec. 709"
+  },
+  "2111": {
+    "question": "Payment for goods acquired under compulsory acquisition shall be made within how many working days from issuance of the Commissioner's warrant?",
+    "choices": {
+      "A": "10",
+      "B": "20",
+      "C": "15",
+      "D": "30"
+    },
+    "correct": "A",
+    "note": "CMTA Sec. 709"
+  },
+  "2112": {
+    "question": "An importer dissatisfied with the Commissioner's decision on compulsory acquisition may first appeal to the:",
+    "choices": {
+      "A": "Court of Appeals, within 15 working days",
+      "B": "Court of Tax Appeals, within 30 working days",
+      "C": "Tariff Commission, within 20 working days",
+      "D": "Secretary of Finance, within 20 working days"
+    },
+    "correct": "D",
+    "note": "CMTA Sec. 709"
+  },
+  "2113": {
+    "question": "A protest under Section 1106 is presented to the:",
+    "choices": {
+      "A": "Secretary of Finance",
+      "B": "District Collector",
+      "C": "Court of Tax Appeals",
+      "D": "Commissioner"
+    },
+    "correct": "D",
+    "note": "CMTA Sec. 1106"
+  },
+  "2114": {
+    "question": "A protest must be presented at the time of payment of the amount claimed due the government, or within how many days thereafter?",
+    "choices": {
+      "A": "45 days",
+      "B": "15 days",
+      "C": "30 days",
+      "D": "5 days"
+    },
+    "correct": "B",
+    "note": "CMTA Sec. 1106"
+  },
+  "2115": {
+    "question": "Which matter is expressly excluded from protest under Section 1106?",
+    "choices": {
+      "A": "Rules of origin issues",
+      "B": "Decisions of the District Collector on other customs issues",
+      "C": "Customs valuation of imported goods",
+      "D": "Fixing of fines in seizure cases"
+    },
+    "correct": "D",
+    "note": "CMTA Sec. 1106"
+  },
+  "2116": {
+    "question": "A protest must be in what form?",
+    "choices": {
+      "A": "Written, stating the objection and the reasons for it",
+      "B": "A petition verified and filed with a regional trial court",
+      "C": "A request annotated on the face of the invoice",
+      "D": "Verbal, confirmed in writing only if the protest is denied"
+    },
+    "correct": "A",
+    "note": "CMTA Sec. 1106"
+  },
+  "2117": {
+    "question": "When a protest is filed in proper form, the Commissioner shall decide within how many days from receipt?",
+    "choices": {
+      "A": "30 days",
+      "B": "45 days",
+      "C": "10 days",
+      "D": "90 days"
+    },
+    "correct": "A",
+    "note": "CMTA Sec. 1110"
+  },
+  "2118": {
+    "question": "Written orders issued by customs officers, as authorized by the Commissioner, on the basis of derogatory information on possible noncompliance are:",
+    "choices": {
+      "A": "Mission orders",
+      "B": "Hold departure orders",
+      "C": "Warrants of seizure",
+      "D": "Alert orders"
+    },
+    "correct": "D",
+    "note": "CMTA Sec. 1111"
+  },
+  "2119": {
+    "question": "An alert order may be issued only:",
+    "choices": {
+      "A": "After the assessment has become conclusive",
+      "B": "Before arrival of the carrying vessel",
+      "C": "After release of the goods from customs custody",
+      "D": "After lodgement of the goods declaration and before release of the goods"
+    },
+    "correct": "D",
+    "note": "CMTA Sec. 1111"
+  },
+  "2120": {
+    "question": "A vessel carries smuggled goods in commercial quantities and is not a common carrier. What is the effect of the mere carrying or holding on board?",
+    "choices": {
+      "A": "Only the smuggled goods are subject to forfeiture",
+      "B": "There is no effect unless the goods are unloaded",
+      "C": "The vessel is fined but cannot be forfeited",
+      "D": "The vessel becomes subject to forfeiture"
+    },
+    "correct": "D",
+    "note": "CMTA Sec. 1113(a)"
+  },
+  "2121": {
+    "question": "Which of the following is subject to seizure and forfeiture?",
+    "choices": {
+      "A": "A common carrier, not chartered or leased, unaware of a passenger's goods",
+      "B": "A trunk used as a device to conceal goods that are subject to forfeiture",
+      "C": "Goods under tentative assessment released upon sufficient security",
+      "D": "Goods under a provisional declaration still within the 45-day period"
+    },
+    "correct": "B",
+    "note": "CMTA Sec. 1113"
+  },
+  "2122": {
+    "question": "Dutiable goods found in the baggage of a person arriving from abroad and not declared by that person are:",
+    "choices": {
+      "A": "Treated as conditionally duty-free",
+      "B": "Subject to seizure and forfeiture",
+      "C": "Released upon payment of regular duties only",
+      "D": "Treated as expressly abandoned"
+    },
+    "correct": "B",
+    "note": "CMTA Sec. 1113"
+  },
+  "2123": {
+    "question": "In forfeiture proceedings, the burden of proof is borne by the:",
+    "choices": {
+      "A": "District Collector",
+      "B": "Seizing officer",
+      "C": "Claimant",
+      "D": "Bureau of Customs"
+    },
+    "correct": "C",
+    "note": "CMTA Sec. 1123"
+  },
+  "2124": {
+    "question": "A discrepancy between the legally determined and declared duty and tax is prima facie evidence of fraud when it is more than:",
+    "choices": {
+      "A": "10%",
+      "B": "20%",
+      "C": "50%",
+      "D": "30%"
+    },
+    "correct": "D",
+    "note": "CMTA Sec. 1400"
+  },
+  "2125": {
+    "question": "Who may allow settlement of a pending seizure case by payment of fine or redemption during the forfeiture proceeding?",
+    "choices": {
+      "A": "Seizing officer, subject to the approval of the District Collector",
+      "B": "Secretary of Finance, subject to the approval of the President",
+      "C": "District Collector, subject to the approval of the Commissioner",
+      "D": "Court of Tax Appeals, upon motion of the claimant"
+    },
+    "correct": "C",
+    "note": "CMTA Sec. 1124"
+  },
+  "2126": {
+    "question": "While a forfeiture case is on appeal, the Commissioner may accept settlement by:",
+    "choices": {
+      "A": "Drawback",
+      "B": "Abandonment",
+      "C": "Installment payment of duties",
+      "D": "Redemption"
+    },
+    "correct": "D",
+    "note": "CMTA Sec. 1124"
+  },
+  "2127": {
+    "question": "In which situation is settlement by payment of fine NOT allowed?",
+    "choices": {
+      "A": "The importer is a juridical person",
+      "B": "The declared value differs by only 10%",
+      "C": "There is fraud in the importation",
+      "D": "The goods are perishable in nature"
+    },
+    "correct": "C",
+    "note": "CMTA Sec. 1124"
+  },
+  "2128": {
+    "question": "In settlement by redemption, the redeemed value offered is equivalent to what percentage of the landed cost?",
+    "choices": {
+      "A": "50%",
+      "B": "30%",
+      "C": "100%",
+      "D": "150%"
+    },
+    "correct": "C",
+    "note": "CMTA Sec. 1124"
+  },
+  "2129": {
+    "question": "Redemption of forfeited goods is not allowed when:",
+    "choices": {
+      "A": "The goods were landed at a subport of entry",
+      "B": "The owner is represented by an agent",
+      "C": "The release of the goods would be contrary to law",
+      "D": "The goods have been appraised by the Bureau"
+    },
+    "correct": "C",
+    "note": "CMTA Sec. 1124"
+  },
+  "2130": {
+    "question": "In forfeiture cases involving non-perishable goods, the District Collector shall decide within how many days from termination of the hearing?",
+    "choices": {
+      "A": "30 days",
+      "B": "15 days",
+      "C": "60 days",
+      "D": "10 days"
+    },
+    "correct": "A",
+    "note": "CMTA Sec. 1125"
+  },
+  "2131": {
+    "question": "In forfeiture cases involving perishable goods, the District Collector shall decide within how many days from termination of the hearing?",
+    "choices": {
+      "A": "10 days",
+      "B": "15 days",
+      "C": "30 days",
+      "D": "5 days"
+    },
+    "correct": "A",
+    "note": "CMTA Sec. 1125"
+  },
+  "2132": {
+    "question": "A person aggrieved by the District Collector's decision in a forfeiture case (non-perishable goods) may appeal within:",
+    "choices": {
+      "A": "5 days from receipt of the decision",
+      "B": "30 days from receipt of the decision",
+      "C": "15 days from receipt of the decision",
+      "D": "45 days from receipt of the decision"
+    },
+    "correct": "C",
+    "note": "CMTA Sec. 1126"
+  },
+  "2133": {
+    "question": "For perishable goods, the period to appeal a District Collector's forfeiture decision is:",
+    "choices": {
+      "A": "15 days",
+      "B": "5 days",
+      "C": "3 days",
+      "D": "10 days"
+    },
+    "correct": "B",
+    "note": "CMTA Sec. 1126"
+  },
+  "2134": {
+    "question": "The written notice of appeal in a forfeiture case is filed with the:",
+    "choices": {
+      "A": "Secretary of Finance, with a copy furnished to the District Collector",
+      "B": "Commissioner, with a copy furnished to the Secretary of Finance",
+      "C": "Court of Tax Appeals, with a copy furnished to the Commissioner",
+      "D": "District Collector, with a copy furnished to the Commissioner"
+    },
+    "correct": "D",
+    "note": "CMTA Sec. 1126"
+  },
+  "2135": {
+    "question": "In a forfeiture appeal on non-perishable goods, the Commissioner shall decide within how many days from receipt of the records?",
+    "choices": {
+      "A": "30 days",
+      "B": "90 days",
+      "C": "45 days",
+      "D": "15 days"
+    },
+    "correct": "A",
+    "note": "CMTA Sec. 1126"
+  },
+  "2136": {
+    "question": "If the Commissioner renders no decision within the period on a forfeiture appeal, the District Collector's decision is:",
+    "choices": {
+      "A": "Deemed affirmed",
+      "B": "Returned for rehearing",
+      "C": "Automatically void",
+      "D": "Deemed reversed"
+    },
+    "correct": "A",
+    "note": "CMTA Sec. 1126"
+  },
+  "2137": {
+    "question": "Express abandonment happens when the owner, importer or consignee signifies the intention to abandon:",
+    "choices": {
+      "A": "In writing to the District Collector",
+      "B": "In writing to the shipping line",
+      "C": "Through notice published by the carrier",
+      "D": "Verbally to the customs examiner"
+    },
+    "correct": "A",
+    "note": "CMTA Sec. 1129(a)"
+  },
+  "2138": {
+    "question": "After filing the goods declaration, goods are deemed abandoned if the assessed duties and taxes are not paid within how many days from final assessment?",
+    "choices": {
+      "A": "15 days",
+      "B": "30 days",
+      "C": "45 days",
+      "D": "10 days"
+    },
+    "correct": "A",
+    "note": "CMTA Sec. 1129(c)"
+  },
+  "2139": {
+    "question": "Having paid the duties and taxes, the importer is deemed to have abandoned the goods if, after due notice, they are not claimed within:",
+    "choices": {
+      "A": "60 days from payment",
+      "B": "45 days from payment",
+      "C": "15 days from payment",
+      "D": "30 days from payment"
+    },
+    "correct": "D",
+    "note": "CMTA Sec. 1129(d)"
+  },
+  "2140": {
+    "question": "Expressly abandoned goods are:",
+    "choices": {
+      "A": "Held for the importer until sold at auction",
+      "B": "Reclaimable by the importer within 30 days",
+      "C": "Returned to the foreign supplier",
+      "D": "Ipso facto deemed the property of the government"
+    },
+    "correct": "D",
+    "note": "CMTA Sec. 1130"
+  },
+  "2141": {
+    "question": "If not yet disposed of, impliedly abandoned goods may be reclaimed within how many days after lapse of the period to file the goods declaration, subject to legal requirements and payment?",
+    "choices": {
+      "A": "30 days",
+      "B": "90 days",
+      "C": "15 days",
+      "D": "45 days"
+    },
+    "correct": "A",
+    "note": "CMTA Sec. 1130"
+  },
+  "2142": {
+    "question": "Failure to mark imported goods within how many days after due notice constitutes an act of abandonment?",
+    "choices": {
+      "A": "30 days",
+      "B": "10 days",
+      "C": "60 days",
+      "D": "15 days"
+    },
+    "correct": "A",
+    "note": "CMTA Sec. 710(E)"
+  },
+  "2143": {
+    "question": "Unless relieved by law, liability for duties and taxes on an importation is:",
+    "choices": {
+      "A": "A liability of the customs broker who lodged the declaration",
+      "B": "A liability of the carrier until the goods are released",
+      "C": "A personal debt of the importer and a lien on the goods in customs custody",
+      "D": "A charge on the goods only, with no personal liability"
+    },
+    "correct": "C",
+    "note": "CMTA Sec. 405"
+  },
+  "2144": {
+    "question": "Unpaid duties, taxes and other charges incur legal interest at what rate per annum from the date of final assessment?",
+    "choices": {
+      "A": "12%",
+      "B": "20%",
+      "C": "6%",
+      "D": "25%"
+    },
+    "correct": "B",
+    "note": "CMTA Sec. 104"
+  },
+  "2145": {
+    "question": "Expenses incurred by the Bureau for handling or storage of goods:",
+    "choices": {
+      "A": "Are waived once the goods declaration is lodged",
+      "B": "Are shouldered by the Bureau from its own budget",
+      "C": "Are chargeable against the goods and constitute a lien on them",
+      "D": "Are collected from the customs broker as a penalty"
+    },
+    "correct": "C",
+    "note": "CMTA Sec. 422"
+  },
+  "2146": {
+    "question": "Unless otherwise provided by law, a party aggrieved by a ruling or decision of the Commissioner may appeal to the:",
+    "choices": {
+      "A": "Court of Appeals",
+      "B": "Tariff Commission",
+      "C": "Court of Tax Appeals",
+      "D": "Regional Trial Court"
+    },
+    "correct": "C",
+    "note": "CMTA Sec. 1136"
+  },
+  "2147": {
+    "question": "Which of the following is NOT a mode of disposing goods under Section 1141?",
+    "choices": {
+      "A": "Selling the goods at public auction",
+      "B": "Donating the goods to another government agency",
+      "C": "Declaring the goods for official use of the Bureau",
+      "D": "Returning the goods free of charge to the former owner"
+    },
+    "correct": "D",
+    "note": "CMTA Sec. 1141"
+  },
+  "2148": {
+    "question": "As a general rule, prohibited goods under Section 118 shall be:",
+    "choices": {
+      "A": "Sold at public auction",
+      "B": "Destroyed",
+      "C": "Reexported at government expense",
+      "D": "Donated to charitable institutions"
+    },
+    "correct": "B",
+    "note": "CMTA Sec. 1146"
+  },
+  "2149": {
+    "question": "Prohibited gold or silver goods under Section 118(d) are disposed of by:",
+    "choices": {
+      "A": "Donation to another government agency",
+      "B": "Turnover to the Bangko Sentral ng Pilipinas",
+      "C": "Sale at public auction to registered jewelers",
+      "D": "Destruction in the presence of the District Collector"
+    },
+    "correct": "B",
+    "note": "CMTA Sec. 1146"
+  },
+  "2150": {
+    "question": "A customs employee who knows of fraud against customs revenue must report all information to the:",
+    "choices": {
+      "A": "District Collector",
+      "B": "National Bureau of Investigation",
+      "C": "Commission on Audit",
+      "D": "Secretary of Finance"
+    },
+    "correct": "A",
+    "note": "CMTA Sec. 1432"
+  },
+  "2151": {
+    "question": "The imprisonment for a Bureau employee who fails to report known customs revenue fraud is:",
+    "choices": {
+      "A": "One year to five years",
+      "B": "Six years and one day to twelve years",
+      "C": "Twelve years and one day to twenty years",
+      "D": "Six months and one day to six years"
+    },
+    "correct": "B",
+    "note": "CMTA Sec. 1432"
+  },
+  "2152": {
+    "question": "The fine for a Bureau employee who fails to report known customs revenue fraud ranges from:",
+    "choices": {
+      "A": "P500,000 to P1,000,000",
+      "B": "P50,000 to P500,000",
+      "C": "P100,000 to P250,000",
+      "D": "P1,000,000 to P5,000,000"
+    },
+    "correct": "A",
+    "note": "CMTA Sec. 1432"
+  },
+  "2153": {
+    "question": "Which additional penalty applies to a Bureau employee guilty of failing to report fraud?",
+    "choices": {
+      "A": "Perpetual disqualification to hold public office, vote and participate in any election",
+      "B": "Demotion in rank with a corresponding salary deduction",
+      "C": "Disqualification from holding public office for six years only",
+      "D": "Temporary suspension from government service for one year only"
+    },
+    "correct": "A",
+    "note": "CMTA Sec. 1432"
+  },
+  "2154": {
+    "question": "A customs officer who fails to perform the duties in examining imported goods is penalized under:",
+    "choices": {
+      "A": "Section 1113",
+      "B": "Section 1431",
+      "C": "Section 1501",
+      "D": "Section 1106"
+    },
+    "correct": "B",
+    "note": "CMTA Sec. 421"
+  },
+  "2201": {
+    "question": "The practice of the customs brokers profession is regulated by:",
+    "choices": {
+      "A": "Republic Act No. 8981",
+      "B": "Republic Act No. 9280",
+      "C": "Republic Act No. 8792",
+      "D": "Republic Act No. 10912"
+    },
+    "correct": "B",
+    "note": "RA 9280"
+  },
+  "2202": {
+    "question": "Which of the following is NOT part of the lawful scope of practice of a customs broker?",
+    "choices": {
+      "A": "Representing importers in valuation and classification cases",
+      "B": "Preparing customs requisite documents for imports and exports",
+      "C": "Advancing the payment of duties and taxes for client-importers",
+      "D": "Filing, lodging and processing import and export entries"
+    },
+    "correct": "C",
+    "note": "RA 9280 Secs. 6 and 30"
+  },
+  "2203": {
+    "question": "Under RA 9280, a licensed customs broker who does which of the following is also deemed in the practice of the profession?",
+    "choices": {
+      "A": "Sells insurance for imported vehicles",
+      "B": "Owns shares in a shipping line without working there",
+      "C": "Manages the human resources of a trading firm",
+      "D": "Teaches customs and tariff administration subjects in a recognized school"
+    },
+    "correct": "D",
+    "note": "RA 9280 Sec. 6"
+  },
+  "2204": {
+    "question": "The Professional Regulatory Board for Customs Brokers is composed of:",
+    "choices": {
+      "A": "Three members without a chairman",
+      "B": "A chairman and six members",
+      "C": "A chairman and four members",
+      "D": "A chairman and two members"
+    },
+    "correct": "D",
+    "note": "RA 9280 Sec. 5"
+  },
+  "2205": {
+    "question": "The chairman and members of the Board are appointed by the:",
+    "choices": {
+      "A": "Chairperson of the PRC",
+      "B": "Commissioner of Customs",
+      "C": "President of the Philippines",
+      "D": "Secretary of Finance"
+    },
+    "correct": "C",
+    "note": "RA 9280 Sec. 5"
+  },
+  "2206": {
+    "question": "The Board for Customs Brokers is under the supervision and administrative control of the:",
+    "choices": {
+      "A": "Department of Finance",
+      "B": "Commission on Higher Education",
+      "C": "Bureau of Customs",
+      "D": "Professional Regulation Commission"
+    },
+    "correct": "D",
+    "note": "RA 9280 Sec. 5"
+  },
+  "2207": {
+    "question": "The term of office of a member of the Board is:",
+    "choices": {
+      "A": "Five years",
+      "B": "Three years",
+      "C": "Two years",
+      "D": "Six years"
+    },
+    "correct": "B",
+    "note": "RA 9280 Sec. 9"
+  },
+  "2208": {
+    "question": "How many years of experience as a registered customs broker must a Board member have at least, before appointment?",
+    "choices": {
+      "A": "7 years",
+      "B": "5 years",
+      "C": "10 years",
+      "D": "15 years"
+    },
+    "correct": "C",
+    "note": "RA 9280 Sec. 8"
+  },
+  "2209": {
+    "question": "Which of the following disqualifies a person from being a Board member?",
+    "choices": {
+      "A": "Holding a master's degree in Customs Administration",
+      "B": "Being an incumbent officer of the accredited national organization",
+      "C": "Being a member in good standing of the accredited organization",
+      "D": "Having ten years of experience as a customs broker"
+    },
+    "correct": "B",
+    "note": "RA 9280 Sec. 8"
+  },
+  "2210": {
+    "question": "A Board member may be suspended or removed for cause by the:",
+    "choices": {
+      "A": "President, upon recommendation of the PRC",
+      "B": "Secretary of Finance, upon recommendation of the PRC",
+      "C": "Commissioner, upon recommendation of the Board",
+      "D": "PRC, upon recommendation of the accredited organization"
+    },
+    "correct": "A",
+    "note": "RA 9280 Sec. 11"
+  },
+  "2211": {
+    "question": "The Board's annual report is submitted to the:",
+    "choices": {
+      "A": "Secretary of Finance",
+      "B": "Commissioner of Customs",
+      "C": "Professional Regulation Commission",
+      "D": "Congress of the Philippines"
+    },
+    "correct": "C",
+    "note": "RA 9280 Sec. 13"
+  },
+  "2212": {
+    "question": "The licensure examination for customs brokers shall be given at least:",
+    "choices": {
+      "A": "Once every year",
+      "B": "Twice every year",
+      "C": "Once every two years",
+      "D": "Once every three years"
+    },
+    "correct": "A",
+    "note": "RA 9280 Sec. 14"
+  },
+  "2213": {
+    "question": "To pass the licensure examination, a candidate must obtain an average of at least:",
+    "choices": {
+      "A": "80% in all subjects, with no rating below 65%",
+      "B": "75% in all subjects, with no rating below 60%",
+      "C": "70% in all subjects, with no rating below 60%",
+      "D": "75% in all subjects, with no rating below 50%"
+    },
+    "correct": "B",
+    "note": "RA 9280 Sec. 17"
+  },
+  "2214": {
+    "question": "Which degree is required of an examinee under RA 9280?",
+    "choices": {
+      "A": "Bachelor of Laws",
+      "B": "Bachelor's degree in Customs Administration",
+      "C": "Bachelor's degree in any business course",
+      "D": "Bachelor's degree in Public Administration"
+    },
+    "correct": "B",
+    "note": "RA 9280 Sec. 16"
+  },
+  "2215": {
+    "question": "The Professional Identification Card of a customs broker is renewed every:",
+    "choices": {
+      "A": "Five years",
+      "B": "Two years",
+      "C": "One year",
+      "D": "Three years"
+    },
+    "correct": "D",
+    "note": "RA 9280 Sec. 19"
+  },
+  "2216": {
+    "question": "Regarding practice in different collection districts, a registered customs broker:",
+    "choices": {
+      "A": "May practice only in the district of residence",
+      "B": "Needs no other license from the Bureau of Customs",
+      "C": "Needs a permit from each District Collector yearly",
+      "D": "Must get a separate license for each collection district"
+    },
+    "correct": "B",
+    "note": "RA 9280 Sec. 19"
+  },
+  "2217": {
+    "question": "The Board shall not register a successful examinee who has been:",
+    "choices": {
+      "A": "Convicted of a criminal offense involving moral turpitude",
+      "B": "A repeat taker of the licensure examination",
+      "C": "Previously employed by a government agency",
+      "D": "Unemployed for more than one year after the examination"
+    },
+    "correct": "A",
+    "note": "RA 9280 Sec. 20"
+  },
+  "2218": {
+    "question": "Before revoking a customs broker's Certificate of Registration, the Board must give the party:",
+    "choices": {
+      "A": "Proper notice of hearing",
+      "B": "A court judgment of conviction",
+      "C": "A second licensure examination",
+      "D": "A written endorsement from the Bureau of Customs"
+    },
+    "correct": "A",
+    "note": "RA 9280 Sec. 21"
+  },
+  "2219": {
+    "question": "A revoked Certificate of Registration may be reinstated by the Board after how long from the date of revocation?",
+    "choices": {
+      "A": "1 year",
+      "B": "2 years",
+      "C": "5 years",
+      "D": "3 years"
+    },
+    "correct": "B",
+    "note": "RA 9280 Sec. 22"
+  },
+  "2220": {
+    "question": "Special or temporary permits to foreign customs brokers may be issued when:",
+    "choices": {
+      "A": "They have imported goods into the Philippines at least three times",
+      "B": "They offer lower professional fees than local customs brokers",
+      "C": "Their services are urgently needed and local professionals are lacking or inadequate",
+      "D": "They are employed by a foreign shipping line calling at Philippine ports"
+    },
+    "correct": "C",
+    "note": "RA 9280 Sec. 24"
+  },
+  "2221": {
+    "question": "Successful examinees must take their professional oath:",
+    "choices": {
+      "A": "Before filing the application for the examination",
+      "B": "Only upon first renewal of the identification card",
+      "C": "Before entering into the practice of the profession",
+      "D": "Within one year after beginning practice"
+    },
+    "correct": "C",
+    "note": "RA 9280 Sec. 26"
+  },
+  "2222": {
+    "question": "A person without a license who advertises that he is qualified to act as a customs broker violates the prohibition on:",
+    "choices": {
+      "A": "Trespass of customs premises",
+      "B": "Financing activities by customs brokers",
+      "C": "Technical smuggling",
+      "D": "Unauthorized practice of the profession"
+    },
+    "correct": "D",
+    "note": "RA 9280 Sec. 28"
+  },
+  "2223": {
+    "question": "Which charge may a customs broker NOT advance or finance for a client-importer?",
+    "choices": {
+      "A": "The broker's own professional dues",
+      "B": "Salaries of the broker's own staff",
+      "C": "The broker's own office rent",
+      "D": "Arrastre charges"
+    },
+    "correct": "D",
+    "note": "RA 9280 Sec. 30"
+  },
+  "2224": {
+    "question": "A customs broker duly registered with the Board becomes a member of the accredited professional organization:",
+    "choices": {
+      "A": "Automatically",
+      "B": "Only after three years of practice",
+      "C": "Only upon approval of the Commissioner of Customs",
+      "D": "Only upon written application"
+    },
+    "correct": "A",
+    "note": "RA 9280 Sec. 31"
+  },
+  "2225": {
+    "question": "Under RA 9280, the Code of Ethics and Code of Technical Standards are prescribed and issued by the accredited professional organization and adopted and promulgated by the:",
+    "choices": {
+      "A": "Department of Finance",
+      "B": "Board",
+      "C": "Commission on Higher Education",
+      "D": "Bureau of Customs"
+    },
+    "correct": "B",
+    "note": "RA 9280 Sec. 32"
+  },
+  "2226": {
+    "question": "The fine for violating RA 9280 is:",
+    "choices": {
+      "A": "P50,000 to P500,000",
+      "B": "P100,000 to P1,000,000",
+      "C": "P5,000 to P50,000",
+      "D": "P500,000 to P1,000,000"
+    },
+    "correct": "A",
+    "note": "RA 9280 Sec. 34"
+  },
+  "2227": {
+    "question": "Under RA 9280, the minimum imprisonment that the court may impose for a violation is:",
+    "choices": {
+      "A": "Twelve years",
+      "B": "Six months",
+      "C": "Six years",
+      "D": "One year"
+    },
+    "correct": "C",
+    "note": "RA 9280 Sec. 34"
+  },
+  "2228": {
+    "question": "Which is a power of the Board under RA 9280?",
+    "choices": {
+      "A": "Investigate violations of the Act and the Code of Ethics",
+      "B": "Issue alert orders against erring importers",
+      "C": "Assess duties and taxes on imported goods",
+      "D": "Accredit importers with the Bureau of Customs"
+    },
+    "correct": "A",
+    "note": "RA 9280 Sec. 7"
+  },
+  "2229": {
+    "question": "Board decisions in administrative cases that are not interlocutory are reviewed by the Commission:",
+    "choices": {
+      "A": "Only after review by a trial court",
+      "B": "Automatically in all cases",
+      "C": "Only upon request of the Bureau of Customs",
+      "D": "Only on appeal"
+    },
+    "correct": "D",
+    "note": "RA 9280 Sec. 7"
+  },
+  "2230": {
+    "question": "In coordination with which agency does the Board examine facilities of schools seeking to offer customs administration programs?",
+    "choices": {
+      "A": "Commission on Higher Education",
+      "B": "Technical Education and Skills Development Authority",
+      "C": "Department of Education",
+      "D": "Civil Service Commission"
+    },
+    "correct": "A",
+    "note": "RA 9280 Sec. 7(h)"
+  },
+  "2301": {
+    "question": "An application for an advance ruling on the TARIFF CLASSIFICATION of goods is filed with the:",
+    "choices": {
+      "A": "Secretary of Finance",
+      "B": "Tariff Commission",
+      "C": "District Collector",
+      "D": "Commissioner of Customs"
+    },
+    "correct": "B",
+    "note": "CMTA Sec. 1100"
+  },
+  "2302": {
+    "question": "The Tariff Commission shall render a classification ruling within how many days from receipt of a properly documented application?",
+    "choices": {
+      "A": "30 days",
+      "B": "90 days",
+      "C": "45 days",
+      "D": "15 days"
+    },
+    "correct": "A",
+    "note": "CMTA Sec. 1100"
+  },
+  "2303": {
+    "question": "A declared tariff classification, not subject of a pending advance ruling application, is in dispute. The matter is submitted to the:",
+    "choices": {
+      "A": "Department of Trade and Industry",
+      "B": "Post Clearance Audit Group",
+      "C": "Tariff Commission",
+      "D": "Court of Tax Appeals"
+    },
+    "correct": "C",
+    "note": "CMTA Sec. 1100"
+  },
+  "2304": {
+    "question": "Tariff Commission rulings on commodity classification are binding upon the Bureau unless who rules otherwise?",
+    "choices": {
+      "A": "Commissioner of Customs",
+      "B": "District Collector",
+      "C": "Deputy Commissioner",
+      "D": "Secretary of Finance"
+    },
+    "correct": "D",
+    "note": "CMTA Sec. 1100"
+  },
+  "2305": {
+    "question": "An application for an advance VALUATION ruling is filed with the:",
+    "choices": {
+      "A": "Secretary of Finance",
+      "B": "Commissioner",
+      "C": "Tariff Commission",
+      "D": "District Collector"
+    },
+    "correct": "B",
+    "note": "CMTA Sec. 1101"
+  },
+  "2306": {
+    "question": "An advance valuation ruling shall be issued within how many days from submission of the application form and supporting documents?",
+    "choices": {
+      "A": "60 days",
+      "B": "30 days",
+      "C": "90 days",
+      "D": "10 days"
+    },
+    "correct": "B",
+    "note": "CMTA Sec. 1101"
+  },
+  "2307": {
+    "question": "An advance ruling on origin determines whether goods qualify as originating under the rules of origin of the:",
+    "choices": {
+      "A": "Most-favored-nation tariff schedule",
+      "B": "Applicable preferential trade agreement",
+      "C": "Country of the last port of loading",
+      "D": "Exporter's national customs code"
+    },
+    "correct": "B",
+    "note": "CMTA Sec. 1102"
+  },
+  "2308": {
+    "question": "The origin of goods not covered by a request for advance ruling is in dispute. The matter is resolved through:",
+    "choices": {
+      "A": "Protest under Section 1106",
+      "B": "A warrant of seizure and detention",
+      "C": "Compromise under Section 1131",
+      "D": "Compulsory acquisition"
+    },
+    "correct": "A",
+    "note": "CMTA Sec. 1102"
+  },
+  "2309": {
+    "question": "An application for an advance ruling shall cover only:",
+    "choices": {
+      "A": "One product or item",
+      "B": "Five products of the same heading",
+      "C": "One shipment with any number of items",
+      "D": "One chapter of the AHTN"
+    },
+    "correct": "A",
+    "note": "CMTA Sec. 1103"
+  },
+  "2310": {
+    "question": "An application for advance ruling shall be filed at least how many days before the importation or exportation?",
+    "choices": {
+      "A": "120 days",
+      "B": "30 days",
+      "C": "45 days",
+      "D": "90 days"
+    },
+    "correct": "D",
+    "note": "CMTA Sec. 1103"
+  },
+  "2311": {
+    "question": "A party aggrieved by an adverse advance ruling may appeal to the Court of Tax Appeals within:",
+    "choices": {
+      "A": "45 days from receipt",
+      "B": "15 days from receipt",
+      "C": "30 days from receipt",
+      "D": "60 days from receipt"
+    },
+    "correct": "C",
+    "note": "CMTA Sec. 1104"
+  },
+  "2312": {
+    "question": "The rules implementing the advance ruling provisions are promulgated by the:",
+    "choices": {
+      "A": "Commissioner, upon approval of the Tariff Commission",
+      "B": "Tariff Commission, upon approval of the President",
+      "C": "Secretary of Trade and Industry, upon recommendation of the Bureau",
+      "D": "Secretary of Finance, upon recommendation of the Bureau and the Commission"
+    },
+    "correct": "D",
+    "note": "CMTA Sec. 1105"
+  },
+  "2313": {
+    "question": "In a protestable case, if the interested party does not file a protest, the action of the District Collector shall be:",
+    "choices": {
+      "A": "Suspended until post clearance audit",
+      "B": "Automatically reviewed by the CTA",
+      "C": "Final and conclusive",
+      "D": "Deemed reversed after 30 days"
+    },
+    "correct": "C",
+    "note": "CMTA Sec. 1107"
+  },
+  "2314": {
+    "question": "Which statement on the scope of a protest is correct?",
+    "choices": {
+      "A": "It may cover several goods declarations but only one issue",
+      "B": "It may cover all importations of the protestant for the year",
+      "C": "It is limited to one issue and one item of goods",
+      "D": "It is limited to the goods in one goods declaration but may raise any number of issues"
+    },
+    "correct": "D",
+    "note": "CMTA Sec. 1108"
+  },
+  "2315": {
+    "question": "In a protest involving questions of fact, the importer must upon demand present to the Commissioner:",
+    "choices": {
+      "A": "A certificate of good standing",
+      "B": "The original contract of carriage",
+      "C": "Samples of the goods, if their nature permits",
+      "D": "A surety bond equal to the landed cost"
+    },
+    "correct": "C",
+    "note": "CMTA Sec. 1109"
+  },
+  "2316": {
+    "question": "If a protest is sustained in whole or in part, what follows?",
+    "choices": {
+      "A": "The goods are forfeited in favor of the government",
+      "B": "The appropriate order is made and the entry reassessed if necessary",
+      "C": "The importer is paid twice the disputed amount",
+      "D": "The case is automatically elevated to the Supreme Court"
+    },
+    "correct": "B",
+    "note": "CMTA Sec. 1110"
+  },
+  "2317": {
+    "question": "After an alert order, physical or nonintrusive inspection of the goods shall be conducted within how many hours from issuance?",
+    "choices": {
+      "A": "96 hours",
+      "B": "48 hours",
+      "C": "72 hours",
+      "D": "24 hours"
+    },
+    "correct": "B",
+    "note": "CMTA Sec. 1111"
+  },
+  "2318": {
+    "question": "For perishable goods under alert, the alerting officer shall make a recommendation within how many hours from inspection?",
+    "choices": {
+      "A": "24 hours",
+      "B": "48 hours",
+      "C": "12 hours",
+      "D": "72 hours"
+    },
+    "correct": "A",
+    "note": "CMTA Sec. 1111"
+  },
+  "2319": {
+    "question": "Which is NOT considered derogatory information for an alert order?",
+    "choices": {
+      "A": "A report citing the specific law violated",
+      "B": "An allegation of misclassification giving the proper heading and duty",
+      "C": "A report naming the suspected actual contents",
+      "D": "A general allegation of undervaluation"
+    },
+    "correct": "D",
+    "note": "CMTA Sec. 1111"
+  },
+  "2320": {
+    "question": "An alert order on the ground of undervaluation is allowed only when the undervaluation is caused by:",
+    "choices": {
+      "A": "The importer being a first-time importer",
+      "B": "A related-party relationship between buyer and seller",
+      "C": "Submission of forged or spurious invoices or commercial documents",
+      "D": "A difference from the price of similar goods in the database"
+    },
+    "correct": "C",
+    "note": "CMTA Sec. 1111"
+  },
+  "2321": {
+    "question": "The cost of physical inspection under an alert order is initially borne by the:",
+    "choices": {
+      "A": "Customs broker",
+      "B": "Alerting officer",
+      "C": "Bureau",
+      "D": "Arrastre operator"
+    },
+    "correct": "C",
+    "note": "CMTA Sec. 1111"
+  },
+  "2322": {
+    "question": "For an alert order on perishable goods, what must be attached to the recommendation?",
+    "choices": {
+      "A": "A certificate stating that the goods are perishable",
+      "B": "A warrant of seizure signed by the Commissioner",
+      "C": "An undertaking to pay a 30% fine",
+      "D": "A clearance from the Tariff Commission"
+    },
+    "correct": "A",
+    "note": "CMTA Sec. 1112"
+  },
+  "2323": {
+    "question": "Cargo is unloaded before reaching its port of destination due to stress of weather. It shall not be forfeited if the unloading is:",
+    "choices": {
+      "A": "Reported to the Secretary of Finance within a year",
+      "B": "Acknowledged by the arrastre operator",
+      "C": "Covered by a marine insurance policy",
+      "D": "Subsequently approved by the District Collector"
+    },
+    "correct": "D",
+    "note": "CMTA Sec. 1113(d)"
+  },
+  "2324": {
+    "question": "A package is found to contain goods not specified in the invoice or goods declaration. What else may be seized?",
+    "choices": {
+      "A": "The warehouse where the package is stored",
+      "B": "All cargo on the same carrying vessel",
+      "C": "Other similar packages declared as having the same contents",
+      "D": "All shipments of the importer for the past year"
+    },
+    "correct": "C",
+    "note": "CMTA Sec. 1113(i)"
+  },
+  "2325": {
+    "question": "Unmanifested goods found on a vessel are subject to forfeiture if:",
+    "choices": {
+      "A": "The vessel is engaged in coastwise trade only",
+      "B": "A manifest is required for them",
+      "C": "The master is a foreign national",
+      "D": "Their value exceeds P10,000,000"
+    },
+    "correct": "B",
+    "note": "CMTA Sec. 1113(g)"
+  },
+  "2326": {
+    "question": "In deciding whether to seize a vessel for the delinquency of its owner or officer, the Bureau considers the fine in relation to:",
+    "choices": {
+      "A": "The age of the vessel and the nationality of its crew",
+      "B": "The freight charges and marine insurance premium",
+      "C": "Commercial impact on international trade and the value of the vessel",
+      "D": "The number of passengers and ports of call"
+    },
+    "correct": "C",
+    "note": "CMTA Sec. 1122"
+  },
+  "2327": {
+    "question": "In forfeiture cases involving non-perishable goods, the District Collector shall issue an order for hearing within how many days from issuance of the warrant?",
+    "choices": {
+      "A": "45 days",
+      "B": "15 days",
+      "C": "30 days",
+      "D": "5 days"
+    },
+    "correct": "B",
+    "note": "CMTA Sec. 1125"
+  },
+  "2328": {
+    "question": "The fine offered in settlement of a seizure case is equivalent to what percentage of the landed cost?",
+    "choices": {
+      "A": "100%",
+      "B": "50%",
+      "C": "20%",
+      "D": "30%"
+    },
+    "correct": "D",
+    "note": "CMTA Sec. 1124"
+  },
+  "2329": {
+    "question": "A notice of appeal in a forfeiture case filed beyond the prescribed period shall be:",
+    "choices": {
+      "A": "Accepted upon payment of a surcharge",
+      "B": "Treated as a protest",
+      "C": "Elevated to the Secretary of Finance",
+      "D": "Dismissed"
+    },
+    "correct": "D",
+    "note": "CMTA Sec. 1126"
+  },
+  "2330": {
+    "question": "A District Collector's forfeiture decision is adverse to the government. What happens?",
+    "choices": {
+      "A": "The Commissioner automatically reviews it",
+      "B": "It is reviewed only if the claimant appeals",
+      "C": "It becomes final after 15 days",
+      "D": "It goes directly to the Court of Tax Appeals"
+    },
+    "correct": "A",
+    "note": "CMTA Sec. 1127"
+  },
+  "2331": {
+    "question": "In automatic review of forfeiture cases, the entire records shall be elevated within how many days from promulgation of the decision?",
+    "choices": {
+      "A": "10 days",
+      "B": "30 days",
+      "C": "5 days",
+      "D": "15 days"
+    },
+    "correct": "C",
+    "note": "CMTA Sec. 1127"
+  },
+  "2332": {
+    "question": "A Commissioner's forfeiture decision adverse to the government is automatically elevated to the Secretary of Finance if the FOB or FCA value of the goods is at least:",
+    "choices": {
+      "A": "P50,000,000",
+      "B": "P10,000,000",
+      "C": "P5,000,000",
+      "D": "P1,000,000"
+    },
+    "correct": "B",
+    "note": "CMTA Sec. 1127"
+  },
+  "2333": {
+    "question": "Automatic review by the Commissioner of adverse District Collector decisions in cases NOT involving protest or forfeiture is found in:",
+    "choices": {
+      "A": "Section 1128",
+      "B": "Section 1124",
+      "C": "Section 1106",
+      "D": "Section 1136"
+    },
+    "correct": "A",
+    "note": "CMTA Sec. 1128"
+  },
+  "2334": {
+    "question": "The Commissioner's compromise of administrative cases involving fines and surcharges is subject to the approval of the:",
+    "choices": {
+      "A": "Court of Tax Appeals",
+      "B": "Secretary of Finance",
+      "C": "Secretary of Justice",
+      "D": "President"
+    },
+    "correct": "B",
+    "note": "CMTA Sec. 1131"
+  },
+  "2335": {
+    "question": "Which cases shall NOT be subject to compromise?",
+    "choices": {
+      "A": "Cases involving administrative fines",
+      "B": "Cases from post clearance audit",
+      "C": "Cases involving forfeiture proceedings",
+      "D": "Cases involving surcharges"
+    },
+    "correct": "C",
+    "note": "CMTA Sec. 1131"
+  },
+  "2336": {
+    "question": "The civil remedies of distraint and levy shall NOT be allowed when the duties and taxes involved are not more than:",
+    "choices": {
+      "A": "P10,000",
+      "B": "P100,000",
+      "C": "P50,000",
+      "D": "P5,000"
+    },
+    "correct": "A",
+    "note": "CMTA Sec. 1132"
+  },
+  "2337": {
+    "question": "Who advances the amounts needed to defray the costs of collection by civil or criminal action?",
+    "choices": {
+      "A": "The customs broker",
+      "B": "The Bureau",
+      "C": "The delinquent importer",
+      "D": "The Department of Justice"
+    },
+    "correct": "B",
+    "note": "CMTA Sec. 1132"
+  },
+  "2338": {
+    "question": "Constructive distraint of personal property is effected by requiring the person in possession to:",
+    "choices": {
+      "A": "Deliver the property to a bonded warehouse at once",
+      "B": "Sign a receipt covering the property and preserve it",
+      "C": "Execute a deed of sale in favor of the government",
+      "D": "Post a cash bond equal to twice its value"
+    },
+    "correct": "B",
+    "note": "CMTA Sec. 1133"
+  },
+  "2339": {
+    "question": "If the person refuses to sign the receipt for constructive distraint, the officer prepares a list of the property in the presence of:",
+    "choices": {
+      "A": "Two witnesses",
+      "B": "Three customs examiners",
+      "C": "One notary public",
+      "D": "The District Collector"
+    },
+    "correct": "A",
+    "note": "CMTA Sec. 1133"
+  },
+  "2340": {
+    "question": "A report on the distraint of personal property shall be submitted within how many days from receipt of the warrant?",
+    "choices": {
+      "A": "30 days",
+      "B": "5 days",
+      "C": "10 days",
+      "D": "15 days"
+    },
+    "correct": "C",
+    "note": "CMTA Sec. 1134"
+  },
+  "2341": {
+    "question": "Civil and criminal actions on behalf of the government under the CMTA are prosecuted and handled by the:",
+    "choices": {
+      "A": "Tariff Commission, with the assistance of the DOF",
+      "B": "Office of the Solicitor General, with the assistance of the NBI",
+      "C": "Bureau, with the assistance of the DOJ",
+      "D": "District Collector, with the assistance of the PNP"
+    },
+    "correct": "C",
+    "note": "CMTA Sec. 1135"
+  },
+  "2342": {
+    "question": "The determination of probable cause and filing of cases in court against CMTA violators belongs exclusively to the:",
+    "choices": {
+      "A": "Department of Finance",
+      "B": "Commissioner of Customs",
+      "C": "Department of Justice",
+      "D": "District Collector"
+    },
+    "correct": "C",
+    "note": "CMTA Sec. 1135"
+  },
+  "2343": {
+    "question": "No civil or criminal action for recovery of duties or enforcement of any fine or forfeiture shall be filed in court without the approval of the:",
+    "choices": {
+      "A": "Commissioner",
+      "B": "District Collector",
+      "C": "Tariff Commission",
+      "D": "Secretary of Finance"
+    },
+    "correct": "A",
+    "note": "CMTA Sec. 1135"
+  },
+  "2344": {
+    "question": "Except for which court may no court issue any order or decision until all remedies for administrative appeal have been exhausted?",
+    "choices": {
+      "A": "Regional Trial Court",
+      "B": "Court of Tax Appeals",
+      "C": "Metropolitan Trial Court",
+      "D": "Sandiganbayan"
+    },
+    "correct": "B",
+    "note": "CMTA Sec. 1137"
+  },
+  "2345": {
+    "question": "In case of inquest, a smuggling case may be instituted by the:",
+    "choices": {
+      "A": "Chairman of the Tariff Commission",
+      "B": "Licensed customs broker",
+      "C": "Apprehending customs officer",
+      "D": "Arrastre operator"
+    },
+    "correct": "C",
+    "note": "CMTA Sec. 1138"
+  },
+  "2346": {
+    "question": "Which goods in customs custody are subject to disposition?",
+    "choices": {
+      "A": "Goods lawfully admitted into a free zone",
+      "B": "Goods in transit still within the allowed period",
+      "C": "Goods under tentative assessment released upon security",
+      "D": "Goods under warehousing entry whose duties were not paid within the prescribed period"
+    },
+    "correct": "D",
+    "note": "CMTA Sec. 1139"
+  },
+  "2347": {
+    "question": "Upon order of the District Collector, goods are sold or disposed of at the port where located, unless who directs their transfer?",
+    "choices": {
+      "A": "Tariff Commission",
+      "B": "Warehouse operator",
+      "C": "Secretary of Finance",
+      "D": "Commissioner"
+    },
+    "correct": "D",
+    "note": "CMTA Sec. 1140"
+  },
+  "2348": {
+    "question": "Public auction of goods subject to disposition is held within 30 days after:",
+    "choices": {
+      "A": "A thirty-day notice",
+      "B": "A five-day notice",
+      "C": "A fifteen-day notice",
+      "D": "A ten-day notice"
+    },
+    "correct": "D",
+    "note": "CMTA Sec. 1141"
+  },
+  "2349": {
+    "question": "Goods subject to disposition may be donated or declared for official use of the Bureau after approval of the:",
+    "choices": {
+      "A": "Secretary of Finance",
+      "B": "Commission on Audit",
+      "C": "President",
+      "D": "District Collector"
+    },
+    "correct": "A",
+    "note": "CMTA Sec. 1141"
+  },
+  "2350": {
+    "question": "In the order of payment from auction proceeds of goods that were not forfeited, which comes first?",
+    "choices": {
+      "A": "Customs duties",
+      "B": "Government storage charges",
+      "C": "Advertisement and sale expenses",
+      "D": "Arrastre charges"
+    },
+    "correct": "A",
+    "note": "CMTA Sec. 1143"
+  },
+  "2351": {
+    "question": "Customs duties are NOT paid from the proceeds of the sale in the case of:",
+    "choices": {
+      "A": "Warehoused goods",
+      "B": "Perishable goods",
+      "C": "Impliedly abandoned goods",
+      "D": "Forfeited goods"
+    },
+    "correct": "D",
+    "note": "CMTA Sec. 1143(a)"
+  },
+  "2352": {
+    "question": "Forfeited dynamite, ammunitions and firearms shall be turned over to the:",
+    "choices": {
+      "A": "Dangerous Drugs Board",
+      "B": "Philippine Coast Guard",
+      "C": "National Bureau of Investigation",
+      "D": "Armed Forces of the Philippines"
+    },
+    "correct": "D",
+    "note": "CMTA Sec. 1147"
+  },
+  "2353": {
+    "question": "Seized narcotics and synthetic drugs shall be turned over to the:",
+    "choices": {
+      "A": "Department of Health",
+      "B": "Armed Forces of the Philippines",
+      "C": "Food and Drug Administration",
+      "D": "Dangerous Drugs Board"
+    },
+    "correct": "D",
+    "note": "CMTA Sec. 1147"
+  },
+  "2354": {
+    "question": "Regulated goods shall be disposed of in the manner determined by the:",
+    "choices": {
+      "A": "Appropriate regulatory agency",
+      "B": "Customs broker of record",
+      "C": "Arrastre operator",
+      "D": "Court of Tax Appeals"
+    },
+    "correct": "A",
+    "note": "CMTA Sec. 1148"
+  },
+  "2355": {
+    "question": "Smuggled goods, when forfeited, shall be disposed of as provided in:",
+    "choices": {
+      "A": "Section 1148",
+      "B": "Section 1124",
+      "C": "Section 1129",
+      "D": "Section 1106"
+    },
+    "correct": "A",
+    "note": "CMTA Sec. 1150"
+  },
+  "2356": {
+    "question": "Proceeds of public auction sales, after deducting the charges under Section 1143, are deposited in the:",
+    "choices": {
+      "A": "Forfeiture Fund",
+      "B": "Customs Development Fund",
+      "C": "Trust account of the importer's bank",
+      "D": "Special Education Fund"
+    },
+    "correct": "A",
+    "note": "CMTA Sec. 1151"
+  },
+  "2357": {
+    "question": "Fines and penalties imposed on Bureau employees under Title XIV, Chapter 2 are:",
+    "choices": {
+      "A": "In lieu of all administrative sanctions",
+      "B": "Without prejudice to penalties under Chapter 1 and special laws",
+      "C": "A bar to any further prosecution under special laws",
+      "D": "Applicable only if no other law covers the act"
+    },
+    "correct": "B",
+    "note": "CMTA Sec. 1433"
+  },
+  "2401": {
+    "question": "Republic Act No. 10912 is known as the:",
+    "choices": {
+      "A": "Customs Modernization and Tariff Act",
+      "B": "Customs Brokers Act of 2004",
+      "C": "Continuing Professional Development Act of 2016",
+      "D": "PRC Modernization Act of 2000"
+    },
+    "correct": "C",
+    "note": "RA 10912 Sec. 1"
+  },
+  "2402": {
+    "question": "Under RA 10912, CPD is a mandatory requirement in the:",
+    "choices": {
+      "A": "Application for the licensure examination",
+      "B": "Appointment of members of the Board",
+      "C": "Renewal of the Professional Identification Card",
+      "D": "Registration of a goods declaration"
+    },
+    "correct": "C",
+    "note": "RA 10912 Sec. 10"
+  },
+  "2403": {
+    "question": "Every CPD Council is composed of:",
+    "choices": {
+      "A": "Five members elected by the APO",
+      "B": "A chairperson and four members",
+      "C": "Three deans of customs schools",
+      "D": "A chairperson and two members"
+    },
+    "correct": "D",
+    "note": "RA 10912 Sec. 7"
+  },
+  "2404": {
+    "question": "The CPD Council is under the supervision of the:",
+    "choices": {
+      "A": "Civil Service Commission",
+      "B": "Concerned Professional Regulatory Board",
+      "C": "Commission on Higher Education",
+      "D": "Accredited Professional Organization"
+    },
+    "correct": "B",
+    "note": "RA 10912 Sec. 7"
+  },
+  "2405": {
+    "question": "The chairperson of the CPD Council is:",
+    "choices": {
+      "A": "The PRB member chosen by the Board",
+      "B": "The Chairperson of the PRC",
+      "C": "The president of the APO",
+      "D": "A dean chosen by the CHED"
+    },
+    "correct": "A",
+    "note": "RA 10912 Sec. 7"
+  },
+  "2406": {
+    "question": "The first member of a CPD Council is the president or authorized officer of the:",
+    "choices": {
+      "A": "Commission on Higher Education",
+      "B": "National organization of deans",
+      "C": "Accredited Professional Organization",
+      "D": "Bureau of Customs"
+    },
+    "correct": "C",
+    "note": "RA 10912 Sec. 7"
+  },
+  "2407": {
+    "question": "The second member of a CPD Council comes from the:",
+    "choices": {
+      "A": "Accredited Professional Organization",
+      "B": "National organization of deans or department chairpersons",
+      "C": "Department of Labor and Employment",
+      "D": "Professional Regulatory Board"
+    },
+    "correct": "B",
+    "note": "RA 10912 Sec. 7"
+  },
+  "2408": {
+    "question": "The first and second members of a CPD Council serve a term of:",
+    "choices": {
+      "A": "Three years",
+      "B": "Five years",
+      "C": "One year",
+      "D": "Two years"
+    },
+    "correct": "D",
+    "note": "RA 10912 Sec. 7"
+  },
+  "2409": {
+    "question": "Which is a function of the CPD Council?",
+    "choices": {
+      "A": "Evaluate applications for accreditation of CPD Providers",
+      "B": "Revoke certificates of registration of professionals",
+      "C": "Fix the professional fees of practitioners",
+      "D": "Administer the licensure examination"
+    },
+    "correct": "A",
+    "note": "RA 10912 Sec. 8"
+  },
+  "2410": {
+    "question": "The CPD Council Secretariat is headed by an Executive Director appointed by the:",
+    "choices": {
+      "A": "PRC",
+      "B": "CHED",
+      "C": "President",
+      "D": "APO"
+    },
+    "correct": "A",
+    "note": "RA 10912 Sec. 9"
+  },
+  "2411": {
+    "question": "Under RA 10912, CPD credit units are accumulated and transferred in accordance with the pathways and equivalencies of the:",
+    "choices": {
+      "A": "National Internal Revenue Code",
+      "B": "Philippine Qualifications Framework",
+      "C": "ASEAN Harmonized Tariff Nomenclature",
+      "D": "Revised Kyoto Convention"
+    },
+    "correct": "B",
+    "note": "RA 10912 Sec. 11"
+  },
+  "2412": {
+    "question": "The IRR of RA 10912 was to be promulgated within how long from its effectivity?",
+    "choices": {
+      "A": "Six months",
+      "B": "One year",
+      "C": "Two years",
+      "D": "Three months"
+    },
+    "correct": "A",
+    "note": "RA 10912 Sec. 15"
+  },
+  "2413": {
+    "question": "A professional adjudged guilty of a fraudulent act relating to CPD may additionally be penalized with:",
+    "choices": {
+      "A": "Automatic removal from any private employment",
+      "B": "Suspension or revocation of the Certificate of Registration",
+      "C": "Forfeiture of imported goods",
+      "D": "Perpetual disqualification to vote"
+    },
+    "correct": "B",
+    "note": "RA 10912 Sec. 16"
+  },
+  "2414": {
+    "question": "Under PRC Resolution No. 2286, s. 2026, what happens to CPD undertakings starting January 1, 2027?",
+    "choices": {
+      "A": "They are no longer accepted for PIC renewal",
+      "B": "They become the only mode of compliance",
+      "C": "They are accepted for one more renewal cycle",
+      "D": "They are accepted only from customs brokers"
+    },
+    "correct": "A",
+    "note": "PRC Res. 2286 s. 2026 (signed Dec. 23, 2026)"
+  },
+  "2415": {
+    "question": "Under PRC Resolution No. 2286, how many CPD credit units must generally be presented for PIC renewal in 2027?",
+    "choices": {
+      "A": "60",
+      "B": "45",
+      "C": "15",
+      "D": "30"
+    },
+    "correct": "C",
+    "note": "PRC Res. 2286 s. 2026; a profession's own law may prescribe otherwise"
+  },
+  "2416": {
+    "question": "Under PRC Resolution No. 2286, excess CPD credit units earned in a compliance period, as a rule:",
+    "choices": {
+      "A": "Are carried over in full to the next period",
+      "B": "Cannot be carried over to the next period",
+      "C": "May be transferred to another professional",
+      "D": "Are carried over up to one half only"
+    },
+    "correct": "B",
+    "note": "PRC Res. 2286 s. 2026; formal learning and specialization are excepted"
+  },
+  "2417": {
+    "question": "Under PRC Resolution No. 2286, a newly registered professional is exempt from CPD units at first renewal if renewal is made:",
+    "choices": {
+      "A": "Within the first three years from registration",
+      "B": "Before the professional gets any employment",
+      "C": "Only after working abroad for one year",
+      "D": "Within the first five years from registration"
+    },
+    "correct": "A",
+    "note": "PRC Res. 2286 s. 2026"
+  },
+  "2418": {
+    "question": "The Code of Ethics and Code of Technical Standards for Customs Brokers was adopted under PRBCB Resolution No. 5, series of:",
+    "choices": {
+      "A": "2004",
+      "B": "2009",
+      "C": "2019",
+      "D": "2015"
+    },
+    "correct": "D",
+    "note": "PRBCB Res. 5 s. 2015"
+  },
+  "2419": {
+    "question": "Because the customs broker profession is imbued with public service, the Code of Ethics states that financial rewards are:",
+    "choices": {
+      "A": "The primary consideration",
+      "B": "Prohibited altogether",
+      "C": "Subordinate considerations",
+      "D": "Fixed by the importer"
+    },
+    "correct": "C",
+    "note": "Code of Ethics Sec. 1"
+  },
+  "2420": {
+    "question": "A customs broker's relationship with clients and fellow brokers is based mainly on:",
+    "choices": {
+      "A": "Efficiency, ambition, discretion, tact and growth",
+      "B": "Competence, respect, integrity, justice and fairness",
+      "C": "Loyalty, profit, speed, secrecy and seniority",
+      "D": "Honesty, courtesy, thrift, obedience and zeal"
+    },
+    "correct": "B",
+    "note": "Code of Ethics Sec. 3"
+  },
+  "2421": {
+    "question": "A customs broker who learns of violations or infractions of the law is:",
+    "choices": {
+      "A": "Allowed to settle them privately",
+      "B": "Required to keep them secret in all cases",
+      "C": "Morally obligated to report them",
+      "D": "Free to ignore them if no client is involved"
+    },
+    "correct": "C",
+    "note": "Code of Ethics Sec. 4.1"
+  },
+  "2422": {
+    "question": "A broker lets an unregistered company use his name to transact with customs. This violates the rule against:",
+    "choices": {
+      "A": "Withdrawing services",
+      "B": "Joining other organizations",
+      "C": "Delegating lodgement",
+      "D": "Being used as a dummy"
+    },
+    "correct": "D",
+    "note": "Code of Ethics, Art. III"
+  },
+  "2423": {
+    "question": "Soliciting the clients of other customs brokers through which practice is prohibited?",
+    "choices": {
+      "A": "Membership in the APO",
+      "B": "Written service contracts",
+      "C": "Attending trade seminars",
+      "D": "Predatory professional fees"
+    },
+    "correct": "D",
+    "note": "Code of Ethics, Art. III"
+  },
+  "2424": {
+    "question": "Despite mandatory membership in the APO, a customs broker:",
+    "choices": {
+      "A": "May not join any other organization",
+      "B": "Needs BOC approval to attend APO activities",
+      "C": "May resign from the APO at any time and keep practicing",
+      "D": "May still join other organizations for customs brokers"
+    },
+    "correct": "D",
+    "note": "Code of Ethics, Art. III"
+  },
+  "2425": {
+    "question": "A client commits an act detrimental to the interest of the government. The broker has the obligation to:",
+    "choices": {
+      "A": "Keep it confidential as a trade secret",
+      "B": "Inform the government of the act",
+      "C": "Withdraw without informing anyone",
+      "D": "Continue processing and say nothing"
+    },
+    "correct": "B",
+    "note": "Code of Ethics, Art. IV"
+  },
+  "2426": {
+    "question": "In dealings with clients, a customs broker is guided by the principle that their interest is subordinate to:",
+    "choices": {
+      "A": "The government's interest",
+      "B": "The port operator's interest",
+      "C": "The broker's financial interest",
+      "D": "The foreign supplier's interest"
+    },
+    "correct": "A",
+    "note": "Code of Ethics Sec. 8"
+  },
+  "2427": {
+    "question": "In dealing with walk-in clients, a customs broker shall:",
+    "choices": {
+      "A": "Exercise prudence and utmost caution",
+      "B": "Refuse to serve them in all cases",
+      "C": "Waive the written authority requirement",
+      "D": "Require full payment of duties from the broker's own funds"
+    },
+    "correct": "A",
+    "note": "Code of Ethics, Art. V"
+  },
+  "2428": {
+    "question": "A customs broker may withdraw services from a client:",
+    "choices": {
+      "A": "Only with approval of the District Collector",
+      "B": "Only for justifiable cause",
+      "C": "Never, under any circumstance",
+      "D": "At any time without reason"
+    },
+    "correct": "B",
+    "note": "Code of Ethics, Art. V"
+  },
+  "2429": {
+    "question": "Unless the contract of engagement provides otherwise, a customs broker's opinion or advice should preferably be:",
+    "choices": {
+      "A": "In writing, with citations of authorities",
+      "B": "Given verbally to protect confidentiality",
+      "C": "Notarized and filed with the PRC",
+      "D": "Approved first by the Commissioner"
+    },
+    "correct": "A",
+    "note": "Code of Technical Standards Sec. 1"
+  },
+  "2430": {
+    "question": "A broker delegates the preparation of documents to a representative. The broker's responsibility for that representative's acts is:",
+    "choices": {
+      "A": "None once delegated in writing",
+      "B": "Limited to the professional fee",
+      "C": "Personal and solidary",
+      "D": "Subsidiary only"
+    },
+    "correct": "C",
+    "note": "Code of Technical Standards Sec. 3"
+  },
+  "2431": {
+    "question": "In preparing import and export documents, a customs broker shall strictly rely on:",
+    "choices": {
+      "A": "Documents submitted by the client",
+      "B": "The broker's own estimate of value",
+      "C": "Verbal instructions of the supplier",
+      "D": "Documents of a similar past shipment"
+    },
+    "correct": "A",
+    "note": "Code of Technical Standards Sec. 4"
+  },
+  "2432": {
+    "question": "Errors in documents may be corrected by the broker only with:",
+    "choices": {
+      "A": "A court order from the CTA",
+      "B": "A resolution of the APO",
+      "C": "Approval of the arrastre operator",
+      "D": "Prior consent and approval of the client"
+    },
+    "correct": "D",
+    "note": "Code of Technical Standards Sec. 4"
+  },
+  "2433": {
+    "question": "Passwords or PINs used to access the Bureau of Customs computer system are:",
+    "choices": {
+      "A": "Shared with all authorized representatives",
+      "B": "Held by the importer for safekeeping",
+      "C": "Given to intermediaries for faster lodging",
+      "D": "Strictly personal to the customs broker"
+    },
+    "correct": "D",
+    "note": "Code of Technical Standards Sec. 8"
+  },
+  "2434": {
+    "question": "A customs broker's client records are confidential and are disclosed only upon:",
+    "choices": {
+      "A": "Subpoena duces tecum from a duly authorized body",
+      "B": "Request of the carrier's agent",
+      "C": "Verbal request of any customs employee",
+      "D": "Request of a competing customs broker"
+    },
+    "correct": "A",
+    "note": "Code of Technical Standards Sec. 14"
+  },
+  "2435": {
+    "question": "Advances received by a customs broker from a client must be:",
+    "choices": {
+      "A": "Converted into a loan to the client",
+      "B": "Retained as an additional professional fee",
+      "C": "Liquidated within a reasonable period",
+      "D": "Remitted to the APO as dues"
+    },
+    "correct": "C",
+    "note": "Code of Technical Standards Sec. 16"
+  },
+  "2436": {
+    "question": "A customs broker may subcontract professional services to a client only if:",
+    "choices": {
+      "A": "The fee is lower than usual",
+      "B": "The client authorizes it",
+      "C": "The broker informs the PRC afterwards",
+      "D": "The shipment is perishable"
+    },
+    "correct": "B",
+    "note": "Code of Technical Standards Sec. 17"
+  },
+  "2437": {
+    "question": "Under the Code of Technical Standards, receipt of shipping documents is:",
+    "choices": {
+      "A": "Proof of ownership of the goods by the broker",
+      "B": "Proof that duties have been paid",
+      "C": "An implied indication of a contract of service",
+      "D": "A waiver of the professional fee"
+    },
+    "correct": "C",
+    "note": "Code of Technical Standards Sec. 18"
+  },
+  "2438": {
+    "question": "RA 9853 amended which section of RA 9280?",
+    "choices": {
+      "A": "Section 9, on the Board's term of office",
+      "B": "Section 34, on penalties",
+      "C": "Section 27, on acts constituting the practice",
+      "D": "Section 17, on the passing rating"
+    },
+    "correct": "C",
+    "note": "RA 9853"
+  },
+  "2439": {
+    "question": "Under Section 27 of RA 9280 as amended by RA 9853, the export declaration shall be signed by the:",
+    "choices": {
+      "A": "Customs broker only, with no delegation",
+      "B": "District Collector and the exporter",
+      "C": "Consignee abroad and the shipping line",
+      "D": "Exporter, who may delegate it to a designated broker or representative"
+    },
+    "correct": "D",
+    "note": "RA 9853"
+  },
+  "2440": {
+    "question": "In CCBI v. Commissioner of Customs (G.R. No. 256907), the Supreme Court:",
+    "choices": {
+      "A": "Upheld the constitutionality of Section 106(d) of the CMTA",
+      "B": "Struck down Section 106(d) of the CMTA as unconstitutional",
+      "C": "Restored the exclusive signing authority of customs brokers",
+      "D": "Declared RA 9280 entirely repealed"
+    },
+    "correct": "A",
+    "note": "SC decision dated Feb. 20, 2023"
+  },
+  "2441": {
+    "question": "Following the CMTA and the CCBI ruling, the signing of goods declarations is:",
+    "choices": {
+      "A": "Allowed only to the District Collector",
+      "B": "Exclusive to customs brokers",
+      "C": "Limited to members of the APO",
+      "D": "No longer exclusive to customs brokers"
+    },
+    "correct": "D",
+    "note": "CMTA Secs. 106-107; G.R. No. 256907"
+  },
+  "2442": {
+    "question": "Which Bureau of Customs issuance governs the registration of customs brokers transacting with the Bureau?",
+    "choices": {
+      "A": "DOF Department Order No. 3-2016",
+      "B": "CAO No. 05-2019",
+      "C": "CAO No. 17-2019",
+      "D": "PRBCB Resolution No. 5"
+    },
+    "correct": "B",
+    "note": "CAO 05-2019"
+  },
+  "2443": {
+    "question": "The Certificate of Registration of a customs broker with the Bureau of Customs is valid for:",
+    "choices": {
+      "A": "Five years",
+      "B": "Two years",
+      "C": "One year",
+      "D": "Three years"
+    },
+    "correct": "D",
+    "note": "CAO 05-2019; BOC memorandum of May 13, 2026"
+  },
+  "2444": {
+    "question": "Customs brokers register with the Bureau of Customs through the:",
+    "choices": {
+      "A": "Electronic Filing and Payment System",
+      "B": "Philippine Business Registry",
+      "C": "Client Profile Registration System",
+      "D": "National Single Window for tariff rulings"
+    },
+    "correct": "C",
+    "note": "CAO 05-2019"
+  },
+  "2445": {
+    "question": "Which BOC office processes and monitors customs broker registrations?",
+    "choices": {
+      "A": "Accounts Management Office",
+      "B": "Port Operations Service",
+      "C": "Legal Service",
+      "D": "Tariff Commission"
+    },
+    "correct": "A",
+    "note": "BOC memorandum of May 13, 2026"
+  },
+  "2446": {
+    "question": "Under CMO No. 10-2026, the Accounts Management Office was placed under the:",
+    "choices": {
+      "A": "Enforcement Group",
+      "B": "Revenue Collection Monitoring Group",
+      "C": "Intelligence Group",
+      "D": "Post Clearance Audit Group"
+    },
+    "correct": "D",
+    "note": "CMO 10-2026"
+  },
+  "2447": {
+    "question": "An application filed after a broker's BOC registration has expired is treated as:",
+    "choices": {
+      "A": "A simple renewal",
+      "B": "A new application",
+      "C": "A request for reinstatement without requirements",
+      "D": "An appeal"
+    },
+    "correct": "B",
+    "note": "CAO 05-2019"
+  },
+  "2448": {
+    "question": "Under CAO 05-2019, the first grave offense of a registered customs broker may be penalized with:",
+    "choices": {
+      "A": "A P10,000 fine or written reprimand",
+      "B": "A P100,000 fine or six-month suspension",
+      "C": "A P500,000 fine or six-year imprisonment",
+      "D": "Immediate and permanent blacklisting only"
+    },
+    "correct": "B",
+    "note": "CAO 05-2019"
+  },
+  "2449": {
+    "question": "Under CAO 05-2019, the third grave offense may result in:",
+    "choices": {
+      "A": "A P100,000 fine or one-month suspension",
+      "B": "A written warning only",
+      "C": "A P300,000 fine or revocation of registration",
+      "D": "A P50,000 fine and retraining"
+    },
+    "correct": "C",
+    "note": "CAO 05-2019"
+  }
+}

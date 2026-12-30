@@ -19,76 +19,48 @@ export const SUBJECT_LABELS = {
 // Lahat ng plan ay nag-a-unlock ng lahat; haba at presyo lang ang magkaiba.
 const ALL_SUBJECTS = ["CL", "TL", "CDP", "PC", "TCP"];
 
-// >>> SWITCH: true = Christmas promo LANG ang makikita.
-// >>> Sa susunod na taon: gawing false para bumalik ang 50/1mo at 150/3mo.
-export const XMAS_PROMO_ACTIVE = true;
+// Katapusan ng exam day 2: Nov 17, 2027, 11:59 PM (PH time)
+export const EXAM_END = Date.parse("2027-11-17T23:59:59+08:00");
 
-export const PLAN_XMAS = {
-  id: "XMAS100",
+export const PLAN_EXAM = {
+  id: "EXAM2027",
   kind: "promo",
-  label: "Christmas Promo · All Access",
-  tagline: "🎄 Everything unlocked for 6 months.",
-  price: 100,
-  days: 180,
+  label: "CuBLE 2027 Early Bird · All Access",
+  tagline: "Everything unlocked until exam day.",
+  validity: "Valid hanggang Nov 17, 2027 (exam day)",
+  price: 149,
+  until: EXAM_END,
+  get days() { return Math.max(0, Math.ceil((EXAM_END - Date.now()) / 86400000)); },
   months: 0,
   subjects: ALL_SUBJECTS,
 };
 
-// Lumang Christmas plan (99 / 90 days). Naka-hide; para lang sa lumang pending requests.
-export const PLAN_XMAS99 = {
-  id: "XMAS99",
-  kind: "promo",
-  label: "Christmas Promo · All Access",
-  tagline: "🎄 Everything unlocked for 3 months.",
-  price: 99,
-  days: 90,
-  months: 0,
-  subjects: ALL_SUBJECTS,
-};
-
-// HINDI BINURA — naka-hide lang habang XMAS_PROMO_ACTIVE = true.
 export const PLAN_1M = {
   id: "ALL1M",
   kind: "promo",
   label: "All Access · 1 Month",
   tagline: "Everything unlocked for 30 days.",
+  validity: "Valid for 30 days",
   price: 50,
   days: 30,
   months: 0,
   subjects: ALL_SUBJECTS,
 };
 
-export const PLAN_3M = {
-  id: "ALL3M",
-  kind: "promo",
-  label: "All Access · 3 Months",
-  tagline: "Everything unlocked for 90 days.",
-  price: 150,
-  days: 90,
-  months: 0,
-  subjects: ALL_SUBJECTS,
-};
+// Nakatago: para lang ma-approve pa ang mga lumang pending request.
+const oldPlan = (id, price, days) => ({ id, kind: "promo", label: "Old plan", price, days, months: 0, subjects: ALL_SUBJECTS });
+export const PLAN_3M = oldPlan("ALL3M", 150, 90);
+export const ALL_PLANS = [PLAN_EXAM, PLAN_1M, PLAN_3M, oldPlan("XMAS100", 100, 180), oldPlan("XMAS99", 99, 90)];
 
-// Lahat ng plan (para sa admin lookup ng lumang pending requests).
-export const ALL_PLANS = [PLAN_XMAS, PLAN_XMAS99, PLAN_1M, PLAN_3M];
+// Ito lang ang nakikita ng users.
+export const PLANS = Date.now() < EXAM_END ? [PLAN_EXAM, PLAN_1M] : [PLAN_1M];
 
-// Ito lang ang NAKIKITA ng users sa listahan.
-export const PLANS = XMAS_PROMO_ACTIVE ? [PLAN_XMAS] : [PLAN_1M, PLAN_3M];
-
-// Older app builds saved purchases under the id "PROMO". Those pending
-// requests can still be approved: they are treated as the 3-month plan
-// (the Admin Panel shows a price warning if the amount paid is different).
 export const LEGACY_PROMO_ID = "PROMO";
-
 export function getPlanById(id) {
   if (id === LEGACY_PROMO_ID) return PLAN_3M;
   return ALL_PLANS.find((p) => p.id === id) || null;
 }
-
-// Default plan for the admin Restart buttons = the 3-month plan.
-export const PROMO_PLAN = PLAN_3M;
-
-// Lowest price, for short "from ₱X" button labels.
+export const PROMO_PLAN = PLAN_1M;
 export const FROM_PRICE = Math.min(...PLANS.map((p) => p.price));
 
 export const PAYMENT_METHODS = [

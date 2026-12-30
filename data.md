@@ -66392,1424 +66392,2497 @@
 ```
 {
   "1": {
-    "question": "If the order is 5X20' Socks for US$25,000.00 CPT Manila, where would the Seller deliver the container?",
+    "question": "Among the eleven Incoterms® 2020 rules, which four are restricted to sea and inland waterway transport only?",
     "choices": {
-      "A": "On board vessel",
-      "B": "Alongside vessel",
-      "C": "Container Yard",
-      "D": "Any of the choices depending on the agreement with the Buyer"
+      "A": "EXW, FCA, CPT, CIP",
+      "B": "FAS, FOB, CFR, CIF",
+      "C": "DAP, DPU, DDP, EXW",
+      "D": "FCA, CPT, DAP, DDP"
     },
-    "correct": "C",
-    "reason": "Under CPT, the seller delivers the goods to the carrier at a named place, typically the container yard (CY) for containerized shipments."
+    "correct": "B",
+    "reason": "FAS, FOB, CFR, and CIF belong to the ‘Rules for Sea and Inland Waterway Transport’ group under Incoterms® 2020, as they are built around the concept of a vessel and a port of loading/discharge."
   },
   "2": {
-    "question": "The original agreement is for an EXW but since Buyer finds it difficult to load goods to collecting vehicle, he decided to change the delivery term. What is the Incoterm where the Seller loads the goods to the vehicle sent by Buyer and also arranges for the customs export clearance?",
-    "choices": {
-      "A": "FCA Carrier",
-      "B": "EXW loaded",
-      "C": "FCA Seller's Place",
-      "D": "EXW enhanced"
-    },
-    "correct": "C",
-    "reason": "FCA Seller's Place requires the seller to load the goods onto the buyer's collecting vehicle and arrange for export clearance."
-  },
-  "3": {
-    "question": "Buyer was not able to pick-up the goods upon notice of pick up by the Seller under EXW Incoterm. Warehouse of Seller where goods are stored collapses as it was struck by lightning. Is Buyer under obligation to pay the Seller even if he was not able to pick-up the goods?",
-    "choices": {
-      "A": "No, because the goods are still in possession of Seller",
-      "B": "No, because the goods are under the care of the Seller",
-      "C": "Yes, because it is assumed that delivery has been Completed",
-      "D": "Yes, because the cause of loss is an Act of God"
-    },
-    "correct": "C",
-    "reason": "Under EXW, risk transfers to the buyer when the seller makes the goods available at the named place. Since the buyer was notified and failed to pick up, risk had already transferred."
-  },
-  "4": {
-    "question": "What is the minimum mark-up on the agreed export price expressed for insurance coverage to be procured by Seller?",
-    "choices": {
-      "A": "There is no minimum mark-up under the Incoterms 2020 Rules",
-      "B": "10% of the CIP or CIF unless there is agreement between Buyer and Seller for higher mark-up",
-      "C": "Minimum and maximum is 10% of the CIP or CIF",
-      "D": "There is no provision under the incoterms 2020"
-    },
-    "correct": "B",
-    "reason": "In Incoterms 2020, the minimum insurance cover is 110% of the CIP or CIF value (10% mark-up), unless otherwise agreed."
-  },
-  "5": {
-    "question": "Under EXW, the buyer asks the seller to clear goods for export. The seller agrees verbally. Export clearance is done incorrectly, causing seizure. Who bears the loss?",
-    "choices": {
-      "A": "Buyer",
-      "B": "Customs authority",
-      "C": "Seller",
-      "D": "Carrier"
-    },
-    "correct": "C",
-    "reason": "Under EXW, the seller is not obligated to clear goods for export. By agreeing to do so (even verbally), the seller assumes the risk and liability for export clearance."
-  },
-  "6": {
-    "question": "Under FAS, seller delivered the goods and placed alongside the nominated vessel. The buyer fails to arrange loading. Heavy rain damages the cargo. Who bears the loss?",
-    "choices": {
-      "A": "Seller as he has the obligation to load the goods to the Vessel",
-      "B": "Buyer since the delivery was done after the goods are delivered alongside the vessel",
-      "C": "Carrying vessel since it was their responsibility to load the goods the moment seller delivered the goods alongside the vessel",
-      "D": "Port authority as they are responsible for managing the port operations"
-    },
-    "correct": "B",
-    "reason": "Under FAS, risk transfers to the buyer once the goods are placed alongside the nominated vessel."
-  },
-  "7": {
-    "question": "Under CPT Manila, the seller hands the goods to the first carrier. The carrier delays shipment, causing the buyer to miss a resale contract. Who bears the risk of delay?",
-    "choices": {
-      "A": "Seller, because freight was prepaid",
-      "B": "Buyer, because risk transferred at first carrier",
-      "C": "Carrier only",
-      "D": "Seller, due to commercial consequences"
-    },
-    "correct": "B",
-    "reason": "Under CPT, risk transfers when the goods are handed to the first carrier. Any subsequent delay is the buyer's risk."
-  },
-  "8": {
-    "question": "Goods are sold under FOB Port of Shanghai. The seller delivers the container to the container yard (CY) and receives a gate-in receipt. Before vessel loading, the container is damaged. Who bears the risk?",
-    "choices": {
-      "A": "Seller",
-      "B": "Carrier",
-      "C": "Buyer",
-      "D": "Terminal operator"
-    },
-    "correct": "A",
-    "reason": "Under FOB, risk transfers only when the goods are loaded on board the vessel, not when delivered to CY. The seller bears risk until loading."
-  },
-  "9": {
-    "question": "If an order is CPT by air, where would Seller bring the truck loaded with goods?",
-    "choices": {
-      "A": "On board aircraft",
-      "B": "Air terminal",
-      "C": "Alongside aircraft",
-      "D": "Any of the choices depending on the agreement with Buyer"
-    },
-    "correct": "B",
-    "reason": "Under CPT for air transport, the seller delivers the goods to the air terminal (carrier's premises), not on board the aircraft."
-  },
-  "10": {
-    "question": "Under DAP Buyer's Factory, the seller arrives on time. The buyer's unloading equipment is broken, causing a 2-day delay. During waiting, the goods deteriorate. Who bears the loss?",
-    "choices": {
-      "A": "Seller",
-      "B": "Carrier",
-      "C": "Buyer",
-      "D": "Insurance company"
-    },
-    "correct": "C",
-    "reason": "Under DAP, risk transfers when the goods are placed at the disposal of the buyer at the named destination. The buyer bears the risk after arrival."
-  },
-  "11": {
-    "question": "Under DPU Agreement, the seller delivers and unloads the goods. After unloading but before the buyer collects them, the goods are stolen. Who bears the risk?",
-    "choices": {
-      "A": "Seller",
-      "B": "Terminal operator",
-      "C": "Buyer",
-      "D": "Carrier"
-    },
-    "correct": "C",
-    "reason": "Under DPU, risk transfers when the goods are unloaded and placed at the disposal of the buyer at the named place."
-  },
-  "12": {
-    "question": "Under CFR, unloading costs at destination port are normally paid by?",
-    "choices": {
-      "A": "Seller",
-      "B": "Carrier",
-      "C": "Buyer",
-      "D": "Insurance company"
-    },
-    "correct": "C",
-    "reason": "Under CFR, the buyer is responsible for unloading costs at the destination port."
-  },
-  "13": {
-    "question": "What is insurance coverage for 'CIP' shipments?",
-    "choices": {
-      "A": "ICC 'A'",
-      "B": "ICC 'B'",
-      "C": "ICC 'C'",
-      "D": "ICC 'D'"
-    },
-    "correct": "A",
-    "reason": "Under Incoterms 2020, CIP requires the seller to obtain ICC (A) insurance coverage (All Risks)."
-  },
-  "14": {
-    "question": "Under this Incoterm, the seller delivers the goods when the goods are placed at the disposal of the buyer, cleared for import on the arriving means of transport ready for unloading at the named place of destination. Further, the seller bears all the costs and risks involved in bringing the goods to the place of destination and must clear the products not only for import, to pay any and to carry out all customs formalities. What Incoterm is being referred to?",
-    "choices": {
-      "A": "DDP",
-      "B": "DPU",
-      "C": "EXW",
-      "D": "DAP"
-    },
-    "correct": "A",
-    "reason": "DDP (Delivered Duty Paid) is the only Incoterm where the seller is responsible for import clearance and payment of import duties and taxes."
-  },
-  "15": {
-    "question": "Which Incoterm places the highest responsibility on the seller for arranging transportation and delivery?",
-    "choices": {
-      "A": "Delivered Duty Paid (DDP)",
-      "B": "Free Carrier (FCA)",
-      "C": "Ex Works (EXW)",
-      "D": "Delivered at Place (DAP)"
-    },
-    "correct": "A",
-    "reason": "DDP places the maximum obligation on the seller, covering all costs, risks, and import clearance up to the buyer's premises."
-  },
-  "16": {
-    "question": "Which is the Incoterm where the Seller arranges and pays for the freight and insurance and delivers goods on board vessel.",
-    "choices": {
-      "A": "CIP",
-      "B": "DAP by air",
-      "C": "CIF",
-      "D": "All of the above"
-    },
-    "correct": "C",
-    "reason": "CIF (Cost, Insurance, and Freight) is the Incoterm where the seller arranges freight and insurance and delivers goods on board the vessel."
-  },
-  "17": {
-    "question": "Under which Incoterm is the seller responsible for both export and import clearances?",
-    "choices": {
-      "A": "Delivered Duty Paid (DDP)",
-      "B": "Delivered At Place (DAP)",
-      "C": "Carriage Paid To (CPT)",
-      "D": "Delivered at Place Unloaded (DPU)"
-    },
-    "correct": "A",
-    "reason": "DDP is the only Incoterm where the seller is responsible for both export and import clearances."
-  },
-  "18": {
-    "question": "Which Incoterm applies when the buyer covers costs including main carriage (freight) costs from the port of loading to the port of destination, unloading costs at the destination port, and import duties, taxes, and customs clearance at the destination country? Further, the seller delivers the goods on board the vessel nominated by the buyer at the named port of shipment or procures the goods already so delivered.",
-    "choices": {
-      "A": "FOB",
-      "B": "CPT",
-      "C": "CFR",
-      "D": "FAS"
-    },
-    "correct": "A",
-    "reason": "Under FOB, the seller delivers on board the vessel, and the buyer bears all costs after loading, including freight, unloading, and import clearance."
-  },
-  "19": {
-    "question": "Which Incoterm 2020 requires the seller to deliver the goods to a named place of destination, but not unload them?",
-    "choices": {
-      "A": "Delivered at Place (DAP)",
-      "B": "Carriage and Insurance Paid To (CIP)",
-      "C": "Carriage Paid To (CPT)",
-      "D": "Delivered at Place Unloaded"
-    },
-    "correct": "A",
-    "reason": "Under DAP, the seller delivers goods to a named place ready for unloading, but the buyer is responsible for unloading."
-  },
-  "20": {
-    "question": "Which Incoterm places the responsibility for unloading the goods at the destination on the seller?",
-    "choices": {
-      "A": "Delivered at Place Unloaded (DPU)",
-      "B": "Delivered Duty Paid (DDP)",
-      "C": "Carriage and Insurance Paid To (CIP)",
-      "D": "Cost and Freight (CFR)"
-    },
-    "correct": "A",
-    "reason": "DPU requires the seller to unload the goods at the named place of destination."
-  },
-  "21": {
-    "question": "If the agreement between the Buyer and Seller is that the Seller will deliver the goods at the pier ready for loading to the exporting vessel what is the proper Incoterm?",
-    "choices": {
-      "A": "FCA Carrier",
-      "B": "FAS",
-      "C": "CPT",
-      "D": "Any of the choices"
-    },
-    "correct": "B",
-    "reason": "FAS (Free Alongside Ship) is the Incoterm where the seller delivers goods alongside the vessel at the named port."
-  },
-  "22": {
-    "question": "What is the primary difference between 'CIP' and 'CPT' in Incoterms 2020?",
-    "choices": {
-      "A": "CIP includes insurance coverage, while CPT does not.",
-      "B": "CPT includes insurance coverage, while CIP does not.",
-      "C": "CIP covers air transport, while CPT covers sea transport.",
-      "D": "CPT covers sea transport, while CIP covers rail transport."
-    },
-    "correct": "A",
-    "reason": "CIP requires the seller to arrange insurance, while CPT does not include insurance requirements."
-  },
-  "23": {
-    "question": "Which Incoterm describes the scenario where the seller delivers the goods to the carrier or another person nominated by the buyer at a named place of delivery, with risk transferring to the buyer at that point? It is recommended that the parties clearly define the exact point within the named place of delivery.",
-    "choices": {
-      "A": "FOB",
-      "B": "CIP",
-      "C": "EXW",
-      "D": "FCA"
-    },
-    "correct": "D",
-    "reason": "FCA (Free Carrier) is the Incoterm where the seller delivers goods to a carrier at a named place, with risk transferring at that point."
-  },
-  "24": {
-    "question": "Which Incoterm is commonly used for bulk cargo shipments?",
-    "choices": {
-      "A": "Free Alongside Ship (FAS)",
-      "B": "Free On Board (FOB)",
-      "C": "Cost, Insurance, and Freight (CIF)",
-      "D": "Carriage Paid To (CPT)"
-    },
-    "correct": "B",
-    "reason": "FOB is commonly used for bulk cargo shipments where goods are delivered on board the vessel at the port of shipment."
-  },
-  "25": {
-    "question": "Under which Incoterm does the seller bear the risk until the goods are delivered to the buyer's premises?",
-    "choices": {
-      "A": "Carriage and Insurance Paid To (CIP)",
-      "B": "Carriage Paid To (CPT)",
-      "C": "Delivered at Place (DAP)",
-      "D": "Cost, Insurance and Freight (CIF)"
-    },
-    "correct": "C",
-    "reason": "Under DAP, the seller bears risk until the goods are placed at the buyer's disposal at the named destination."
-  },
-  "26": {
-    "question": "You are an importer and you've purchased electronics from a supplier in China. The chosen Incoterm is CIF. What does CIF entail for you as the buyer?",
-    "choices": {
-      "A": "Arrange only for import clearance.",
-      "B": "Buyer handles destination terminal charges, delivery to and unloading at destination, import duty, taxes and Customs clearance.",
-      "C": "Handles all risks during transit.",
-      "D": "Handles loading at carrying vessel."
-    },
-    "correct": "B",
-    "reason": "Under CIF, the buyer handles destination charges, delivery, unloading, and import clearance after the goods arrive."
-  },
-  "27": {
-    "question": "Which Incoterm is used when the seller has the same responsibilities as CPT, but also arranges for insurance to cover the buyer's risk of loss of or damage to the goods during transit? Under Incoterms 2020, the seller must secure the widest available insurance cover (Institute Cargo Clauses (A)) by default, unless the parties agree on a different level of cover.",
-    "choices": {
-      "A": "CIP",
-      "B": "DAP",
-      "C": "CFR",
-      "D": "CIF"
-    },
-    "correct": "A",
-    "reason": "CIP (Carriage and Insurance Paid To) requires the seller to arrange insurance in addition to the CPT obligations. Incoterms 2020 upgraded CIP's default insurance requirement to Institute Cargo Clauses (A) — all-risk, maximum cover — unlike CIF, which keeps the minimum cover of Clauses (C)."
-  },
-  "28": {
-    "question": "You are a seller based in the Philippines, and you've agreed to sell machinery to a buyer in Brazil. The agreed Incoterm is DAP. What are your responsibilities as the seller under DAP?",
-    "choices": {
-      "A": "Unload the goods at the destination",
-      "B": "Deliver the goods to the buyer's premises in Brazil",
-      "C": "Handles import duty, taxes and Customs clearance in Brazil",
-      "D": "Seller obligations stop when the goods are loaded on the carrying vessel"
-    },
-    "correct": "B",
-    "reason": "Under DAP, the seller is responsible for delivering the goods to the named destination in Brazil, ready for unloading."
-  },
-  "29": {
-    "question": "Seller is responsible for the unloading of the cargo from the importing vessel and delivers the goods to the Buyer's place. Seller did not arrange for the customs import clearance. What is the Incoterm?",
-    "choices": {
-      "A": "CIP",
-      "B": "DAP",
-      "C": "CIF",
-      "D": "DPU"
-    },
-    "correct": "D",
-    "reason": "DPU (Delivered at Place Unloaded) requires the seller to unload the goods but does not require import clearance."
-  },
-  "30": {
-    "question": "You are a seller in the Philippines, and you've agreed to sell textiles to a buyer in the United Kingdom. The chosen Incoterm is EXW. What is your primary responsibility under EXW?",
-    "choices": {
-      "A": "Arrange for import clearance in the UK",
-      "B": "Deliver the goods to the buyer's premises in the Philippines.",
-      "C": "Handle all costs and risks until the goods are made available at your premises.",
-      "D": "Provide insurance coverage during transit."
-    },
-    "correct": "C",
-    "reason": "Under EXW, the seller's only obligation is to make the goods available for collection at the seller's own premises; the buyer bears all costs and risks from that point, including loading (unless otherwise agreed)."
-  },
-  "31": {
-    "question": "What is insurance coverage for 'CIF' shipments?",
-    "choices": {
-      "A": "ICC 'A'",
-      "B": "ICC 'B'",
-      "C": "ICC 'C'",
-      "D": "ICC 'D'"
-    },
-    "correct": "C",
-    "reason": "Under CIF, the seller is required to obtain ICC (C) insurance coverage (minimum cover) for the goods."
-  },
-  "32": {
-    "question": "You are a buyer in the Philippines, and you've purchased raw materials from a supplier in Mexico. The agreed Incoterm is FCA. What does FCA require you to do as the buyer?",
-    "choices": {
-      "A": "Arrange for export clearance in Mexico",
-      "B": "Deliver the goods from the seller's premises to the port.",
-      "C": "Handle the loading of goods at the seller's premises",
-      "D": "Unload the goods at the agreed place in the Philippines."
-    },
-    "correct": "B",
-    "reason": "Under FCA, the buyer arranges main carriage and assumes risk after delivery to the carrier. The buyer also handles import clearance."
-  },
-  "33": {
-    "question": "You are a buyer in the Philippines, and you've agreed to purchase perishable goods from a supplier in Kenya. The chosen Incoterm is FAS. What does FAS require you to do as the buyer?",
-    "choices": {
-      "A": "Arrange for export clearance in Kenya",
-      "B": "Handle the origin terminal charges",
-      "C": "Deliver the goods from the seller's premises to the port.",
-      "D": "Load the goods at the port of shipment"
-    },
-    "correct": "D",
-    "reason": "Under FAS, once the seller places the goods alongside the nominated vessel at the port of shipment, risk and cost pass to the buyer. From that point, the buyer is responsible for loading the goods onto the vessel, main carriage, insurance, unloading, and import clearance. Export clearance in the seller's country remains the seller's responsibility under FAS."
-  },
-  "34": {
-    "question": "Goods sold under FOB are containerized and delivered to a container yard. When does risk transfer?",
-    "choices": {
-      "A": "Upon delivery to CY",
-      "B": "Upon gate-in",
-      "C": "Upon loading onboard vessel",
-      "D": "Upon export clearance"
-    },
-    "correct": "C",
-    "reason": "Under FOB, risk transfers when the goods are loaded on board the vessel, not at the container yard."
-  },
-  "35": {
-    "question": "You are a buyer and you've purchased clothing items from a supplier in Italy. The chosen Incoterm is CPT. What does CPT entail for you as the buyer?",
-    "choices": {
-      "A": "Arrange for export clearance in Italy.",
-      "B": "Handle the destination terminal charges",
-      "C": "Unload the goods at the agreed place in the Philippines.",
-      "D": "Handle the loading of goods onto the carrying vessel."
-    },
-    "correct": "B",
-    "reason": "Under CPT, the buyer handles destination terminal charges, unloading, and import clearance after the goods arrive."
-  },
-  "36": {
-    "question": "You are an importer in the Philippines, and you've purchased chemicals from a supplier in Germany. The agreed Incoterm is DDP (Delivered Duty Paid). What does DDP entail for you as the buyer?",
-    "choices": {
-      "A": "Handle the import duty, taxes and Customs clearance in the Philippines",
-      "B": "Unload the goods at the agreed place in the Philippines.",
-      "C": "Handle all risks during transit.",
-      "D": "Handle the loading of goods onto the main carriage."
-    },
-    "correct": "B",
-    "reason": "Under DDP, the seller handles all costs including import duties and taxes. The buyer only needs to unload the goods."
-  },
-  "37": {
-    "question": "Which Incoterm shifts risk the earliest?",
-    "choices": {
-      "A": "EXW",
-      "B": "FOB",
-      "C": "FCA",
-      "D": "CIF"
-    },
-    "correct": "A",
-    "reason": "EXW shifts risk earliest, when the goods are made available at the seller's premises; all other terms shift risk at a later point."
-  },
-  "38": {
-    "question": "Which Incoterm applies when the seller delivers when the goods are placed alongside the vessel nominated by the buyer at the named port of shipment?",
-    "choices": {
-      "A": "FOB",
-      "B": "EXW",
-      "C": "FAS",
-      "D": "CFR"
-    },
-    "correct": "C",
-    "reason": "FAS (Free Alongside Ship) requires the seller to place the goods alongside the vessel at the named port."
-  },
-  "39": {
-    "question": "Under this Incoterm, the seller delivers when the goods are unloaded and placed at the disposal of the buyer at a named place of destination. Additionally, the seller bears all risks involved in bringing the goods to, and unloading them at the named place of destination. What Incoterm is being referred to?",
+    "question": "Which Incoterms® 2020 rule imposes the maximum obligation on the Seller, requiring delivery at the Buyer's named place with import duties and taxes already paid?",
     "choices": {
       "A": "DAP",
-      "B": "DDP",
-      "C": "DPU",
+      "B": "DPU",
+      "C": "CIP",
+      "D": "DDP"
+    },
+    "correct": "D",
+    "reason": "Under DDP (Delivered Duty Paid), the Seller bears all costs and risks of bringing the goods to the named place of destination, including payment of import duties and taxes, making it the rule with the Seller's maximum obligation."
+  },
+  "3": {
+    "question": "Which Incoterms® 2020 rule places the minimum obligation on the Seller?",
+    "choices": {
+      "A": "FCA",
+      "B": "EXW",
+      "C": "FAS",
+      "D": "CPT"
+    },
+    "correct": "B",
+    "reason": "EXW (Ex Works) requires the Seller only to make the goods available at its own premises; all subsequent costs, risks, loading, and export clearance fall on the Buyer, making it the rule with the least Seller obligation."
+  },
+  "4": {
+    "question": "Under Incoterms® 2020, which is the only rule that obligates the Seller to unload the goods from the arriving means of transport at the named destination?",
+    "choices": {
+      "A": "DAP",
+      "B": "DPU",
+      "C": "DDP",
+      "D": "CIP"
+    },
+    "correct": "B",
+    "reason": "DPU (Delivered at Place Unloaded) is unique among the eleven rules in requiring the Seller to unload the goods at the named place of destination; under every other rule, unloading is the Buyer's responsibility."
+  },
+  "5": {
+    "question": "Under CIF, what is the minimum level of insurance cover the Seller is obligated to procure for the Buyer's benefit, absent any special agreement?",
+    "choices": {
+      "A": "Institute Cargo Clauses (A), 110% of the CIF value",
+      "B": "Institute Cargo Clauses (C), 110% of the CIF value",
+      "C": "Institute Cargo Clauses (A), 100% of the invoice value",
+      "D": "Institute Cargo Clauses (B), 120% of the CIF value"
+    },
+    "correct": "B",
+    "reason": "Under CIF, Incoterms® 2020 retains the minimum cover requirement of Institute Cargo Clauses (C), for 110% of the CIF value, reflecting CIF's traditional use in bulk commodity trade where broader cover is less commonly needed."
+  },
+  "6": {
+    "question": "Under CIP, Incoterms® 2020 introduced a higher default level of insurance than its 2010 predecessor. What is this minimum cover?",
+    "choices": {
+      "A": "Institute Cargo Clauses (C), 110% of CIP value",
+      "B": "Institute Cargo Clauses (A), 110% of CIP value",
+      "C": "Institute Cargo Clauses (B), 100% of CIP value",
+      "D": "Institute Cargo Clauses (A), 100% of CIP value"
+    },
+    "correct": "B",
+    "reason": "Incoterms® 2020 upgraded the default minimum insurance under CIP from Institute Cargo Clauses (C) to Institute Cargo Clauses (A) — all-risk cover — at 110% of the CIP value, reflecting CIP's common use for manufactured goods of higher value."
+  },
+  "7": {
+    "question": "A Seller wants to load the goods onto a truck at its own factory and have no further responsibility once the truck leaves, with the Buyer's own carrier taking charge of further transport. Which Incoterms rule matches this intent?",
+    "choices": {
+      "A": "EXW",
+      "B": "FCA, named place being the Seller's premises",
+      "C": "FAS",
+      "D": "DAP"
+    },
+    "correct": "B",
+    "reason": "Under FCA when the named place is the Seller's premises, the Seller must load the goods onto the means of transport arranged by the Buyer; risk transfers once loading is complete, after which the Buyer's carrier takes over."
+  },
+  "8": {
+    "question": "A Buyer wants the Seller to arrange and pay for carriage and insurance of containerized goods to an inland destination, but wants risk to transfer to the Buyer once the goods are handed to the first carrier, not at final destination. Which rule is appropriate?",
+    "choices": {
+      "A": "CIF",
+      "B": "DAP",
+      "C": "CIP",
       "D": "CPT"
     },
     "correct": "C",
-    "reason": "DPU (Delivered at Place Unloaded) requires the seller to unload the goods at the named place of destination."
+    "reason": "CIP requires the Seller to contract and pay for both carriage and insurance to the named destination, while risk transfers earlier, upon handing the goods over to the first carrier — matching the Buyer's intent."
   },
-  "40": {
-    "question": "The agreement between the seller and the buyer is that the seller places and delivers the goods alongside the buyer's nominated vessel at the Port of Manila. Before loading, a sudden storm damages the cargo. Who bears the risk?",
+  "9": {
+    "question": "Under FCA, if the named place of delivery is somewhere other than the Seller's premises (e.g., a carrier's terminal), when does delivery occur?",
     "choices": {
-      "A": "Seller, because loading was not yet done",
-      "B": "Buyer, because goods were already alongside the vessel",
-      "C": "Seller, because export clearance was incomplete",
-      "D": "Carrier, because the vessel was already nominated"
+      "A": "When the goods are unloaded from the arriving vehicle at that place",
+      "B": "When the goods, still loaded on the Seller's arriving means of transport, are placed at the disposal of the carrier",
+      "C": "Only when the goods are loaded onto the next outbound carrier",
+      "D": "When customs clearance for export is completed at that place"
     },
     "correct": "B",
-    "reason": "Under FAS, risk transfers when goods are placed alongside the vessel. The buyer bears risk from that point."
+    "reason": "When the named place under FCA is not the Seller's premises, delivery occurs once the goods, loaded on the Seller's means of transport, arrive and are placed at the disposal of the carrier or person nominated by the Buyer, not yet unloaded."
   },
-  "41": {
-    "question": "Seller delivered the goods ordered by Buyer under FCA Carrier. Buyer was notified that the goods arrived and ready for unloading. The goods were damaged during the unloading from seller's truck. Who bears the risk?",
+  "10": {
+    "question": "Incoterms® 2020 added an option under FCA specifically to address a common documentary problem in letter-of-credit financed sales. What is this option?",
+    "choices": {
+      "A": "The Buyer may require the Seller to obtain a received-for-shipment bill of lading",
+      "B": "The Buyer and Seller may agree that the Buyer's carrier will issue an on-board bill of lading to the Seller after loading",
+      "C": "The Seller may unilaterally switch the sale to FOB terms",
+      "D": "The Seller is automatically entitled to a clean mate's receipt"
+    },
+    "correct": "B",
+    "reason": "Incoterms® 2020 added an option under FCA allowing the parties to agree that the Buyer will instruct its carrier to issue an on-board bill of lading to the Seller, addressing the common need for such a document under letter-of-credit payment terms when FCA is used."
+  },
+  "11": {
+    "question": "Why do trade practitioners generally advise against using FOB for containerized cargo delivered to a container yard, recommending FCA instead?",
+    "choices": {
+      "A": "FOB cannot be used for sea transport",
+      "B": "Under FOB, risk transfers only when goods are loaded on board the vessel, which mismatches the earlier point where containerized cargo is handed over at the container yard, leaving the Seller exposed for cargo it no longer controls",
+      "C": "FOB requires the Buyer to insure the goods while FCA does not",
+      "D": "FOB is only valid for bulk cargo, not general cargo"
+    },
+    "correct": "B",
+    "reason": "For containerized cargo delivered to a container yard well before vessel loading, FOB's risk transfer point ('on board the vessel') does not match the actual point of handover, leaving the Seller bearing risk for goods already out of its control; FCA's delivery point at the carrier's custody avoids this mismatch."
+  },
+  "12": {
+    "question": "Under DAP, when does risk transfer from the Seller to the Buyer?",
+    "choices": {
+      "A": "When the goods are unloaded at the named place of destination",
+      "B": "When the goods, still loaded on the arriving means of transport, are placed at the disposal of the Buyer at the named place of destination, ready for unloading",
+      "C": "When the goods clear import customs",
+      "D": "When the carrier issues a delivery notice"
+    },
+    "correct": "B",
+    "reason": "Under DAP (Delivered at Place), the Seller bears the risk until the goods arrive and are placed at the Buyer's disposal on the arriving means of transport at the named destination, ready for unloading; the Seller is not responsible for unloading."
+  },
+  "13": {
+    "question": "Absent any special agreement, who bears the cost of unloading at destination under DAP?",
     "choices": {
       "A": "Seller",
-      "B": "Terminal operator",
-      "C": "Buyer",
-      "D": "Carrier"
-    },
-    "correct": "C",
-    "reason": "Under FCA, risk transfers when goods are delivered to the carrier. Unloading at destination is the buyer's risk."
-  },
-  "42": {
-    "question": "Under FAS, which cost is the buyer's responsibility?",
-    "choices": {
-      "A": "Export customs clearance",
-      "B": "Terminal Handling Charge before placing goods alongside ship",
-      "C": "Loading the goods onto the vessel",
-      "D": "Inland transport to the port of shipment"
-    },
-    "correct": "C",
-    "reason": "Under FAS, the seller is responsible for export customs clearance and placing the goods alongside the nominated vessel. Once alongside, the buyer becomes responsible for loading the goods onto the vessel and everything thereafter (main carriage, insurance, unloading, import clearance)."
-  },
-  "43": {
-    "question": "Goods are shipped under FOB. The seller loads the goods onboard, but the crane operator drops the container during loading. Who bears the loss?",
-    "choices": {
-      "A": "Seller",
-      "B": "Terminal operator",
-      "C": "Buyer",
-      "D": "Carrier"
-    },
-    "correct": "A",
-    "reason": "Under FOB, risk transfers only once goods are actually loaded on board the vessel. Damage during the loading process, before on-board status is achieved, remains the seller's risk."
-  },
-  "44": {
-    "question": "Under CFR, the seller pays ocean freight. The goods are damaged during the voyage. Who bears the risk?",
-    "choices": {
-      "A": "Seller, because freight was prepaid",
-      "B": "Buyer, because risk transferred at shipment",
+      "B": "Buyer",
       "C": "Carrier",
-      "D": "Insurance company"
+      "D": "Freight forwarder"
     },
     "correct": "B",
-    "reason": "Under CFR, risk transfers to the buyer once goods are loaded on board the vessel, despite the seller paying freight."
+    "reason": "Under DAP, the Seller's obligation ends once the goods are made available for unloading at the named destination; unloading itself, and its cost, falls on the Buyer unless the contract of carriage obliges the Seller to bear it."
   },
-  "45": {
-    "question": "Under FOB, seller delivers early, but vessel not yet arrived. Goods are damaged while waiting. Risk lies with:",
-    "choices": {
-      "A": "Seller",
-      "B": "Carrier",
-      "C": "Buyer",
-      "D": "Port authority"
-    },
-    "correct": "A",
-    "reason": "Under FOB, risk transfers only when goods are loaded on board the vessel. Until then, the seller bears the risk."
-  },
-  "46": {
-    "question": "Goods are sold under DAP Buyer's Warehouse. The truck arrives ready for unloading but the buyer refuses the unloading due to labor issues. Who bears the risk at that moment?",
-    "choices": {
-      "A": "Seller",
-      "B": "Carrier",
-      "C": "Buyer",
-      "D": "Customs authority"
-    },
-    "correct": "C",
-    "reason": "Under DAP, risk transfers when goods are placed at the buyer's disposal at the named destination. Refusal to accept means the buyer bears the risk."
-  },
-  "47": {
-    "question": "Seller and buyer agreed on EXW Seller's Factory. The seller loads the goods onto the buyer's truck as a favor, and damage occurs during loading. Who bears the risk?",
-    "choices": {
-      "A": "Seller",
-      "B": "Carrier",
-      "C": "Buyer",
-      "D": "Insurance company"
-    },
-    "correct": "C",
-    "reason": "Under EXW, risk transfers when goods are made available at the seller's premises. Loading by the seller as a favor does not change the risk transfer point."
-  },
-  "48": {
-    "question": "Under FCA, goods are delivered at the seller's premises. When does risk transfer?",
-    "choices": {
-      "A": "After export clearance",
-      "B": "When goods are loaded on buyer's carrier",
-      "C": "Upon arrival at port",
-      "D": "When freight is paid"
-    },
-    "correct": "B",
-    "reason": "Under FCA at the seller's premises, risk transfers when the goods are loaded on the buyer's collecting vehicle."
-  },
-  "49": {
-    "question": "Which Incoterm places maximum obligation on the seller?",
+  "14": {
+    "question": "Under which Incoterms® 2020 rule is the Seller responsible for both import clearance and payment of import duties and taxes at destination?",
     "choices": {
       "A": "DAP",
-      "B": "DDP",
-      "C": "DPU",
-      "D": "CIF"
+      "B": "DPU",
+      "C": "DDP",
+      "D": "CIP"
     },
-    "correct": "B",
-    "reason": "DDP places the maximum obligation on the seller, covering all costs, risks, and import clearance to the buyer's premises."
+    "correct": "C",
+    "reason": "DDP is the only Incoterms® 2020 rule under which the Seller is responsible for clearing the goods for import and paying any import duty or tax, delivering the goods duty-paid to the Buyer."
   },
-  "50": {
-    "question": "Goods are shipped under CPT. The seller paid freight, but the goods were lost after being handed to the first carrier. Who bears the loss?",
+  "15": {
+    "question": "Under EXW, who is responsible for export clearance formalities, absent any other agreement?",
     "choices": {
       "A": "Seller",
-      "B": "Carrier",
-      "C": "Buyer",
-      "D": "Insurance company"
-    },
-    "correct": "C",
-    "reason": "Under CPT, risk transfers to the buyer when goods are handed to the first carrier. The buyer bears the loss despite the seller paying freight."
-  },
-  "51": {
-    "question": "Which Incoterm can be used for any mode of transport, including multimodal?",
-    "choices": {
-      "A": "FOB",
-      "B": "FCA",
-      "C": "CFR",
-      "D": "FAS"
+      "B": "Buyer",
+      "C": "The nominated carrier",
+      "D": "Shared equally between Seller and Buyer"
     },
     "correct": "B",
-    "reason": "FCA is a multimodal Incoterm suitable for any mode of transport, including multimodal."
+    "reason": "EXW places minimum obligations on the Seller; the Buyer is responsible for export clearance (as well as import clearance and all transport), although the Seller may assist at the Buyer's request, risk, and cost."
   },
-  "52": {
-    "question": "Under DPU, delivery is agreed at a terminal without unloading equipment. What is the implication?",
+  "16": {
+    "question": "Under FOB, at what point does risk of loss or damage transfer from Seller to Buyer?",
     "choices": {
-      "A": "Buyer must unload",
-      "B": "Seller bears the risk of unloading",
-      "C": "Contract is invalid",
-      "D": "Risk transfers before unloading"
-    },
-    "correct": "B",
-    "reason": "Under DPU, the seller bears the risk of unloading the goods at the named place of destination."
-  },
-  "53": {
-    "question": "Which Incoterm is incorrectly paired with its transport mode?",
-    "choices": {
-      "A": "CIF – Sea transport",
-      "B": "DAP – Any mode",
-      "C": "FOB – Sea transport",
-      "D": "FAS – Air transport"
-    },
-    "correct": "D",
-    "reason": "FAS is for sea/inland waterway transport only, not air transport."
-  },
-  "54": {
-    "question": "Under CPT, which statement is TRUE?",
-    "choices": {
-      "A": "Risk transfers at destination",
-      "B": "Seller bears risk during carriage",
-      "C": "Risk transfers when goods are handed to first carrier",
-      "D": "Seller must insure the goods"
+      "A": "When the goods arrive at the port of destination",
+      "B": "When the goods are placed alongside the vessel",
+      "C": "When the goods are loaded on board the vessel at the named port of shipment",
+      "D": "When the bill of lading is issued"
     },
     "correct": "C",
-    "reason": "Under CPT, risk transfers when the goods are handed to the first carrier."
+    "reason": "Under FOB, the Seller delivers, and risk transfers, when the goods are loaded on board the vessel nominated by the Buyer at the named port of shipment."
   },
-  "55": {
-    "question": "Which Incoterm requires the seller to deliver goods on board the vessel?",
+  "17": {
+    "question": "Under CFR, who typically bears the risk of loss if the goods are damaged during the ocean voyage, after loading but before arrival at the destination port?",
+    "choices": {
+      "A": "Seller, because freight was paid by the Seller",
+      "B": "Buyer, because risk transfers upon loading on board at the port of shipment, the same point as under FOB",
+      "C": "The carrier, regardless of any bill of lading clause",
+      "D": "Both parties share the loss equally"
+    },
+    "correct": "B",
+    "reason": "CFR follows the same risk transfer point as FOB — on board the vessel at the port of shipment — even though the Seller contracts and pays for freight to the destination port; the Buyer bears the risk of loss during carriage."
+  },
+  "18": {
+    "question": "A cargo of coal is placed on a barge alongside the nominated vessel, but is damaged by rain before the vessel's cranes can load it. Under FAS terms, who bears this loss?",
+    "choices": {
+      "A": "Seller, because loading has not yet occurred",
+      "B": "Buyer, because risk already transferred once the goods were placed alongside the nominated vessel",
+      "C": "The carrier, because it nominated the vessel",
+      "D": "It is a shared loss under general average"
+    },
+    "correct": "B",
+    "reason": "Under FAS, delivery and risk transfer occur once the goods are placed alongside the nominated vessel at the named port of shipment — before loading — so subsequent damage while awaiting loading is the Buyer's risk."
+  },
+  "19": {
+    "question": "Which Incoterms® 2020 rules may be used for any mode or modes of transport, including purely inland or air transport?",
+    "choices": {
+      "A": "FAS, FOB, CFR, CIF",
+      "B": "EXW, FCA, CPT, CIP, DAP, DPU, DDP",
+      "C": "Only EXW and DDP",
+      "D": "FOB and CIF only"
+    },
+    "correct": "B",
+    "reason": "Seven of the eleven Incoterms® 2020 rules — EXW, FCA, CPT, CIP, DAP, DPU, and DDP — are designed for use with any mode or modes of transport, unlike FAS, FOB, CFR, and CIF, which presuppose delivery at a vessel."
+  },
+  "20": {
+    "question": "A shipment is made entirely by air, and the sales contract states 'FOB Ninoy Aquino International Airport.' What is the issue with this usage?",
+    "choices": {
+      "A": "FOB cannot specify an airport as the named place",
+      "B": "FOB presupposes delivery on board a vessel at a port; it is not designed for air transport, where FCA is the appropriate rule",
+      "C": "FOB automatically converts to CPT when air transport is used",
+      "D": "There is no issue; FOB applies equally to air and sea"
+    },
+    "correct": "B",
+    "reason": "FOB, like FAS, CFR, and CIF, is built around the concept of loading on board a vessel at a port and is not appropriate for air transport; FCA is the rule designed to work for any mode, including air."
+  },
+  "21": {
+    "question": "Under CPT, if the goods pass through the custody of several successive carriers before reaching the named destination, at what point does risk transfer to the Buyer?",
+    "choices": {
+      "A": "When the goods are handed to the last carrier before final destination",
+      "B": "When the goods are handed over to the first carrier",
+      "C": "Only upon arrival at the named place of destination",
+      "D": "When the Buyer receives the shipping documents"
+    },
+    "correct": "B",
+    "reason": "Under CPT (and CIP), risk transfers to the Buyer once the goods are handed over to the first carrier in the chain of carriage, even though the Seller contracts carriage all the way to the named destination."
+  },
+  "22": {
+    "question": "Under CIP, who is responsible for selecting and contracting with the insurer, and whose interest must the policy be able to protect?",
+    "choices": {
+      "A": "The Buyer selects the insurer, for the Seller's interest",
+      "B": "The Seller selects and contracts the insurance, on terms that allow the Buyer (or anyone else with an insurable interest in the goods) to claim directly from the insurer",
+      "C": "Either party may select the insurer, but only the Seller may file a claim",
+      "D": "Insurance is optional and need not name any specific beneficiary"
+    },
+    "correct": "B",
+    "reason": "Under CIP, the Seller must contract insurance at its own cost, in accordance with the agreed minimum cover (ICC (A), 110% of CIP value by default), in a form that enables the Buyer, or any other party with an insurable interest, to claim directly against the insurer."
+  },
+  "23": {
+    "question": "Which Incoterm would best describe a sale in which the Seller must deliver and unload bulky machinery inside the Buyer's factory premises, bearing all risk until unloading is complete, while import duties remain the Buyer's responsibility?",
+    "choices": {
+      "A": "DAP",
+      "B": "DPU",
+      "C": "DDP",
+      "D": "CIP"
+    },
+    "correct": "B",
+    "reason": "DPU (Delivered at Place Unloaded) requires the Seller to bear risk and cost until the goods are unloaded at the named place, which may be any place, including the Buyer's premises, while import clearance and duties remain the Buyer's obligation."
+  },
+  "24": {
+    "question": "Under Incoterms® 2020, in what way did the treatment of security-related obligations change from Incoterms® 2010?",
+    "choices": {
+      "A": "Security obligations were removed entirely as unnecessary",
+      "B": "Each rule now contains more detailed allocation of security-related obligations and costs between the parties",
+      "C": "Security clearance became the sole responsibility of the carrier in all cases",
+      "D": "Security obligations apply only to DDP shipments"
+    },
+    "correct": "B",
+    "reason": "Incoterms® 2020 expanded and clarified the allocation of security-related requirements and their associated costs within each rule, reflecting the increased importance of transport security compared to the 2010 edition."
+  },
+  "25": {
+    "question": "What structural change did Incoterms® 2020 introduce regarding the presentation of cost allocation between the parties?",
+    "choices": {
+      "A": "Costs are no longer mentioned in the rules at all",
+      "B": "A dedicated article (A9/B9) in each rule now consolidates all cost items in one place, rather than scattering them throughout the rule's other articles",
+      "C": "Only the Seller's costs are itemized; the Buyer's costs are left to the contract",
+      "D": "Costs are now expressed only as a percentage of invoice value"
+    },
+    "correct": "B",
+    "reason": "Incoterms® 2020 reorganized each rule so that a single article (A9 for the Seller, B9 for the Buyer) lists all cost allocations together, making it easier for users to see, in one place, who pays for what."
+  },
+  "26": {
+    "question": "Why might a Seller hesitate to agree to DDP terms for a shipment to a country where it is not registered for value-added tax purposes?",
+    "choices": {
+      "A": "DDP prohibits shipment to countries with VAT systems",
+      "B": "Under DDP, the Seller is responsible for import clearance and payment of import duties and taxes, which may be difficult or impossible without local tax registration",
+      "C": "DDP automatically exempts the Seller from VAT in all cases",
+      "D": "This is not a real practical concern under Incoterms® 2020"
+    },
+    "correct": "B",
+    "reason": "Because DDP obligates the Seller to handle import clearance and pay import duties and taxes, a Seller without VAT registration in the destination country may find it impractical or impossible to fulfill this obligation, making DAP or DPU safer alternatives."
+  },
+  "27": {
+    "question": "Under most Incoterms® 2020 rules, the Seller must obtain export clearance at its own cost. Which rule shifts this obligation to the Buyer instead?",
     "choices": {
       "A": "FCA",
-      "B": "FAS",
-      "C": "FOB",
-      "D": "DPU"
-    },
-    "correct": "C",
-    "reason": "FOB requires the seller to deliver goods on board the vessel at the named port of shipment."
-  },
-  "56": {
-    "question": "Which Incoterm is most suitable when the seller can handle both export and import clearance?",
-    "choices": {
-      "A": "DAP",
-      "B": "DDP",
-      "C": "DPU",
-      "D": "CIF"
+      "B": "EXW",
+      "C": "CPT",
+      "D": "FOB"
     },
     "correct": "B",
-    "reason": "DDP requires the seller to handle both export and import clearance, making it suitable for sellers capable of doing both."
+    "reason": "EXW is the only Incoterms® 2020 rule under which export clearance is the Buyer's responsibility, not the Seller's, reflecting EXW's status as the rule of minimum Seller obligation."
   },
-  "57": {
-    "question": "Under DAP, risk transfers:",
+  "28": {
+    "question": "In commodity trading, bulk cargo (e.g., grain, oil) is often sold while already afloat, with the Seller 'procuring' goods already shipped rather than shipping them directly. Which group of Incoterms® rules explicitly accommodates this practice?",
     "choices": {
-      "A": "At shipment",
-      "B": "After unloading",
-      "C": "Upon arrival, ready for unloading",
-      "D": "After import clearance"
+      "A": "EXW, FCA, CPT, CIP",
+      "B": "FAS, FOB, CFR, CIF",
+      "C": "DAP, DPU, DDP",
+      "D": "None of the Incoterms® rules address this practice"
     },
-    "correct": "C",
-    "reason": "Under DAP, risk transfers when the goods are placed at the disposal of the buyer at the named destination, ready for unloading."
+    "correct": "B",
+    "reason": "FAS, FOB, CFR, and CIF include an alternative obligation allowing the Seller to 'procure goods so delivered' instead of shipping them directly, reflecting the common commodity-trading practice of string sales of bulk cargo already afloat."
   },
-  "58": {
-    "question": "Under DPU, import duties are paid by:",
+  "29": {
+    "question": "Under CIF, who is generally responsible for engaging a customs broker to handle import clearance formalities at the destination port?",
+    "choices": {
+      "A": "Seller, since CIF includes 'cost, insurance, and freight'",
+      "B": "Buyer, since import clearance is a Buyer obligation under CIF",
+      "C": "The shipping line, as part of its freight service",
+      "D": "Neither party; it is the customs authority's responsibility"
+    },
+    "correct": "B",
+    "reason": "Although the Seller under CIF pays the cost, insurance, and freight to the named port of destination, import clearance (and therefore the usual engagement of a customs broker for that purpose) remains the Buyer's responsibility."
+  },
+  "30": {
+    "question": "A contract merely states 'FOB Manila' without any reference to a specific Incoterms version. What is the generally recommended practice to avoid ambiguity?",
+    "choices": {
+      "A": "Leave it as is since all versions of FOB mean the same thing",
+      "B": "Expressly state the applicable version, e.g., 'FOB Manila, Incoterms® 2020,' since the rules' content has changed between editions",
+      "C": "Assume Incoterms 2000 applies by default",
+      "D": "Replace FOB with EXW automatically"
+    },
+    "correct": "B",
+    "reason": "Because the content of named Incoterms rules has evolved across editions (2000, 2010, 2020), it is recommended that contracting parties expressly cite the specific edition intended, to avoid disputes over which version's obligations apply."
+  },
+  "31": {
+    "question": "Which of the following best distinguishes the obligations of the Seller under DPU compared to DAP?",
+    "choices": {
+      "A": "DPU requires the Seller to also unload the goods at the named destination, while DAP does not",
+      "B": "DPU requires the Seller to pay import duties, while DAP does not",
+      "C": "DPU is restricted to sea transport, while DAP may be used for any mode",
+      "D": "There is no practical difference between the two rules"
+    },
+    "correct": "A",
+    "reason": "The key distinction is that DPU requires the Seller to unload the goods at the named place of destination, whereas under DAP, the Seller's obligation ends once the goods are made available for unloading, without actually unloading them."
+  },
+  "32": {
+    "question": "Formerly known as 'Delivered at Terminal' (DAT) under Incoterms® 2010, this rule was renamed in the 2020 edition to clarify that the named place need not be a terminal. What is the rule's current name?",
+    "choices": {
+      "A": "DAP (Delivered at Place)",
+      "B": "DPU (Delivered at Place Unloaded)",
+      "C": "DDU (Delivered Duty Unpaid)",
+      "D": "DEQ (Delivered Ex Quay)"
+    },
+    "correct": "B",
+    "reason": "Incoterms® 2020 renamed DAT (Delivered at Terminal) to DPU (Delivered at Place Unloaded) to clarify that the named place of destination can be any location, not necessarily a terminal, while preserving the Seller's obligation to unload."
+  },
+  "33": {
+    "question": "Under FAS, which party is responsible for nominating the vessel and communicating its loading requirements to the Seller?",
     "choices": {
       "A": "Seller",
-      "B": "Carrier",
-      "C": "Buyer",
-      "D": "Port authority"
+      "B": "Buyer",
+      "C": "The port authority",
+      "D": "The freight forwarder, acting independently of both parties"
+    },
+    "correct": "B",
+    "reason": "Under FAS, the Buyer must nominate the vessel and give the Seller sufficient notice of the vessel's name, loading point, and required delivery time, since delivery is defined by reference to that specific nominated vessel."
+  },
+  "34": {
+    "question": "Under Incoterms® 2020, which rule is most often used when a Seller in one country ships goods by truck directly to a Buyer's warehouse in a neighboring country, with the Seller retaining risk and cost until the truck arrives and is ready for unloading, but without the Seller unloading it?",
+    "choices": {
+      "A": "DPU",
+      "B": "DAP",
+      "C": "FCA",
+      "D": "CIP"
+    },
+    "correct": "B",
+    "reason": "DAP is well-suited to cross-border inland deliveries, such as by truck, where the Seller bears risk and cost to the named destination but is not required to unload the goods upon arrival."
+  },
+  "35": {
+    "question": "A Seller ships goods CIP to a Buyer and procures Institute Cargo Clauses (A) insurance. What does 'Institute Cargo Clauses (A)' cover, relative to Clauses (B) and (C)?",
+    "choices": {
+      "A": "It provides the narrowest cover, for named perils only",
+      "B": "It provides the broadest cover, often described as 'all risks' cover, subject to standard exclusions",
+      "C": "It covers only total loss of the vessel",
+      "D": "It applies only to air cargo, never sea cargo"
+    },
+    "correct": "B",
+    "reason": "Institute Cargo Clauses (A) provides the broadest level of cargo insurance cover among the standard clauses, commonly referred to as 'all risks' cover (subject to the policy's standard exclusions), compared to the narrower named-peril cover under Clauses (B) and (C)."
+  },
+  "36": {
+    "question": "Why is CIF traditionally favored in the international trade of bulk commodities such as grain, oil, or ore?",
+    "choices": {
+      "A": "Because CIF requires the Buyer to insure the goods, reducing the Seller's cost",
+      "B": "Because CIF's risk transfer at the port of shipment, combined with the Seller arranging freight and minimum insurance to destination, suits trade in goods frequently resold while in transit",
+      "C": "Because CIF goods cannot be insured at all",
+      "D": "Because CIF is the only rule allowing string sales"
+    },
+    "correct": "B",
+    "reason": "CIF's structure — risk passing at the port of shipment while the Seller still arranges freight and minimum insurance to destination — fits well with the bulk commodity trade, where cargo is frequently bought and resold multiple times while still at sea."
+  },
+  "37": {
+    "question": "A Buyer wants a rule under which the Seller bears risk and cost of carriage all the way to the Buyer's factory, but does NOT want the Seller to be obligated to procure insurance or to unload the goods on arrival. Which Incoterms® 2020 rule fits best?",
+    "choices": {
+      "A": "CIP",
+      "B": "DAP",
+      "C": "DPU",
+      "D": "DDP"
+    },
+    "correct": "B",
+    "reason": "DAP requires the Seller to bear risk and cost of transport to the named destination without any obligation to procure insurance (unlike CIP) or to unload the goods (unlike DPU)."
+  },
+  "38": {
+    "question": "Under FCA with the named place being the Seller's own premises, what is the Seller's loading obligation?",
+    "choices": {
+      "A": "The Seller has no loading obligation; the Buyer's carrier must self-load",
+      "B": "The Seller must load the goods onto the means of transport provided by the Buyer",
+      "C": "The Seller may charge the Buyer a separate loading fee regardless of agreement",
+      "D": "Loading is always the port authority's responsibility"
+    },
+    "correct": "B",
+    "reason": "When the named place under FCA is the Seller's own premises, the Seller is obligated to load the goods onto the collecting vehicle arranged by the Buyer, at the Seller's own risk and cost, before risk transfers to the Buyer."
+  },
+  "39": {
+    "question": "What type of goods or situations most commonly favor the use of CIP rather than CIF, under modern trade practice?",
+    "choices": {
+      "A": "Bulk commodities sold afloat, such as crude oil cargoes",
+      "B": "Containerized or palletized manufactured goods moving by multimodal transport, which CIF cannot properly accommodate since it presupposes vessel loading",
+      "C": "Goods transported exclusively by pipeline",
+      "D": "Goods that cannot be insured"
+    },
+    "correct": "B",
+    "reason": "CIP, unlike CIF, may be used for any mode of transport, making it the appropriate choice for containerized or palletized manufactured goods moving by multimodal or inland transport, where there is no single point of 'loading on board a vessel.'"
+  },
+  "40": {
+    "question": "Which of the following is true regarding packaging costs under the default allocation in Incoterms® 2020, absent any specific agreement?",
+    "choices": {
+      "A": "Packaging is always the Buyer's cost, regardless of the rule used",
+      "B": "Providing packaging appropriate for the transport of the goods is generally part of the Seller's delivery obligation and cost",
+      "C": "Incoterms® 2020 does not address packaging at all",
+      "D": "Packaging cost is shared equally under every rule"
+    },
+    "correct": "B",
+    "reason": "Under Incoterms® 2020, providing packaging appropriate for the transport of the goods (unless the trade customarily calls for the goods to be sent unpacked) is part of the Seller's delivery obligation and cost."
+  },
+  "41": {
+    "question": "Under CPT, is the Seller obligated to procure cargo insurance for the Buyer's benefit?",
+    "choices": {
+      "A": "Yes, Institute Cargo Clauses (C) at minimum",
+      "B": "Yes, Institute Cargo Clauses (A) at minimum",
+      "C": "No; CPT carries no insurance obligation for the Seller, unlike CIP",
+      "D": "Only if the goods are perishable"
     },
     "correct": "C",
-    "reason": "Under DPU, the buyer is responsible for import duties and taxes."
+    "reason": "CPT, unlike its insurance-inclusive counterpart CIP, imposes no obligation on the Seller to procure cargo insurance; the Buyer must arrange its own insurance cover if desired, since risk transfers to the Buyer upon handing the goods to the first carrier."
+  },
+  "42": {
+    "question": "Which of the following scenarios correctly illustrates risk transfer under EXW when the Buyer fails to collect the goods on the agreed date, and the goods are later damaged by a fire unrelated to any act of the Seller, while still at the Seller's premises awaiting pick-up?",
+    "choices": {
+      "A": "The Seller bears the loss, since the goods never left its premises",
+      "B": "The Buyer bears the loss, because risk transfers once the goods are placed at the Buyer's disposal at the named place on the agreed date, regardless of whether the Buyer actually collects them",
+      "C": "The loss is split equally between Seller and Buyer",
+      "D": "The carrier bears the loss, since it failed to arrive on time"
+    },
+    "correct": "B",
+    "reason": "Under EXW, delivery (and risk transfer) occurs once the goods are placed at the Buyer's disposal at the named place on the agreed date; a Buyer's failure to collect the goods does not prevent risk from transferring, so any subsequent loss is for the Buyer's account."
+  },
+  "43": {
+    "question": "A manufacturer wants to sell its goods on terms where it has no obligation to arrange main carriage, but, unlike EXW, export clearance should remain with the Seller, with risk transferring once goods are handed to the Buyer's nominated carrier. Which rule fits?",
+    "choices": {
+      "A": "EXW",
+      "B": "FCA",
+      "C": "FAS",
+      "D": "CFR"
+    },
+    "correct": "B",
+    "reason": "FCA requires the Seller to clear the goods for export (unlike EXW, where this falls to the Buyer), while delivery and risk transfer occur once the goods are handed over to the carrier nominated by the Buyer, whether at the Seller's premises or another named place."
+  },
+  "44": {
+    "question": "Of the eleven Incoterms® 2020 rules, how many may be used for any mode of transport (including multimodal), and how many are restricted to sea and inland waterway transport?",
+    "choices": {
+      "A": "Seven for any mode; four restricted to sea/inland waterway",
+      "B": "Four for any mode; seven restricted to sea/inland waterway",
+      "C": "All eleven apply to any mode",
+      "D": "Five for any mode; six restricted to sea/inland waterway"
+    },
+    "correct": "A",
+    "reason": "Incoterms® 2020 groups its eleven rules into seven 'Rules for Any Mode or Modes of Transport' (EXW, FCA, CPT, CIP, DAP, DPU, DDP) and four 'Rules for Sea and Inland Waterway Transport' (FAS, FOB, CFR, CIF)."
+  },
+  "45": {
+    "question": "How does the number of named rules in Incoterms® 2020 compare with Incoterms® 2010?",
+    "choices": {
+      "A": "Incoterms® 2020 has thirteen rules, two more than 2010",
+      "B": "Both editions have eleven rules; 2020 did not add or remove a rule, but renamed DAT to DPU and revised several rules' content",
+      "C": "Incoterms® 2020 reduced the rules to nine by merging CIF and CIP",
+      "D": "Incoterms® 2020 has eleven rules, one more than the ten found in the 2010 edition"
+    },
+    "correct": "B",
+    "reason": "Both the 2010 and 2020 editions contain eleven named rules; Incoterms® 2020 made no change to the total count, its main structural change being the renaming of DAT to DPU alongside revisions to insurance, security, and cost-allocation content."
+  },
+  "46": {
+    "question": "SUNRISE Hardware Corp. imported a shipment of LED light bulbs with a FOB value of $12,000.00. The bill of lading shows freight charges of $800.00, and the insurance premium per the insurance certificate is $150.00. The prevailing rate of exchange is P56.0000/$1.00. The applicable rate of duty is 7%, and total miscellaneous expenses (arrastre charges, wharfage dues, customs documentary stamp tax, brokerage fee, and import processing charge) amount to P9,500.00. As a Customs Broker, compute the Dutiable Value.",
+    "choices": {
+      "A": "P 725,200.00",
+      "B": "P 672,000.00",
+      "C": "P 716,800.00",
+      "D": "P 680,400.00"
+    },
+    "correct": "A",
+    "reason": "The Dutiable Value is the sum of the FOB value, freight, and insurance, converted to Philippine Peso at the prevailing rate of exchange: DV = (FOB + Freight + Insurance) x Exchange Rate = ($12,000.00 + $800.00 + $150.00) x P56.0000 = P 725,200.00."
+  },
+  "47": {
+    "question": "SUNRISE Hardware Corp. imported a shipment of LED light bulbs with a FOB value of $12,000.00. The bill of lading shows freight charges of $800.00, and the insurance premium per the insurance certificate is $150.00. The prevailing rate of exchange is P56.0000/$1.00. The applicable rate of duty is 7%, and total miscellaneous expenses (arrastre charges, wharfage dues, customs documentary stamp tax, brokerage fee, and import processing charge) amount to P9,500.00. Compute the total Customs Duty.",
+    "choices": {
+      "A": "P 101,528.00",
+      "B": "P 50,764.00",
+      "C": "P 51,429.00",
+      "D": "P 47,040.00"
+    },
+    "correct": "B",
+    "reason": "Customs Duty is computed by multiplying the Dutiable Value by the applicable rate of duty: Duty = DV x Rate = P 725,200.00 x 7% = P 50,764.00."
+  },
+  "48": {
+    "question": "SUNRISE Hardware Corp. imported a shipment of LED light bulbs with a FOB value of $12,000.00. The bill of lading shows freight charges of $800.00, and the insurance premium per the insurance certificate is $150.00. The prevailing rate of exchange is P56.0000/$1.00. The applicable rate of duty is 7%, and total miscellaneous expenses (arrastre charges, wharfage dues, customs documentary stamp tax, brokerage fee, and import processing charge) amount to P9,500.00. Compute the total Landed Cost (before Value-Added Tax).",
+    "choices": {
+      "A": "P 775,964.00",
+      "B": "P 879,719.68",
+      "C": "P 785,464.00",
+      "D": "P 732,264.00"
+    },
+    "correct": "C",
+    "reason": "Landed Cost, before VAT, is the sum of the Dutiable Value, Customs Duty, and total miscellaneous expenses: Landed Cost = DV + Duty + Misc. Expenses = P 725,200.00 + P 50,764.00 + P 9,500.00 = P 785,464.00."
+  },
+  "49": {
+    "question": "SUNRISE Hardware Corp. imported a shipment of LED light bulbs with a FOB value of $12,000.00. The bill of lading shows freight charges of $800.00, and the insurance premium per the insurance certificate is $150.00. The prevailing rate of exchange is P56.0000/$1.00. The applicable rate of duty is 7%, and total miscellaneous expenses (arrastre charges, wharfage dues, customs documentary stamp tax, brokerage fee, and import processing charge) amount to P9,500.00. Compute the total Value-Added Tax (VAT) due on the importation.",
+    "choices": {
+      "A": "P 87,024.00",
+      "B": "P 93,115.68",
+      "C": "P 78,546.40",
+      "D": "P 94,255.68"
+    },
+    "correct": "D",
+    "reason": "VAT on importation is 12% of the sum of the Dutiable Value, Customs Duty, and miscellaneous expenses: VAT = 12% x (DV + Duty + Misc.) = 12% x P 785,464.00 = P 94,255.68."
+  },
+  "50": {
+    "question": "BRIGHTON Imports imported a shipment of ceramic floor tiles with a FOB value of $18,500.00. The bill of lading shows freight charges of $1,200.00, and the insurance premium per the insurance certificate is $230.00. The prevailing rate of exchange is P57.2500/$1.00. The applicable rate of duty is 15%, and total miscellaneous expenses (arrastre charges, wharfage dues, customs documentary stamp tax, brokerage fee, and import processing charge) amount to P14,750.00. As a Customs Broker, compute the Dutiable Value.",
+    "choices": {
+      "A": "P 1,140,992.50",
+      "B": "P 1,059,125.00",
+      "C": "P 1,127,825.00",
+      "D": "P 1,072,292.50"
+    },
+    "correct": "A",
+    "reason": "The Dutiable Value is the sum of the FOB value, freight, and insurance, converted to Philippine Peso at the prevailing rate of exchange: DV = (FOB + Freight + Insurance) x Exchange Rate = ($18,500.00 + $1,200.00 + $230.00) x P57.2500 = P 1,140,992.50."
+  },
+  "51": {
+    "question": "BRIGHTON Imports imported a shipment of ceramic floor tiles with a FOB value of $18,500.00. The bill of lading shows freight charges of $1,200.00, and the insurance premium per the insurance certificate is $230.00. The prevailing rate of exchange is P57.2500/$1.00. The applicable rate of duty is 15%, and total miscellaneous expenses (arrastre charges, wharfage dues, customs documentary stamp tax, brokerage fee, and import processing charge) amount to P14,750.00. Compute the total Customs Duty.",
+    "choices": {
+      "A": "P 342,297.75",
+      "B": "P 171,148.88",
+      "C": "P 173,361.38",
+      "D": "P 158,868.75"
+    },
+    "correct": "B",
+    "reason": "Customs Duty is computed by multiplying the Dutiable Value by the applicable rate of duty: Duty = DV x Rate = P 1,140,992.50 x 15% = P 171,148.88."
+  },
+  "52": {
+    "question": "BRIGHTON Imports imported a shipment of ceramic floor tiles with a FOB value of $18,500.00. The bill of lading shows freight charges of $1,200.00, and the insurance premium per the insurance certificate is $230.00. The prevailing rate of exchange is P57.2500/$1.00. The applicable rate of duty is 15%, and total miscellaneous expenses (arrastre charges, wharfage dues, customs documentary stamp tax, brokerage fee, and import processing charge) amount to P14,750.00. Compute the total Landed Cost (before Value-Added Tax).",
+    "choices": {
+      "A": "P 1,312,141.38",
+      "B": "P 1,486,118.34",
+      "C": "P 1,326,891.38",
+      "D": "P 1,245,023.88"
+    },
+    "correct": "C",
+    "reason": "Landed Cost, before VAT, is the sum of the Dutiable Value, Customs Duty, and total miscellaneous expenses: Landed Cost = DV + Duty + Misc. Expenses = P 1,140,992.50 + P 171,148.88 + P 14,750.00 = P 1,326,891.38."
+  },
+  "53": {
+    "question": "BRIGHTON Imports imported a shipment of ceramic floor tiles with a FOB value of $18,500.00. The bill of lading shows freight charges of $1,200.00, and the insurance premium per the insurance certificate is $230.00. The prevailing rate of exchange is P57.2500/$1.00. The applicable rate of duty is 15%, and total miscellaneous expenses (arrastre charges, wharfage dues, customs documentary stamp tax, brokerage fee, and import processing charge) amount to P14,750.00. Compute the total Value-Added Tax (VAT) due on the importation.",
+    "choices": {
+      "A": "P 136,919.10",
+      "B": "P 157,456.97",
+      "C": "P 132,689.14",
+      "D": "P 159,226.97"
+    },
+    "correct": "D",
+    "reason": "VAT on importation is 12% of the sum of the Dutiable Value, Customs Duty, and miscellaneous expenses: VAT = 12% x (DV + Duty + Misc.) = 12% x P 1,326,891.38 = P 159,226.97."
+  },
+  "54": {
+    "question": "DELA CRUZ Trading imported a shipment of stainless steel kitchenware sets with a FOB value of $9,750.00. The bill of lading shows freight charges of $650.00, and the insurance premium per the insurance certificate is $95.00. The prevailing rate of exchange is P55.8000/$1.00. The applicable rate of duty is 10%, and total miscellaneous expenses (arrastre charges, wharfage dues, customs documentary stamp tax, brokerage fee, and import processing charge) amount to P7,200.00. As a Customs Broker, compute the Dutiable Value.",
+    "choices": {
+      "A": "P 585,621.00",
+      "B": "P 544,050.00",
+      "C": "P 580,320.00",
+      "D": "P 549,351.00"
+    },
+    "correct": "A",
+    "reason": "The Dutiable Value is the sum of the FOB value, freight, and insurance, converted to Philippine Peso at the prevailing rate of exchange: DV = (FOB + Freight + Insurance) x Exchange Rate = ($9,750.00 + $650.00 + $95.00) x P55.8000 = P 585,621.00."
+  },
+  "55": {
+    "question": "DELA CRUZ Trading imported a shipment of stainless steel kitchenware sets with a FOB value of $9,750.00. The bill of lading shows freight charges of $650.00, and the insurance premium per the insurance certificate is $95.00. The prevailing rate of exchange is P55.8000/$1.00. The applicable rate of duty is 10%, and total miscellaneous expenses (arrastre charges, wharfage dues, customs documentary stamp tax, brokerage fee, and import processing charge) amount to P7,200.00. Compute the total Customs Duty.",
+    "choices": {
+      "A": "P 117,124.20",
+      "B": "P 58,562.10",
+      "C": "P 59,282.10",
+      "D": "P 54,405.00"
+    },
+    "correct": "B",
+    "reason": "Customs Duty is computed by multiplying the Dutiable Value by the applicable rate of duty: Duty = DV x Rate = P 585,621.00 x 10% = P 58,562.10."
+  },
+  "56": {
+    "question": "DELA CRUZ Trading imported a shipment of stainless steel kitchenware sets with a FOB value of $9,750.00. The bill of lading shows freight charges of $650.00, and the insurance premium per the insurance certificate is $95.00. The prevailing rate of exchange is P55.8000/$1.00. The applicable rate of duty is 10%, and total miscellaneous expenses (arrastre charges, wharfage dues, customs documentary stamp tax, brokerage fee, and import processing charge) amount to P7,200.00. Compute the total Landed Cost (before Value-Added Tax).",
+    "choices": {
+      "A": "P 644,183.10",
+      "B": "P 729,549.07",
+      "C": "P 651,383.10",
+      "D": "P 609,812.10"
+    },
+    "correct": "C",
+    "reason": "Landed Cost, before VAT, is the sum of the Dutiable Value, Customs Duty, and total miscellaneous expenses: Landed Cost = DV + Duty + Misc. Expenses = P 585,621.00 + P 58,562.10 + P 7,200.00 = P 651,383.10."
+  },
+  "57": {
+    "question": "DELA CRUZ Trading imported a shipment of stainless steel kitchenware sets with a FOB value of $9,750.00. The bill of lading shows freight charges of $650.00, and the insurance premium per the insurance certificate is $95.00. The prevailing rate of exchange is P55.8000/$1.00. The applicable rate of duty is 10%, and total miscellaneous expenses (arrastre charges, wharfage dues, customs documentary stamp tax, brokerage fee, and import processing charge) amount to P7,200.00. Compute the total Value-Added Tax (VAT) due on the importation.",
+    "choices": {
+      "A": "P 70,274.52",
+      "B": "P 77,301.97",
+      "C": "P 65,138.31",
+      "D": "P 78,165.97"
+    },
+    "correct": "D",
+    "reason": "VAT on importation is 12% of the sum of the Dutiable Value, Customs Duty, and miscellaneous expenses: VAT = 12% x (DV + Duty + Misc.) = 12% x P 651,383.10 = P 78,165.97."
+  },
+  "58": {
+    "question": "GOLDEN HARVEST Corp. imported a shipment of frozen pork cuts with a FOB value of $42,000.00. The bill of lading shows freight charges of $2,500.00, and the insurance premium per the insurance certificate is $420.00. The prevailing rate of exchange is P56.5000/$1.00. The applicable rate of duty is 5%, and total miscellaneous expenses (arrastre charges, wharfage dues, customs documentary stamp tax, brokerage fee, and import processing charge) amount to P22,000.00. As a Customs Broker, compute the Dutiable Value.",
+    "choices": {
+      "A": "P 2,537,980.00",
+      "B": "P 2,373,000.00",
+      "C": "P 2,514,250.00",
+      "D": "P 2,396,730.00"
+    },
+    "correct": "A",
+    "reason": "The Dutiable Value is the sum of the FOB value, freight, and insurance, converted to Philippine Peso at the prevailing rate of exchange: DV = (FOB + Freight + Insurance) x Exchange Rate = ($42,000.00 + $2,500.00 + $420.00) x P56.5000 = P 2,537,980.00."
   },
   "59": {
-    "question": "In the application of Method Four in determining customs value if neither the imported goods nor identical nor similar imported goods are sold in the Philippines in the condition as imported the dutiable value shall be based on the unit price at which the imported goods, after further processing. At whose instance may such be done?",
+    "question": "GOLDEN HARVEST Corp. imported a shipment of frozen pork cuts with a FOB value of $42,000.00. The bill of lading shows freight charges of $2,500.00, and the insurance premium per the insurance certificate is $420.00. The prevailing rate of exchange is P56.5000/$1.00. The applicable rate of duty is 5%, and total miscellaneous expenses (arrastre charges, wharfage dues, customs documentary stamp tax, brokerage fee, and import processing charge) amount to P22,000.00. Compute the total Customs Duty.",
     "choices": {
-      "A": "District Collector",
-      "B": "District Collector subject to approval of the Commissioner",
-      "C": "Deputy Commissioner, AOCG",
-      "D": "Importer"
+      "A": "P 253,798.00",
+      "B": "P 126,899.00",
+      "C": "P 127,999.00",
+      "D": "P 118,650.00"
     },
-    "correct": "D",
-    "reason": "Under Method Four (Deductive Value), the importer may request valuation based on further processing, as provided under CMTA."
+    "correct": "B",
+    "reason": "Customs Duty is computed by multiplying the Dutiable Value by the applicable rate of duty: Duty = DV x Rate = P 2,537,980.00 x 5% = P 126,899.00."
   },
   "60": {
-    "question": "Imported goods shall be valued in accordance with the provisions of Section 701 of CMTA whenever the conditions prescribed therein are fulfilled. What is the valuation method under Section 701?",
+    "question": "GOLDEN HARVEST Corp. imported a shipment of frozen pork cuts with a FOB value of $42,000.00. The bill of lading shows freight charges of $2,500.00, and the insurance premium per the insurance certificate is $420.00. The prevailing rate of exchange is P56.5000/$1.00. The applicable rate of duty is 5%, and total miscellaneous expenses (arrastre charges, wharfage dues, customs documentary stamp tax, brokerage fee, and import processing charge) amount to P22,000.00. Compute the total Landed Cost (before Value-Added Tax).",
     "choices": {
-      "A": "Method One",
-      "B": "Method Two",
-      "C": "Method Three",
-      "D": "Method Four"
+      "A": "P 2,664,879.00",
+      "B": "P 3,009,304.48",
+      "C": "P 2,686,879.00",
+      "D": "P 2,521,899.00"
     },
-    "correct": "A",
-    "reason": "Section 701 of the CMTA covers Method One - Transaction Value."
+    "correct": "C",
+    "reason": "Landed Cost, before VAT, is the sum of the Dutiable Value, Customs Duty, and total miscellaneous expenses: Landed Cost = DV + Duty + Misc. Expenses = P 2,537,980.00 + P 126,899.00 + P 22,000.00 = P 2,686,879.00."
   },
   "61": {
-    "question": "What is a condition before all additions or adjustments to the price actually paid or payable be made?",
+    "question": "GOLDEN HARVEST Corp. imported a shipment of frozen pork cuts with a FOB value of $42,000.00. The bill of lading shows freight charges of $2,500.00, and the insurance premium per the insurance certificate is $420.00. The prevailing rate of exchange is P56.5000/$1.00. The applicable rate of duty is 5%, and total miscellaneous expenses (arrastre charges, wharfage dues, customs documentary stamp tax, brokerage fee, and import processing charge) amount to P22,000.00. Compute the total Value-Added Tax (VAT) due on the importation.",
     "choices": {
-      "A": "All additions must be based on the decision of the Bureau of Customs",
-      "B": "All additions must be based only on the basis of objective and quantifiable data",
-      "C": "All additions must be based on the agreement between the importer and the Bureau of Customs",
-      "D": "All of the above"
+      "A": "P 304,557.60",
+      "B": "P 319,785.48",
+      "C": "P 268,687.90",
+      "D": "P 322,425.48"
     },
-    "correct": "B",
-    "reason": "Additions to the price actually paid or payable must be based on objective and quantifiable data, as required under WTO Valuation Agreement."
+    "correct": "D",
+    "reason": "VAT on importation is 12% of the sum of the Dutiable Value, Customs Duty, and miscellaneous expenses: VAT = 12% x (DV + Duty + Misc.) = 12% x P 2,686,879.00 = P 322,425.48."
   },
   "62": {
-    "question": "Where the customs value cannot be determined under the provisions of Section 701, it is to be determined by proceeding sequentially through Section 702, 703, 704, 705, and 706. What is the exception to the valuation sequential rule?",
+    "question": "METRO Auto Parts Inc. imported a shipment of spare parts for motor vehicles with a FOB value of $27,300.00. The bill of lading shows freight charges of $1,850.00, and the insurance premium per the insurance certificate is $273.00. The prevailing rate of exchange is P56.9000/$1.00. The applicable rate of duty is 10%, and total miscellaneous expenses (arrastre charges, wharfage dues, customs documentary stamp tax, brokerage fee, and import processing charge) amount to P18,500.00. As a Customs Broker, compute the Dutiable Value.",
     "choices": {
-      "A": "Application of Method Four from Method Two",
-      "B": "Application of Method Five from Method Three",
-      "C": "Application of Method Six from Method Four",
-      "D": "None of the choices"
+      "A": "P 1,674,168.70",
+      "B": "P 1,553,370.00",
+      "C": "P 1,658,635.00",
+      "D": "P 1,568,903.70"
     },
-    "correct": "D",
-    "reason": "Under CMTA Section 700, the actual exception allows the importer to request that Method Five (Computed Value, Sec. 705) be applied before Method Four (Deductive Value, Sec. 704). None of choices A-C correctly describe this swap, so the answer is None of the choices."
+    "correct": "A",
+    "reason": "The Dutiable Value is the sum of the FOB value, freight, and insurance, converted to Philippine Peso at the prevailing rate of exchange: DV = (FOB + Freight + Insurance) x Exchange Rate = ($27,300.00 + $1,850.00 + $273.00) x P56.9000 = P 1,674,168.70."
   },
   "63": {
-    "question": "Who may request for an exception to the application of the valuation sequential rule?",
+    "question": "METRO Auto Parts Inc. imported a shipment of spare parts for motor vehicles with a FOB value of $27,300.00. The bill of lading shows freight charges of $1,850.00, and the insurance premium per the insurance certificate is $273.00. The prevailing rate of exchange is P56.9000/$1.00. The applicable rate of duty is 10%, and total miscellaneous expenses (arrastre charges, wharfage dues, customs documentary stamp tax, brokerage fee, and import processing charge) amount to P18,500.00. Compute the total Customs Duty.",
     "choices": {
-      "A": "Customs Appraiser",
-      "B": "District Collector",
-      "C": "Importer",
-      "D": "Any of the above"
+      "A": "P 334,833.74",
+      "B": "P 167,416.87",
+      "C": "P 169,266.87",
+      "D": "P 155,337.00"
     },
-    "correct": "C",
-    "reason": "Only the importer may request an exception to the sequential application of valuation methods, as provided under the WTO Valuation Agreement."
+    "correct": "B",
+    "reason": "Customs Duty is computed by multiplying the Dutiable Value by the applicable rate of duty: Duty = DV x Rate = P 1,674,168.70 x 10% = P 167,416.87."
   },
   "64": {
-    "question": "If the dutiable value cannot be determined under Method One to Method Five it shall be determined by using other reasonable means and on the basis of data available in which of the following places?",
+    "question": "METRO Auto Parts Inc. imported a shipment of spare parts for motor vehicles with a FOB value of $27,300.00. The bill of lading shows freight charges of $1,850.00, and the insurance premium per the insurance certificate is $273.00. The prevailing rate of exchange is P56.9000/$1.00. The applicable rate of duty is 10%, and total miscellaneous expenses (arrastre charges, wharfage dues, customs documentary stamp tax, brokerage fee, and import processing charge) amount to P18,500.00. Compute the total Landed Cost (before Value-Added Tax).",
     "choices": {
-      "A": "Port of entry",
-      "B": "Philippines",
-      "C": "Country of exportation",
-      "D": "Any of the choices"
+      "A": "P 1,841,585.57",
+      "B": "P 2,083,295.84",
+      "C": "P 1,860,085.57",
+      "D": "P 1,739,286.87"
     },
-    "correct": "B",
-    "reason": "Method Six (Fallback Method) values are determined using reasonable means consistent with the Agreement's principles, based on data available in the country of importation — i.e., the Philippines — not on data from any location generally."
+    "correct": "C",
+    "reason": "Landed Cost, before VAT, is the sum of the Dutiable Value, Customs Duty, and total miscellaneous expenses: Landed Cost = DV + Duty + Misc. Expenses = P 1,674,168.70 + P 167,416.87 + P 18,500.00 = P 1,860,085.57."
   },
   "65": {
-    "question": "What is the valuation method under CMTA, Section 705?",
+    "question": "METRO Auto Parts Inc. imported a shipment of spare parts for motor vehicles with a FOB value of $27,300.00. The bill of lading shows freight charges of $1,850.00, and the insurance premium per the insurance certificate is $273.00. The prevailing rate of exchange is P56.9000/$1.00. The applicable rate of duty is 10%, and total miscellaneous expenses (arrastre charges, wharfage dues, customs documentary stamp tax, brokerage fee, and import processing charge) amount to P18,500.00. Compute the total Value-Added Tax (VAT) due on the importation.",
     "choices": {
-      "A": "Method Two",
-      "B": "Method Three",
-      "C": "Method Four",
-      "D": "Method Five"
+      "A": "P 200,900.24",
+      "B": "P 220,990.27",
+      "C": "P 186,008.56",
+      "D": "P 223,210.27"
     },
     "correct": "D",
-    "reason": "Section 705 of the CMTA covers Method Five - Computed Value."
+    "reason": "VAT on importation is 12% of the sum of the Dutiable Value, Customs Duty, and miscellaneous expenses: VAT = 12% x (DV + Duty + Misc.) = 12% x P 1,860,085.57 = P 223,210.27."
   },
   "66": {
-    "question": "Which of the following is a valid basis in determining dutiable value under Method Six?",
+    "question": "PACIFIC Textiles Inc. imported a shipment of cotton fabric rolls with a FOB value of $31,500.00. The bill of lading shows freight charges of $2,100.00, and the insurance premium per the insurance certificate is $315.00. The prevailing rate of exchange is P57.0000/$1.00. The applicable rate of duty is 10%, and total miscellaneous expenses (arrastre charges, wharfage dues, customs documentary stamp tax, brokerage fee, and import processing charge) amount to P16,250.00. As a Customs Broker, compute the Dutiable Value.",
     "choices": {
-      "A": "The selling price in the Philippines of goods produced in the Philippines",
-      "B": "System that provides for the acceptance for customs purposes of the higher of two alternative values",
-      "C": "The price of goods in the domestic market of the country of exportation",
-      "D": "All of the above are contrary to the WTO Valuation Agreement in determining dutiable value"
+      "A": "P 1,933,155.00",
+      "B": "P 1,795,500.00",
+      "C": "P 1,915,200.00",
+      "D": "P 1,813,455.00"
     },
-    "correct": "D",
-    "reason": "Method Six (Fallback Method) cannot use domestic sales prices, minimum values, or arbitrary systems; all the listed options are prohibited under the WTO Valuation Agreement."
+    "correct": "A",
+    "reason": "The Dutiable Value is the sum of the FOB value, freight, and insurance, converted to Philippine Peso at the prevailing rate of exchange: DV = (FOB + Freight + Insurance) x Exchange Rate = ($31,500.00 + $2,100.00 + $315.00) x P57.0000 = P 1,933,155.00."
   },
   "67": {
-    "question": "If the proper person requests for an exception to the application of the valuation sequential rule and still the customs value cannot be determined, what is the proper method of valuation to be applied?",
+    "question": "PACIFIC Textiles Inc. imported a shipment of cotton fabric rolls with a FOB value of $31,500.00. The bill of lading shows freight charges of $2,100.00, and the insurance premium per the insurance certificate is $315.00. The prevailing rate of exchange is P57.0000/$1.00. The applicable rate of duty is 10%, and total miscellaneous expenses (arrastre charges, wharfage dues, customs documentary stamp tax, brokerage fee, and import processing charge) amount to P16,250.00. Compute the total Customs Duty.",
     "choices": {
-      "A": "Method Two",
-      "B": "Method Three",
-      "C": "Method Four",
-      "D": "Method Five"
+      "A": "P 386,631.00",
+      "B": "P 193,315.50",
+      "C": "P 194,940.50",
+      "D": "P 179,550.00"
     },
-    "correct": "C",
-    "reason": "If the importer's request to use Method Five (Computed Value) ahead of Method Four fails to yield a value, the customs value shall then be determined under Method Four (Deductive Value), per CMTA Section 700."
+    "correct": "B",
+    "reason": "Customs Duty is computed by multiplying the Dutiable Value by the applicable rate of duty: Duty = DV x Rate = P 1,933,155.00 x 10% = P 193,315.50."
   },
   "68": {
-    "question": "For purposes of computing dutiable value under the provisions of Section 701 Method One which of the following is an acceptable restriction imposed by the seller with regard to the disposition or use of the goods by the buyer?",
+    "question": "PACIFIC Textiles Inc. imported a shipment of cotton fabric rolls with a FOB value of $31,500.00. The bill of lading shows freight charges of $2,100.00, and the insurance premium per the insurance certificate is $315.00. The prevailing rate of exchange is P57.0000/$1.00. The applicable rate of duty is 10%, and total miscellaneous expenses (arrastre charges, wharfage dues, customs documentary stamp tax, brokerage fee, and import processing charge) amount to P16,250.00. Compute the total Landed Cost (before Value-Added Tax).",
     "choices": {
-      "A": "Restriction imposed as required by law",
-      "B": "Restriction that limit the geographical area in which the goods may be resold",
-      "C": "Restriction that does not substantially affect the value of the goods",
-      "D": "All of the above are acceptable restrictions"
+      "A": "P 2,126,470.50",
+      "B": "P 2,399,846.96",
+      "C": "P 2,142,720.50",
+      "D": "P 2,005,065.50"
     },
-    "correct": "D",
-    "reason": "Acceptable restrictions include those imposed by law, limitations on geographical resale, and restrictions that do not substantially affect the value of the goods."
+    "correct": "C",
+    "reason": "Landed Cost, before VAT, is the sum of the Dutiable Value, Customs Duty, and total miscellaneous expenses: Landed Cost = DV + Duty + Misc. Expenses = P 1,933,155.00 + P 193,315.50 + P 16,250.00 = P 2,142,720.50."
   },
   "69": {
-    "question": "The deductive value which shall be based on the unit price at which the imported goods or identical or similar imported goods are sold in the Philippines, in the same condition as when imported, in the greatest aggregate quantity, at or about the time of the importation of the goods being valued to persons not related to the persons from whom they buy such goods. Who is the seller and buyer referred to in the definition?",
+    "question": "PACIFIC Textiles Inc. imported a shipment of cotton fabric rolls with a FOB value of $31,500.00. The bill of lading shows freight charges of $2,100.00, and the insurance premium per the insurance certificate is $315.00. The prevailing rate of exchange is P57.0000/$1.00. The applicable rate of duty is 10%, and total miscellaneous expenses (arrastre charges, wharfage dues, customs documentary stamp tax, brokerage fee, and import processing charge) amount to P16,250.00. Compute the total Value-Added Tax (VAT) due on the importation.",
     "choices": {
-      "A": "The seller refers to the foreign supplier while the buyer refers to the importer",
-      "B": "The seller refers to the importer of the goods being valued and the buyer is the local buyer who should not be related to the seller.",
-      "C": "The seller refers to the local supplier and the buyer refers to the importer",
-      "D": "Any of the situation applies"
+      "A": "P 231,978.60",
+      "B": "P 255,176.46",
+      "C": "P 214,272.05",
+      "D": "P 257,126.46"
     },
-    "correct": "B",
-    "reason": "In Method Four, the seller is the importer of the goods being valued, and the buyer is the local buyer who must be unrelated to the seller."
+    "correct": "D",
+    "reason": "VAT on importation is 12% of the sum of the Dutiable Value, Customs Duty, and miscellaneous expenses: VAT = 12% x (DV + Duty + Misc.) = 12% x P 2,142,720.50 = P 257,126.46."
   },
   "70": {
-    "question": "What is the condition before any amount of royalties and license fees related to the goods being valued shall be considered as an addition to the price actually paid or payable for purposes of computing dutiable value?",
+    "question": "EVERGREEN Agri Supply Corp. imported a shipment of urea fertilizer with a FOB value of $65,000.00. The bill of lading shows freight charges of $3,800.00, and the insurance premium per the insurance certificate is $650.00. The prevailing rate of exchange is P56.2500/$1.00. The applicable rate of duty is 3%, and total miscellaneous expenses (arrastre charges, wharfage dues, customs documentary stamp tax, brokerage fee, and import processing charge) amount to P28,000.00. As a Customs Broker, compute the Dutiable Value.",
     "choices": {
-      "A": "The buyer must not be related to the seller",
-      "B": "The seller must not be related to the buyer in any manner",
-      "C": "The buyer pays the royalty either directly or indirectly as a condition of sale of the goods",
-      "D": "All of the above are the conditions"
+      "A": "P 3,906,562.50",
+      "B": "P 3,656,250.00",
+      "C": "P 3,870,000.00",
+      "D": "P 3,692,812.50"
     },
-    "correct": "C",
-    "reason": "Royalties and license fees are added to the price actually paid or payable only if the buyer pays them as a condition of sale of the goods, regardless of relationship between parties."
+    "correct": "A",
+    "reason": "The Dutiable Value is the sum of the FOB value, freight, and insurance, converted to Philippine Peso at the prevailing rate of exchange: DV = (FOB + Freight + Insurance) x Exchange Rate = ($65,000.00 + $3,800.00 + $650.00) x P56.2500 = P 3,906,562.50."
   },
   "71": {
-    "question": "Which of the following is a valid basis in determining dutiable value under Method Six?",
+    "question": "EVERGREEN Agri Supply Corp. imported a shipment of urea fertilizer with a FOB value of $65,000.00. The bill of lading shows freight charges of $3,800.00, and the insurance premium per the insurance certificate is $650.00. The prevailing rate of exchange is P56.2500/$1.00. The applicable rate of duty is 3%, and total miscellaneous expenses (arrastre charges, wharfage dues, customs documentary stamp tax, brokerage fee, and import processing charge) amount to P28,000.00. Compute the total Customs Duty.",
     "choices": {
-      "A": "The price of goods in the domestic market of the country of exportation",
-      "B": "The price of goods for export to a country other than the Philippines",
-      "C": "Minimum customs values",
-      "D": "All of the choices are not valid basis in determining dutiable value under Method Six"
+      "A": "P 234,393.75",
+      "B": "P 117,196.88",
+      "C": "P 118,036.88",
+      "D": "P 109,687.50"
     },
-    "correct": "D",
-    "reason": "Method Six (Fallback Method) cannot use domestic sales prices, export prices to other countries, or minimum values as valid bases."
+    "correct": "B",
+    "reason": "Customs Duty is computed by multiplying the Dutiable Value by the applicable rate of duty: Duty = DV x Rate = P 3,906,562.50 x 3% = P 117,196.88."
   },
   "72": {
-    "question": "Identical goods refer to goods which are the same in all respects, including physical characteristics, quality and reputation, although minor differences in appearance do not preclude goods from being regarded as identical. A shipment of white electric fans and a shipment of red electric fans are otherwise the same brand, model, specifications, and quality. Can the red electric fans be treated as 'identical goods' to the white ones for customs valuation purposes?",
+    "question": "EVERGREEN Agri Supply Corp. imported a shipment of urea fertilizer with a FOB value of $65,000.00. The bill of lading shows freight charges of $3,800.00, and the insurance premium per the insurance certificate is $650.00. The prevailing rate of exchange is P56.2500/$1.00. The applicable rate of duty is 3%, and total miscellaneous expenses (arrastre charges, wharfage dues, customs documentary stamp tax, brokerage fee, and import processing charge) amount to P28,000.00. Compute the total Landed Cost (before Value-Added Tax).",
     "choices": {
-      "A": "No, because any physical difference, including color, disqualifies them from being identical",
-      "B": "Yes, because color is a minor difference in appearance that does not preclude an identical goods classification",
-      "C": "No, but they can still be treated as similar goods instead",
-      "D": "It depends on whether the Bureau of Customs specifically approves the classification"
+      "A": "P 4,023,759.38",
+      "B": "P 4,537,970.50",
+      "C": "P 4,051,759.38",
+      "D": "P 3,801,446.88"
     },
-    "correct": "B",
-    "reason": "Under the CMTA and the WTO Valuation Agreement, 'identical goods' are goods that are the same in all respects, but minor differences in appearance — such as color — do not preclude goods from being regarded as identical, provided they otherwise conform to the definition."
+    "correct": "C",
+    "reason": "Landed Cost, before VAT, is the sum of the Dutiable Value, Customs Duty, and total miscellaneous expenses: Landed Cost = DV + Duty + Misc. Expenses = P 3,906,562.50 + P 117,196.88 + P 28,000.00 = P 4,051,759.38."
   },
   "73": {
-    "question": "When a goods declaration is presented to the Bureau of Customs and the concerned customs officer has reason to doubt the truth or accuracy of the declaration or of the documents attached therein what may be done by the Bureau?",
+    "question": "EVERGREEN Agri Supply Corp. imported a shipment of urea fertilizer with a FOB value of $65,000.00. The bill of lading shows freight charges of $3,800.00, and the insurance premium per the insurance certificate is $650.00. The prevailing rate of exchange is P56.2500/$1.00. The applicable rate of duty is 3%, and total miscellaneous expenses (arrastre charges, wharfage dues, customs documentary stamp tax, brokerage fee, and import processing charge) amount to P28,000.00. Compute the total Value-Added Tax (VAT) due on the importation.",
     "choices": {
-      "A": "The Bureau of Customs may ask the importer to provide further explanation that the entered value represents an accurate transaction value",
-      "B": "The Bureau of Customs may ask the importer to produce additional documents to prove that the entered transaction value is accurate",
-      "C": "The Bureau of Customs may ask the importer to produce any other evidence to prove that the entered transaction value is accurate",
-      "D": "Any of the above may be done by the Bureau of Customs."
+      "A": "P 468,787.50",
+      "B": "P 482,851.13",
+      "C": "P 405,175.94",
+      "D": "P 486,211.13"
     },
     "correct": "D",
-    "reason": "The BOC may request further explanation, additional documents, or any other evidence to verify the accuracy of the declared value."
+    "reason": "VAT on importation is 12% of the sum of the Dutiable Value, Customs Duty, and miscellaneous expenses: VAT = 12% x (DV + Duty + Misc.) = 12% x P 4,051,759.38 = P 486,211.13."
   },
   "74": {
-    "question": "Where the dutiable value cannot be determined under Method Four the dutiable value shall be the computed value of the sum of different cost elements. Which of the following is not among those cost elements?",
+    "question": "STARLIGHT Electronics Co. imported a shipment of LCD television sets with a FOB value of $54,000.00. The bill of lading shows freight charges of $2,700.00, and the insurance premium per the insurance certificate is $540.00. The prevailing rate of exchange is P57.5000/$1.00. The applicable rate of duty is 15%, and total miscellaneous expenses (arrastre charges, wharfage dues, customs documentary stamp tax, brokerage fee, and import processing charge) amount to P35,500.00. As a Customs Broker, compute the Dutiable Value.",
     "choices": {
-      "A": "The cost or the value of materials and fabrication or other processing employed in producing the imported goods",
-      "B": "The amount for profit and general expenses equal to that usually reflected in the sale of goods of the same class or kind as the goods being valued which are made by producers in the country of exportation for export to the Philippines.",
-      "C": "The freight, insurance fees and other transportation expenses for the importation of the goods",
-      "D": "All of the above are proper cost elements"
+      "A": "P 3,291,300.00",
+      "B": "P 3,105,000.00",
+      "C": "P 3,260,250.00",
+      "D": "P 3,136,050.00"
     },
-    "correct": "C",
-    "reason": "Freight, insurance, and transportation expenses are not part of Method Five (Computed Value); they are added separately."
+    "correct": "A",
+    "reason": "The Dutiable Value is the sum of the FOB value, freight, and insurance, converted to Philippine Peso at the prevailing rate of exchange: DV = (FOB + Freight + Insurance) x Exchange Rate = ($54,000.00 + $2,700.00 + $540.00) x P57.5000 = P 3,291,300.00."
   },
   "75": {
-    "question": "In applying Section 702-Transaction Value of Identical Goods or Section 703 Transaction Value of Similar goods, if more than one transaction value of identical goods or similar goods are found, what rule shall be applied?",
+    "question": "STARLIGHT Electronics Co. imported a shipment of LCD television sets with a FOB value of $54,000.00. The bill of lading shows freight charges of $2,700.00, and the insurance premium per the insurance certificate is $540.00. The prevailing rate of exchange is P57.5000/$1.00. The applicable rate of duty is 15%, and total miscellaneous expenses (arrastre charges, wharfage dues, customs documentary stamp tax, brokerage fee, and import processing charge) amount to P35,500.00. Compute the total Customs Duty.",
     "choices": {
-      "A": "Whichever is the highest rule applies",
-      "B": "Whichever is the latest rule applies",
-      "C": "Whichever is the lowest rule applies",
-      "D": "Any of the above is correct applies"
+      "A": "P 987,390.00",
+      "B": "P 493,695.00",
+      "C": "P 499,020.00",
+      "D": "P 465,750.00"
     },
-    "correct": "C",
-    "reason": "When multiple transaction values of identical or similar goods are found, the lowest value shall be applied."
+    "correct": "B",
+    "reason": "Customs Duty is computed by multiplying the Dutiable Value by the applicable rate of duty: Duty = DV x Rate = P 3,291,300.00 x 15% = P 493,695.00."
   },
   "76": {
-    "question": "In determining the dutiable value using Method One Transaction value, there are cost elements that shall be added to the price actually paid or payable for the imported goods. What is a condition before a cost element may be a positive adjustment to the price actually paid or payable?",
+    "question": "STARLIGHT Electronics Co. imported a shipment of LCD television sets with a FOB value of $54,000.00. The bill of lading shows freight charges of $2,700.00, and the insurance premium per the insurance certificate is $540.00. The prevailing rate of exchange is P57.5000/$1.00. The applicable rate of duty is 15%, and total miscellaneous expenses (arrastre charges, wharfage dues, customs documentary stamp tax, brokerage fee, and import processing charge) amount to P35,500.00. Compute the total Landed Cost (before Value-Added Tax).",
     "choices": {
-      "A": "To the extent that the cost element is incurred by both the seller and buyer and payable at a future date",
-      "B": "To the extent that the cost element is incurred by seller and already included in the price actually paid or payable.",
-      "C": "To the extent that the cost element is incurred by the buyer and not included in the price actually paid or payable.",
-      "D": "None of the choices"
+      "A": "P 3,784,995.00",
+      "B": "P 4,278,954.40",
+      "C": "P 3,820,495.00",
+      "D": "P 3,634,195.00"
     },
     "correct": "C",
-    "reason": "An adjustment is added only if the cost is incurred by the buyer and not already included in the price actually paid or payable."
+    "reason": "Landed Cost, before VAT, is the sum of the Dutiable Value, Customs Duty, and total miscellaneous expenses: Landed Cost = DV + Duty + Misc. Expenses = P 3,291,300.00 + P 493,695.00 + P 35,500.00 = P 3,820,495.00."
   },
   "77": {
-    "question": "For the assessment and collection of import duty upon imported goods and for other purposes, the value and prices thereof quoted in foreign currency shall be converted into the currency of the Philippines at the current rate of exchange or value specified or published, from time to time. Which of the following agencies should publish the rate of exchange?",
+    "question": "STARLIGHT Electronics Co. imported a shipment of LCD television sets with a FOB value of $54,000.00. The bill of lading shows freight charges of $2,700.00, and the insurance premium per the insurance certificate is $540.00. The prevailing rate of exchange is P57.5000/$1.00. The applicable rate of duty is 15%, and total miscellaneous expenses (arrastre charges, wharfage dues, customs documentary stamp tax, brokerage fee, and import processing charge) amount to P35,500.00. Compute the total Value-Added Tax (VAT) due on the importation.",
     "choices": {
-      "A": "PSA",
-      "B": "BSP",
-      "C": "NEDA",
-      "D": "BOC"
+      "A": "P 394,956.00",
+      "B": "P 454,199.40",
+      "C": "P 382,049.50",
+      "D": "P 458,459.40"
     },
-    "correct": "B",
-    "reason": "The Bangko Sentral ng Pilipinas (BSP) publishes the official rate of exchange for customs valuation purposes."
+    "correct": "D",
+    "reason": "VAT on importation is 12% of the sum of the Dutiable Value, Customs Duty, and miscellaneous expenses: VAT = 12% x (DV + Duty + Misc.) = 12% x P 3,820,495.00 = P 458,459.40."
   },
   "78": {
-    "question": "In the application of Method Four if neither the imported goods nor identical nor similar imported goods are sold at or about the time of importation of the goods being valued in the Philippines in the conditions they were imported, the customs value shall be based on the unit price at which the imported goods or identical or similar imported goods sold in the Philippines in the condition they were imported and at the earliest date after the importation of the goods being valued. What is the time frame provided under CMTA?",
+    "question": "HARBOR VIEW Trading imported a shipment of office chairs with a FOB value of $16,200.00. The bill of lading shows freight charges of $1,080.00, and the insurance premium per the insurance certificate is $162.00. The prevailing rate of exchange is P56.4000/$1.00. The applicable rate of duty is 15%, and total miscellaneous expenses (arrastre charges, wharfage dues, customs documentary stamp tax, brokerage fee, and import processing charge) amount to P11,300.00. As a Customs Broker, compute the Dutiable Value.",
     "choices": {
-      "A": "Before the expiration of thirty (30) days after such importation",
-      "B": "Before the expiration of forty five (45) days after such importation",
-      "C": "Before the expiration of sixty (60) days after such importation",
-      "D": "Before the expiration of ninety (90) days after such importation"
+      "A": "P 983,728.80",
+      "B": "P 913,680.00",
+      "C": "P 974,592.00",
+      "D": "P 922,816.80"
     },
-    "correct": "D",
-    "reason": "Under CMTA, the earliest date after importation for Method Four is before the expiration of ninety (90) days."
+    "correct": "A",
+    "reason": "The Dutiable Value is the sum of the FOB value, freight, and insurance, converted to Philippine Peso at the prevailing rate of exchange: DV = (FOB + Freight + Insurance) x Exchange Rate = ($16,200.00 + $1,080.00 + $162.00) x P56.4000 = P 983,728.80."
   },
   "79": {
-    "question": "In determining dutiable value using Method One are engineering, development, artwork, design work and plans and sketches undertaken in the Philippines and necessary for the production of imported goods, where such goods are supplied directly or indirectly by the buyer free of charge or at a reduced cost for use in connection with the production and sale for export of the imported goods considered as assist?",
+    "question": "HARBOR VIEW Trading imported a shipment of office chairs with a FOB value of $16,200.00. The bill of lading shows freight charges of $1,080.00, and the insurance premium per the insurance certificate is $162.00. The prevailing rate of exchange is P56.4000/$1.00. The applicable rate of duty is 15%, and total miscellaneous expenses (arrastre charges, wharfage dues, customs documentary stamp tax, brokerage fee, and import processing charge) amount to P11,300.00. Compute the total Customs Duty.",
     "choices": {
-      "A": "Yes, but use of Method One is not precluded",
-      "B": "No, but use of Method One is precluded.",
-      "C": "Yes, but use of Method One is precluded",
-      "D": "No, but use of Method One is not precluded"
+      "A": "P 295,118.64",
+      "B": "P 147,559.32",
+      "C": "P 149,254.32",
+      "D": "P 137,052.00"
     },
-    "correct": "D",
-    "reason": "Engineering, design work, and similar work undertaken in the Philippines (the country of importation) is explicitly excluded from being treated as an assist. Since it is not an assist, no addition is required, and the use of Method One is not precluded."
+    "correct": "B",
+    "reason": "Customs Duty is computed by multiplying the Dutiable Value by the applicable rate of duty: Duty = DV x Rate = P 983,728.80 x 15% = P 147,559.32."
   },
   "80": {
-    "question": "If in the course of determining the dutiable value of imported goods, it becomes necessary to delay the final determination of such dutiable value, how may the importer effect release of imported goods?",
+    "question": "HARBOR VIEW Trading imported a shipment of office chairs with a FOB value of $16,200.00. The bill of lading shows freight charges of $1,080.00, and the insurance premium per the insurance certificate is $162.00. The prevailing rate of exchange is P56.4000/$1.00. The applicable rate of duty is 15%, and total miscellaneous expenses (arrastre charges, wharfage dues, customs documentary stamp tax, brokerage fee, and import processing charge) amount to P11,300.00. Compute the total Landed Cost (before Value-Added Tax).",
     "choices": {
-      "A": "There is nothing that can be done by the importer but to pay duties and taxes to avoid delay in the release of imported goods",
-      "B": "Release of imported goods under tentative assessment upon posting of sufficient security equal to the duties and taxes due on the imported goods",
-      "C": "Release of imported goods under tentative assessment upon posting of sufficient security",
-      "D": "Any of the above"
+      "A": "P 1,131,288.12",
+      "B": "P 1,279,698.69",
+      "C": "P 1,142,588.12",
+      "D": "P 1,072,539.32"
     },
     "correct": "C",
-    "reason": "The importer may secure release under tentative assessment upon posting of sufficient security."
+    "reason": "Landed Cost, before VAT, is the sum of the Dutiable Value, Customs Duty, and total miscellaneous expenses: Landed Cost = DV + Duty + Misc. Expenses = P 983,728.80 + P 147,559.32 + P 11,300.00 = P 1,142,588.12."
   },
   "81": {
-    "question": "Which of the following is not a proper term in the statement that 'similar goods' are goods which, although not alike in all respects, have like characteristics and similar component materials which enable them to perform the same functions and to be interchangeable, commercially",
+    "question": "HARBOR VIEW Trading imported a shipment of office chairs with a FOB value of $16,200.00. The bill of lading shows freight charges of $1,080.00, and the insurance premium per the insurance certificate is $162.00. The prevailing rate of exchange is P56.4000/$1.00. The applicable rate of duty is 15%, and total miscellaneous expenses (arrastre charges, wharfage dues, customs documentary stamp tax, brokerage fee, and import processing charge) amount to P11,300.00. Compute the total Value-Added Tax (VAT) due on the importation.",
     "choices": {
-      "A": "Similar",
-      "B": "Interchangeable",
-      "C": "Same function",
-      "D": "The statement is correct in all aspects."
+      "A": "P 118,047.46",
+      "B": "P 135,754.57",
+      "C": "P 114,258.81",
+      "D": "P 137,110.57"
     },
     "correct": "D",
-    "reason": "The statement is correct in all aspects; all terms are proper in describing similar goods."
+    "reason": "VAT on importation is 12% of the sum of the Dutiable Value, Customs Duty, and miscellaneous expenses: VAT = 12% x (DV + Duty + Misc.) = 12% x P 1,142,588.12 = P 137,110.57."
   },
   "82": {
-    "question": "If the dutiable value of imported goods cannot be determined using Method Two and Method Three, what may be done by the importer if he does not want to apply the succeeding valuation method?",
+    "question": "GREENLAND Pharma Corp. imported a shipment of pharmaceutical raw materials with a FOB value of $88,000.00. The bill of lading shows freight charges of $4,200.00, and the insurance premium per the insurance certificate is $880.00. The prevailing rate of exchange is P56.7500/$1.00. The applicable rate of duty is 3%, and total miscellaneous expenses (arrastre charges, wharfage dues, customs documentary stamp tax, brokerage fee, and import processing charge) amount to P42,000.00. As a Customs Broker, compute the Dutiable Value.",
     "choices": {
-      "A": "The importer may request that Method One be used in the valuation of the imported goods.",
-      "B": "The importer may request that customs value be determined using Computed Value.",
-      "C": "The importer may request that customs value be determined using Deductive Value.",
-      "D": "None of the choices"
+      "A": "P 5,282,290.00",
+      "B": "P 4,994,000.00",
+      "C": "P 5,232,350.00",
+      "D": "P 5,043,940.00"
     },
-    "correct": "B",
-    "reason": "If Methods Two and Three fail, the importer may request that the customs value be determined using Computed Value (Method Five)."
+    "correct": "A",
+    "reason": "The Dutiable Value is the sum of the FOB value, freight, and insurance, converted to Philippine Peso at the prevailing rate of exchange: DV = (FOB + Freight + Insurance) x Exchange Rate = ($88,000.00 + $4,200.00 + $880.00) x P56.7500 = P 5,282,290.00."
   },
   "83": {
-    "question": "What is the main condition for the use of Method One?",
+    "question": "GREENLAND Pharma Corp. imported a shipment of pharmaceutical raw materials with a FOB value of $88,000.00. The bill of lading shows freight charges of $4,200.00, and the insurance premium per the insurance certificate is $880.00. The prevailing rate of exchange is P56.7500/$1.00. The applicable rate of duty is 3%, and total miscellaneous expenses (arrastre charges, wharfage dues, customs documentary stamp tax, brokerage fee, and import processing charge) amount to P42,000.00. Compute the total Customs Duty.",
     "choices": {
-      "A": "Conditions prescribed are fulfilled.",
-      "B": "Carrying vessel has arrived.",
-      "C": "Imported goods have been discharged from carrying vessel.",
-      "D": "All of the above."
+      "A": "P 316,937.40",
+      "B": "P 158,468.70",
+      "C": "P 159,728.70",
+      "D": "P 149,820.00"
     },
-    "correct": "A",
-    "reason": "The main condition for the use of Method One is that the conditions prescribed in Section 701 are fulfilled."
+    "correct": "B",
+    "reason": "Customs Duty is computed by multiplying the Dutiable Value by the applicable rate of duty: Duty = DV x Rate = P 5,282,290.00 x 3% = P 158,468.70."
   },
   "84": {
-    "question": "In determining the dutiable value using Section 701 Transaction Value commissions and brokerage fees are to be added to the price actually paid or payable. Which of the following is not the commission contemplated under the law?",
+    "question": "GREENLAND Pharma Corp. imported a shipment of pharmaceutical raw materials with a FOB value of $88,000.00. The bill of lading shows freight charges of $4,200.00, and the insurance premium per the insurance certificate is $880.00. The prevailing rate of exchange is P56.7500/$1.00. The applicable rate of duty is 3%, and total miscellaneous expenses (arrastre charges, wharfage dues, customs documentary stamp tax, brokerage fee, and import processing charge) amount to P42,000.00. Compute the total Landed Cost (before Value-Added Tax).",
     "choices": {
-      "A": "Selling commission",
-      "B": "Brokerage fees",
-      "C": "Buying commission",
-      "D": "All of the above are adjustments to the price actually paid or payable"
+      "A": "P 5,440,758.70",
+      "B": "P 6,140,689.74",
+      "C": "P 5,482,758.70",
+      "D": "P 5,194,468.70"
     },
     "correct": "C",
-    "reason": "Buying commission is not added to the price actually paid or payable; only selling commissions and brokerage fees are added."
+    "reason": "Landed Cost, before VAT, is the sum of the Dutiable Value, Customs Duty, and total miscellaneous expenses: Landed Cost = DV + Duty + Misc. Expenses = P 5,282,290.00 + P 158,468.70 + P 42,000.00 = P 5,482,758.70."
   },
   "85": {
-    "question": "In determining customs value using Method Five may the Bureau of Customs require or compel any person not residing in the Philippines to produce for examination, or to allow access to, any account or other record for the purpose of determining a computed value?",
+    "question": "GREENLAND Pharma Corp. imported a shipment of pharmaceutical raw materials with a FOB value of $88,000.00. The bill of lading shows freight charges of $4,200.00, and the insurance premium per the insurance certificate is $880.00. The prevailing rate of exchange is P56.7500/$1.00. The applicable rate of duty is 3%, and total miscellaneous expenses (arrastre charges, wharfage dues, customs documentary stamp tax, brokerage fee, and import processing charge) amount to P42,000.00. Compute the total Value-Added Tax (VAT) due on the importation.",
     "choices": {
-      "A": "Yes, provided that the request is done through proper diplomatic channels.",
-      "B": "Yes, provided that the importer agrees.",
-      "C": "Yes, provided that the Secretary of Finance approves such request.",
-      "D": "No"
+      "A": "P 633,874.80",
+      "B": "P 652,891.04",
+      "C": "P 548,275.87",
+      "D": "P 657,931.04"
     },
     "correct": "D",
-    "reason": "The BOC cannot compel persons not residing in the Philippines to produce records for Method Five determination."
+    "reason": "VAT on importation is 12% of the sum of the Dutiable Value, Customs Duty, and miscellaneous expenses: VAT = 12% x (DV + Duty + Misc.) = 12% x P 5,482,758.70 = P 657,931.04."
   },
   "86": {
-    "question": "Which of the following is not a test value for purposes of determining whether in a sale between related parties the transaction value shall be accepted as the dutiable value?",
+    "question": "BLUE WAVE Seafoods Inc. imported a shipment of frozen fish fillets with a FOB value of $37,500.00. The bill of lading shows freight charges of $2,250.00, and the insurance premium per the insurance certificate is $375.00. The prevailing rate of exchange is P56.6000/$1.00. The applicable rate of duty is 5%, and total miscellaneous expenses (arrastre charges, wharfage dues, customs documentary stamp tax, brokerage fee, and import processing charge) amount to P20,500.00. As a Customs Broker, compute the Dutiable Value.",
     "choices": {
-      "A": "The transaction value in sales to unrelated buyers of identical or similar goods for export to the Philippines.",
-      "B": "The Deductive Value of identical or similar goods.",
-      "C": "The Computed Value of identical or similar goods.",
-      "D": "None of the choices."
+      "A": "P 2,271,075.00",
+      "B": "P 2,122,500.00",
+      "C": "P 2,249,850.00",
+      "D": "P 2,143,725.00"
     },
-    "correct": "D",
-    "reason": "All the listed values are test values for determining acceptability of transaction value between related parties."
+    "correct": "A",
+    "reason": "The Dutiable Value is the sum of the FOB value, freight, and insurance, converted to Philippine Peso at the prevailing rate of exchange: DV = (FOB + Freight + Insurance) x Exchange Rate = ($37,500.00 + $2,250.00 + $375.00) x P56.6000 = P 2,271,075.00."
   },
   "87": {
-    "question": "Which of the following is not relationship in the context of WTO Valuation Agreement?",
+    "question": "BLUE WAVE Seafoods Inc. imported a shipment of frozen fish fillets with a FOB value of $37,500.00. The bill of lading shows freight charges of $2,250.00, and the insurance premium per the insurance certificate is $375.00. The prevailing rate of exchange is P56.6000/$1.00. The applicable rate of duty is 5%, and total miscellaneous expenses (arrastre charges, wharfage dues, customs documentary stamp tax, brokerage fee, and import processing charge) amount to P20,500.00. Compute the total Customs Duty.",
     "choices": {
-      "A": "Together Buyer and Seller directly or indirectly control a third person",
-      "B": "Both the Buyer and Seller are directly or indirectly controlled by a third person",
-      "C": "Buyer and Seller are second cousins",
-      "D": "All are considered as relationship under WVA"
+      "A": "P 227,107.50",
+      "B": "P 113,553.75",
+      "C": "P 114,578.75",
+      "D": "P 106,125.00"
     },
-    "correct": "C",
-    "reason": "The WTO Valuation Agreement's definition of 'related persons' enumerates specific family relationships (spouse, parent-child, siblings, grandparent-grandchild, uncle/aunt-nephew/niece, in-laws), which does not include cousins. 'Second cousins' therefore falls outside the defined relationship categories."
+    "correct": "B",
+    "reason": "Customs Duty is computed by multiplying the Dutiable Value by the applicable rate of duty: Duty = DV x Rate = P 2,271,075.00 x 5% = P 113,553.75."
   },
   "88": {
-    "question": "Choose the item which may not be considered as adjustment to the price actually paid or payable",
+    "question": "BLUE WAVE Seafoods Inc. imported a shipment of frozen fish fillets with a FOB value of $37,500.00. The bill of lading shows freight charges of $2,250.00, and the insurance premium per the insurance certificate is $375.00. The prevailing rate of exchange is P56.6000/$1.00. The applicable rate of duty is 5%, and total miscellaneous expenses (arrastre charges, wharfage dues, customs documentary stamp tax, brokerage fee, and import processing charge) amount to P20,500.00. Compute the total Landed Cost (before Value-Added Tax).",
     "choices": {
-      "A": "Cost of design done in the Philippines",
-      "B": "Cost of containers",
-      "C": "Selling commission",
-      "D": "All of the above are adjustments to the price actually paid or payable"
+      "A": "P 2,384,628.75",
+      "B": "P 2,693,744.20",
+      "C": "P 2,405,128.75",
+      "D": "P 2,256,553.75"
     },
-    "correct": "A",
-    "reason": "Cost of design done in the Philippines is considered an assist but is not an adjustment to the price actually paid or payable."
+    "correct": "C",
+    "reason": "Landed Cost, before VAT, is the sum of the Dutiable Value, Customs Duty, and total miscellaneous expenses: Landed Cost = DV + Duty + Misc. Expenses = P 2,271,075.00 + P 113,553.75 + P 20,500.00 = P 2,405,128.75."
   },
   "89": {
-    "question": "In computing for Deductive Value which of the following should not be deducted from the unit price at which the imported goods or identical or similar goods are sold in the Philippines?",
+    "question": "BLUE WAVE Seafoods Inc. imported a shipment of frozen fish fillets with a FOB value of $37,500.00. The bill of lading shows freight charges of $2,250.00, and the insurance premium per the insurance certificate is $375.00. The prevailing rate of exchange is P56.6000/$1.00. The applicable rate of duty is 5%, and total miscellaneous expenses (arrastre charges, wharfage dues, customs documentary stamp tax, brokerage fee, and import processing charge) amount to P20,500.00. Compute the total Value-Added Tax (VAT) due on the importation.",
     "choices": {
-      "A": "Commissions usually paid or agreed to be paid and general expenses in connection with the sales in the Philippines of imported goods of the same class or kind",
-      "B": "The usual costs of transport and insurance associated costs incurred within the Philippines.",
-      "C": "The transport, insurance fees and other transportation expenses for the importations of the goods",
-      "D": "All of the above are considered as deductions."
+      "A": "P 272,529.00",
+      "B": "P 286,155.45",
+      "C": "P 240,512.88",
+      "D": "P 288,615.45"
     },
-    "correct": "C",
-    "reason": "Transport, insurance, and transportation expenses for importation are not deducted in Method Four; they are added before valuation."
+    "correct": "D",
+    "reason": "VAT on importation is 12% of the sum of the Dutiable Value, Customs Duty, and miscellaneous expenses: VAT = 12% x (DV + Duty + Misc.) = 12% x P 2,405,128.75 = P 288,615.45."
   },
   "90": {
-    "question": "Which of the following may be considered as Transaction Value?",
+    "question": "ROYAL CERAMICS Inc. imported a shipment of porcelain sanitary wares with a FOB value of $21,400.00. The bill of lading shows freight charges of $1,400.00, and the insurance premium per the insurance certificate is $214.00. The prevailing rate of exchange is P57.1000/$1.00. The applicable rate of duty is 10%, and total miscellaneous expenses (arrastre charges, wharfage dues, customs documentary stamp tax, brokerage fee, and import processing charge) amount to P13,800.00. As a Customs Broker, compute the Dutiable Value.",
     "choices": {
-      "A": "Purchase price on FOB Singapore basis",
-      "B": "Purchase price on CFR Manila basis",
-      "C": "Purchase price on CIF Cebu basis",
-      "D": "All of the above"
+      "A": "P 1,314,099.40",
+      "B": "P 1,221,940.00",
+      "C": "P 1,301,880.00",
+      "D": "P 1,234,159.40"
     },
-    "correct": "D",
-    "reason": "Transaction value may be based on any sale basis as long as it represents the price actually paid or payable for the goods."
+    "correct": "A",
+    "reason": "The Dutiable Value is the sum of the FOB value, freight, and insurance, converted to Philippine Peso at the prevailing rate of exchange: DV = (FOB + Freight + Insurance) x Exchange Rate = ($21,400.00 + $1,400.00 + $214.00) x P57.1000 = P 1,314,099.40."
   },
   "91": {
-    "question": "There is no publication of exchange rate on a Good Friday. What shall be the applicable exchange rate for that day?",
+    "question": "ROYAL CERAMICS Inc. imported a shipment of porcelain sanitary wares with a FOB value of $21,400.00. The bill of lading shows freight charges of $1,400.00, and the insurance premium per the insurance certificate is $214.00. The prevailing rate of exchange is P57.1000/$1.00. The applicable rate of duty is 10%, and total miscellaneous expenses (arrastre charges, wharfage dues, customs documentary stamp tax, brokerage fee, and import processing charge) amount to P13,800.00. Compute the total Customs Duty.",
     "choices": {
-      "A": "Rate that shall be published following Monday",
-      "B": "Rate published Thursday before Good Friday",
-      "C": "Rate published Friday before Holy Week",
-      "D": "None of the choices"
+      "A": "P 262,819.88",
+      "B": "P 131,409.94",
+      "C": "P 132,789.94",
+      "D": "P 122,194.00"
     },
     "correct": "B",
-    "reason": "When no rate is published on a holiday, the rate published on the last working day before the holiday (Thursday) applies."
+    "reason": "Customs Duty is computed by multiplying the Dutiable Value by the applicable rate of duty: Duty = DV x Rate = P 1,314,099.40 x 10% = P 131,409.94."
   },
   "92": {
-    "question": "The GAAP applicable in case of Method Five.",
+    "question": "ROYAL CERAMICS Inc. imported a shipment of porcelain sanitary wares with a FOB value of $21,400.00. The bill of lading shows freight charges of $1,400.00, and the insurance premium per the insurance certificate is $214.00. The prevailing rate of exchange is P57.1000/$1.00. The applicable rate of duty is 10%, and total miscellaneous expenses (arrastre charges, wharfage dues, customs documentary stamp tax, brokerage fee, and import processing charge) amount to P13,800.00. Compute the total Landed Cost (before Value-Added Tax).",
     "choices": {
-      "A": "GAAP as determined by the Bureau of Customs.",
-      "B": "GAAP in the Philippines.",
-      "C": "GAAP in the exporting country.",
-      "D": "GAAP as chosen by the importer."
+      "A": "P 1,445,509.34",
+      "B": "P 1,634,426.46",
+      "C": "P 1,459,309.34",
+      "D": "P 1,367,149.94"
     },
     "correct": "C",
-    "reason": "In Method Five (Computed Value), the GAAP of the exporting country shall be used."
+    "reason": "Landed Cost, before VAT, is the sum of the Dutiable Value, Customs Duty, and total miscellaneous expenses: Landed Cost = DV + Duty + Misc. Expenses = P 1,314,099.40 + P 131,409.94 + P 13,800.00 = P 1,459,309.34."
   },
   "93": {
-    "question": "A Filipino importer provided assist in the form of design which was procured from a French designer based in Germany. What GAAP shall be used to value the assist?",
+    "question": "ROYAL CERAMICS Inc. imported a shipment of porcelain sanitary wares with a FOB value of $21,400.00. The bill of lading shows freight charges of $1,400.00, and the insurance premium per the insurance certificate is $214.00. The prevailing rate of exchange is P57.1000/$1.00. The applicable rate of duty is 10%, and total miscellaneous expenses (arrastre charges, wharfage dues, customs documentary stamp tax, brokerage fee, and import processing charge) amount to P13,800.00. Compute the total Value-Added Tax (VAT) due on the importation.",
     "choices": {
-      "A": "None as design is an intangible and therefore not considered as mandatory addition. As a rule intangibles are not subject to payment of customs duty.",
-      "B": "GAAP in France as the designer is a French national.",
-      "C": "GAAP in Germany the place where the design was made.",
-      "D": "GAAP in the Philippines which is the importing country."
+      "A": "P 157,691.93",
+      "B": "P 173,461.12",
+      "C": "P 145,930.93",
+      "D": "P 175,117.12"
     },
-    "correct": "C",
-    "reason": "The assist (design) shall be valued using GAAP in the country where the design was produced (Germany)."
+    "correct": "D",
+    "reason": "VAT on importation is 12% of the sum of the Dutiable Value, Customs Duty, and miscellaneous expenses: VAT = 12% x (DV + Duty + Misc.) = 12% x P 1,459,309.34 = P 175,117.12."
   },
   "94": {
-    "question": "The transaction value of the imported goods is based on PAPP for those goods when sold for export to the Philippines. What shall be the tax treatment when there is sale by a free zone locator to the customs territory for consumption?",
+    "question": "SILVERLINE Paper Mills imported a shipment of kraft paper rolls with a FOB value of $29,800.00. The bill of lading shows freight charges of $1,950.00, and the insurance premium per the insurance certificate is $298.00. The prevailing rate of exchange is P56.8500/$1.00. The applicable rate of duty is 7%, and total miscellaneous expenses (arrastre charges, wharfage dues, customs documentary stamp tax, brokerage fee, and import processing charge) amount to P15,900.00. As a Customs Broker, compute the Dutiable Value.",
     "choices": {
-      "A": "The transaction value between the free zone and buyer in the customs territory shall be used.",
-      "B": "The transaction value is not applicable as the sale is within the Philippines.",
-      "C": "The transaction value of the raw materials when admitted into the free zone.",
-      "D": "The transaction value as determined by the Import Assessment Service (IAS)."
+      "A": "P 1,821,928.80",
+      "B": "P 1,694,130.00",
+      "C": "P 1,804,987.50",
+      "D": "P 1,711,071.30"
     },
     "correct": "A",
-    "reason": "When goods are withdrawn from a free zone into the customs territory, the transaction value between the free zone locator and the buyer in the customs territory shall be used."
+    "reason": "The Dutiable Value is the sum of the FOB value, freight, and insurance, converted to Philippine Peso at the prevailing rate of exchange: DV = (FOB + Freight + Insurance) x Exchange Rate = ($29,800.00 + $1,950.00 + $298.00) x P56.8500 = P 1,821,928.80."
   },
   "95": {
-    "question": "Is there sale for export for time charter transaction between a ship owner and a domestic vessel operator?",
+    "question": "SILVERLINE Paper Mills imported a shipment of kraft paper rolls with a FOB value of $29,800.00. The bill of lading shows freight charges of $1,950.00, and the insurance premium per the insurance certificate is $298.00. The prevailing rate of exchange is P56.8500/$1.00. The applicable rate of duty is 7%, and total miscellaneous expenses (arrastre charges, wharfage dues, customs documentary stamp tax, brokerage fee, and import processing charge) amount to P15,900.00. Compute the total Customs Duty.",
     "choices": {
-      "A": "Yes, as there is outflow of foreign exchange in the transaction.",
-      "B": "No, as the title of ownership of the vessel remains with the ship owner.",
-      "C": "No, as the vessel will not be engaged in foreign trade.",
-      "D": "Yes, as the vessel will travel from a foreign port to a Philippine port."
+      "A": "P 255,070.03",
+      "B": "P 127,535.02",
+      "C": "P 128,648.02",
+      "D": "P 118,589.10"
     },
     "correct": "B",
-    "reason": "In a time charter, ownership of the vessel remains with the ship owner; therefore, there is no sale for export."
+    "reason": "Customs Duty is computed by multiplying the Dutiable Value by the applicable rate of duty: Duty = DV x Rate = P 1,821,928.80 x 7% = P 127,535.02."
   },
   "96": {
-    "question": "Filipino importer supplied used capital equipment as an assist to a foreign supplier. The capital equipment was previously imported from Germany brand new. How shall the equipment be valued?",
+    "question": "SILVERLINE Paper Mills imported a shipment of kraft paper rolls with a FOB value of $29,800.00. The bill of lading shows freight charges of $1,950.00, and the insurance premium per the insurance certificate is $298.00. The prevailing rate of exchange is P56.8500/$1.00. The applicable rate of duty is 7%, and total miscellaneous expenses (arrastre charges, wharfage dues, customs documentary stamp tax, brokerage fee, and import processing charge) amount to P15,900.00. Compute the total Landed Cost (before Value-Added Tax).",
     "choices": {
-      "A": "TV when the capital equipment was imported by the Filipino importer.",
-      "B": "Total cost of the capital equipment.",
-      "C": "Total cost of the equipment minus depreciation.",
-      "D": "TV of the capital equipment as determined by the customs authorities of foreign supplier."
+      "A": "P 1,949,463.82",
+      "B": "P 2,201,207.47",
+      "C": "P 1,965,363.82",
+      "D": "P 1,837,565.02"
     },
     "correct": "C",
-    "reason": "Used capital equipment supplied as an assist shall be valued at its total cost minus depreciation."
+    "reason": "Landed Cost, before VAT, is the sum of the Dutiable Value, Customs Duty, and total miscellaneous expenses: Landed Cost = DV + Duty + Misc. Expenses = P 1,821,928.80 + P 127,535.02 + P 15,900.00 = P 1,965,363.82."
   },
   "97": {
-    "question": "Is letter of credit amount always equal to the price actually paid or payable?",
+    "question": "SILVERLINE Paper Mills imported a shipment of kraft paper rolls with a FOB value of $29,800.00. The bill of lading shows freight charges of $1,950.00, and the insurance premium per the insurance certificate is $298.00. The prevailing rate of exchange is P56.8500/$1.00. The applicable rate of duty is 7%, and total miscellaneous expenses (arrastre charges, wharfage dues, customs documentary stamp tax, brokerage fee, and import processing charge) amount to P15,900.00. Compute the total Value-Added Tax (VAT) due on the importation.",
     "choices": {
-      "A": "Yes, as the amount in the letter of credit represents the agreed price between the buyer and the seller.",
-      "B": "Not necessarily always.",
-      "C": "No, because mandatory adjustments have to be considered.",
-      "D": "None of the choices."
+      "A": "P 218,631.46",
+      "B": "P 233,935.66",
+      "C": "P 196,536.38",
+      "D": "P 235,843.66"
     },
-    "correct": "C",
-    "reason": "The LC amount is not always equal to the price actually paid or payable because mandatory adjustments (commissions, assists, etc.) must be added."
+    "correct": "D",
+    "reason": "VAT on importation is 12% of the sum of the Dutiable Value, Customs Duty, and miscellaneous expenses: VAT = 12% x (DV + Duty + Misc.) = 12% x P 1,965,363.82 = P 235,843.66."
   },
   "98": {
-    "question": "In a Free Carrier (FCA) delivery to a third person which of the following is to be considered as an Adjustment to the PAPP?",
+    "question": "TRANSGLOBAL Machinery Corp. imported a shipment of industrial sewing machines with a FOB value of $46,500.00. The bill of lading shows freight charges of $2,800.00, and the insurance premium per the insurance certificate is $465.00. The prevailing rate of exchange is P57.3000/$1.00. The applicable rate of duty is 3%, and total miscellaneous expenses (arrastre charges, wharfage dues, customs documentary stamp tax, brokerage fee, and import processing charge) amount to P24,750.00. As a Customs Broker, compute the Dutiable Value.",
     "choices": {
-      "A": "Inland transport cost from seller's place to the delivery point.",
-      "B": "Export customs clearance.",
-      "C": "Unloading cost incurred at the place of delivery.",
-      "D": "Inland marine to cover risk from supplier's place to place of delivery."
+      "A": "P 2,851,534.50",
+      "B": "P 2,664,450.00",
+      "C": "P 2,824,890.00",
+      "D": "P 2,691,094.50"
     },
     "correct": "A",
-    "reason": "Inland transport cost from seller's place to the delivery point is an adjustment to the PAPP in FCA transactions."
+    "reason": "The Dutiable Value is the sum of the FOB value, freight, and insurance, converted to Philippine Peso at the prevailing rate of exchange: DV = (FOB + Freight + Insurance) x Exchange Rate = ($46,500.00 + $2,800.00 + $465.00) x P57.3000 = P 2,851,534.50."
   },
   "99": {
-    "question": "Which of the following cost elements is not an Adjustment to the PAPP in a FCA transaction where the place of delivery is the supplier's factory:",
+    "question": "TRANSGLOBAL Machinery Corp. imported a shipment of industrial sewing machines with a FOB value of $46,500.00. The bill of lading shows freight charges of $2,800.00, and the insurance premium per the insurance certificate is $465.00. The prevailing rate of exchange is P57.3000/$1.00. The applicable rate of duty is 3%, and total miscellaneous expenses (arrastre charges, wharfage dues, customs documentary stamp tax, brokerage fee, and import processing charge) amount to P24,750.00. Compute the total Customs Duty.",
     "choices": {
-      "A": "Cost of loading to the collecting vehicle.",
-      "B": "Inland transport cost at the country of exportation.",
-      "C": "Inland marine at the country of exportation.",
-      "D": "Cost of discharging from the collecting vehicle."
+      "A": "P 171,092.07",
+      "B": "P 85,546.04",
+      "C": "P 86,288.54",
+      "D": "P 79,933.50"
     },
-    "correct": "D",
-    "reason": "Cost of discharging from the collecting vehicle is not an adjustment to the PAPP as it occurs after delivery."
+    "correct": "B",
+    "reason": "Customs Duty is computed by multiplying the Dutiable Value by the applicable rate of duty: Duty = DV x Rate = P 2,851,534.50 x 3% = P 85,546.04."
   },
   "100": {
-    "question": "Which of the following is not an Adjustment to the PAPP?",
+    "question": "TRANSGLOBAL Machinery Corp. imported a shipment of industrial sewing machines with a FOB value of $46,500.00. The bill of lading shows freight charges of $2,800.00, and the insurance premium per the insurance certificate is $465.00. The prevailing rate of exchange is P57.3000/$1.00. The applicable rate of duty is 3%, and total miscellaneous expenses (arrastre charges, wharfage dues, customs documentary stamp tax, brokerage fee, and import processing charge) amount to P24,750.00. Compute the total Landed Cost (before Value-Added Tax).",
     "choices": {
-      "A": "Cost of design done in a third country.",
-      "B": "Cost of design at the country of importation the design of which is supplied to the foreign supplier.",
-      "C": "Selling commission.",
-      "D": "Cost of raw materials produced at the country of importation and supplied to the foreign supplier."
+      "A": "P 2,937,080.54",
+      "B": "P 3,317,250.20",
+      "C": "P 2,961,830.54",
+      "D": "P 2,774,746.04"
     },
-    "correct": "B",
-    "reason": "Cost of design at the country of importation is not an adjustment to the PAPP; it is an assist but not an adjustment."
+    "correct": "C",
+    "reason": "Landed Cost, before VAT, is the sum of the Dutiable Value, Customs Duty, and total miscellaneous expenses: Landed Cost = DV + Duty + Misc. Expenses = P 2,851,534.50 + P 85,546.04 + P 24,750.00 = P 2,961,830.54."
   },
   "101": {
-    "question": "In determining the dutiable value using Method Five the information needed are supplied by the foreign supplier. What are the two (2) important considerations that must be considered if the District Collector would want to verify the supplied information at the country of exportation?",
+    "question": "TRANSGLOBAL Machinery Corp. imported a shipment of industrial sewing machines with a FOB value of $46,500.00. The bill of lading shows freight charges of $2,800.00, and the insurance premium per the insurance certificate is $465.00. The prevailing rate of exchange is P57.3000/$1.00. The applicable rate of duty is 3%, and total miscellaneous expenses (arrastre charges, wharfage dues, customs documentary stamp tax, brokerage fee, and import processing charge) amount to P24,750.00. Compute the total Value-Added Tax (VAT) due on the importation.",
     "choices": {
-      "A": "Importer agrees to the verification and advance notice to the government of the country of exportation and no objection is raised by that government.",
-      "B": "Importer agrees to the verification and the verification must be done at the country of exportation by the Philippine Consul General assigned to that country.",
-      "C": "The Philippine Foreign Affairs Secretary must issue a note verbale to the Ambassador assigned to the Philippines by the country of exportation.",
-      "D": "The District Collector cannot make any verification because custom law may only be enforced within the Philippine territory."
+      "A": "P 342,184.14",
+      "B": "P 352,449.66",
+      "C": "P 296,183.05",
+      "D": "P 355,419.66"
     },
-    "correct": "A",
-    "reason": "Verification in the exporting country requires importer agreement and advance notice to the exporting government with no objection raised."
+    "correct": "D",
+    "reason": "VAT on importation is 12% of the sum of the Dutiable Value, Customs Duty, and miscellaneous expenses: VAT = 12% x (DV + Duty + Misc.) = 12% x P 2,961,830.54 = P 355,419.66."
   },
   "102": {
-    "question": "In 'D' terms transaction which of the following charges is considered as adjustment to the price actually paid or payable?",
+    "question": "MAPLE LEAF Dairy Corp. imported a shipment of powdered milk with a FOB value of $52,000.00. The bill of lading shows freight charges of $3,100.00, and the insurance premium per the insurance certificate is $520.00. The prevailing rate of exchange is P56.4000/$1.00. The applicable rate of duty is 5%, and total miscellaneous expenses (arrastre charges, wharfage dues, customs documentary stamp tax, brokerage fee, and import processing charge) amount to P26,500.00. As a Customs Broker, compute the Dutiable Value.",
     "choices": {
-      "A": "Marine cargo insurance from port of exportation to port of entry.",
-      "B": "Export clearance expenses at the country of exportation.",
-      "C": "Freight from port of exportation to port of entry.",
-      "D": "None of the choices."
+      "A": "P 3,136,968.00",
+      "B": "P 2,932,800.00",
+      "C": "P 3,107,640.00",
+      "D": "P 2,962,128.00"
     },
-    "correct": "D",
-    "reason": "In D terms, the seller bears all costs; therefore, none of these charges are adjustments to the PAPP as they are already included in the seller's price."
+    "correct": "A",
+    "reason": "The Dutiable Value is the sum of the FOB value, freight, and insurance, converted to Philippine Peso at the prevailing rate of exchange: DV = (FOB + Freight + Insurance) x Exchange Rate = ($52,000.00 + $3,100.00 + $520.00) x P56.4000 = P 3,136,968.00."
   },
   "103": {
-    "question": "Seller 'A' sent an offer sheet to Buyer 'B' for the supply of 'C' branded cosmetic products with the condition that the goods may only be sold in the Philippines through multi-level marketing (MLM). Is this an acceptable restriction for purposes of valuing the goods for customs purposes with the use of Method One?",
+    "question": "MAPLE LEAF Dairy Corp. imported a shipment of powdered milk with a FOB value of $52,000.00. The bill of lading shows freight charges of $3,100.00, and the insurance premium per the insurance certificate is $520.00. The prevailing rate of exchange is P56.4000/$1.00. The applicable rate of duty is 5%, and total miscellaneous expenses (arrastre charges, wharfage dues, customs documentary stamp tax, brokerage fee, and import processing charge) amount to P26,500.00. Compute the total Customs Duty.",
     "choices": {
-      "A": "No, because it restricts the disposition of the goods.",
-      "B": "Yes, because it is an acceptable restriction as it does not affect the value of the goods.",
-      "C": "No, because the condition is such that the 'A' has control over the goods even if already delivered to 'B'.",
-      "D": "Any of the choices, if there is no portion of the subsequent proceeds in the resale of the goods that will accrue to the benefit of 'A'."
+      "A": "P 313,696.80",
+      "B": "P 156,848.40",
+      "C": "P 158,173.40",
+      "D": "P 146,640.00"
     },
     "correct": "B",
-    "reason": "A restriction that limits the method of resale but does not substantially affect the value of the goods is acceptable under Method One."
+    "reason": "Customs Duty is computed by multiplying the Dutiable Value by the applicable rate of duty: Duty = DV x Rate = P 3,136,968.00 x 5% = P 156,848.40."
   },
   "104": {
-    "question": "What shall generally be considered for the use of Method Five in determining customs value?",
+    "question": "MAPLE LEAF Dairy Corp. imported a shipment of powdered milk with a FOB value of $52,000.00. The bill of lading shows freight charges of $3,100.00, and the insurance premium per the insurance certificate is $520.00. The prevailing rate of exchange is P56.4000/$1.00. The applicable rate of duty is 5%, and total miscellaneous expenses (arrastre charges, wharfage dues, customs documentary stamp tax, brokerage fee, and import processing charge) amount to P26,500.00. Compute the total Landed Cost (before Value-Added Tax).",
     "choices": {
-      "A": "That there is relationship between buyer and seller.",
-      "B": "That the Philippines has diplomatic relationship with the government of the seller.",
-      "C": "That the Department of Foreign Affairs (DFA) will be involved if there would be issues with the foreign seller.",
-      "D": "All of the choices."
+      "A": "P 3,293,816.40",
+      "B": "P 3,718,754.37",
+      "C": "P 3,320,316.40",
+      "D": "P 3,116,148.40"
     },
-    "correct": "A",
-    "reason": "Method Five (Computed Value) is generally used when there is a relationship between buyer and seller, or when other methods are not applicable."
+    "correct": "C",
+    "reason": "Landed Cost, before VAT, is the sum of the Dutiable Value, Customs Duty, and total miscellaneous expenses: Landed Cost = DV + Duty + Misc. Expenses = P 3,136,968.00 + P 156,848.40 + P 26,500.00 = P 3,320,316.40."
   },
   "105": {
-    "question": "For purposes of using Method Four to determine the customs value of an importation of importer 'A' which is still in customs custody may a previous importation of 'A' of the same goods being sold at the customs territory be used?",
+    "question": "MAPLE LEAF Dairy Corp. imported a shipment of powdered milk with a FOB value of $52,000.00. The bill of lading shows freight charges of $3,100.00, and the insurance premium per the insurance certificate is $520.00. The prevailing rate of exchange is P56.4000/$1.00. The applicable rate of duty is 5%, and total miscellaneous expenses (arrastre charges, wharfage dues, customs documentary stamp tax, brokerage fee, and import processing charge) amount to P26,500.00. Compute the total Value-Added Tax (VAT) due on the importation.",
     "choices": {
-      "A": "No, as this would constitute conflict of interest.",
-      "B": "No, as this is not in the rules of the WTO Valuation Agreement (WVA).",
-      "C": "Yes, provided that the buyer in the customs territory is not related to 'A'.",
-      "D": "It depends on the nature of the goods as per determination by the Commissioner of Customs."
-    },
-    "correct": "C",
-    "reason": "A previous importation of the same goods by the same importer may be used for Method Four, provided the buyer in the customs territory is not related to the seller."
-  },
-  "106": {
-    "question": "JOHN RUIZZEL, Inc. imported 3,000 units of Ceramic Flower Vase at CIF price of $15.00 per unit from seller ELAYCA Trading in China. After subsequent resale, JOHN RUIZZEL, Inc. will remit to ELAYCA Trading the equivalent to 5% of the agreed CIF price. Furthermore, JOHN RUIZZEL, Inc. will pay commission to his agent that arranged the sale between the buyer and seller in the amount of $5,000.00. However, JOHN RUIZZEL, Inc. decided to supply the moulds amounting to 3,000.00 needed by ELAYCA Trading for the production of the said Ceramic Flower Vase but since JOHN RUIZZEL, Inc. insisted as that it was their importation, it is provided free of charge. Compute for the total Transaction Value under method 1 if the exchange rate is P50.00/US1.00.",
-    "choices": {
-      "A": "P 2,762,500.00",
-      "B": "P 2,512,500.00",
-      "C": "P 2,362,500.00",
-      "D": "P 2,250,000.00"
-    },
-    "correct": "B",
-    "reason": "CIF = 3,000 x $15.00 = $45,000. Addition of 5% of CIF remitted to the seller after resale = $2,250. Moulds supplied free of charge (assist) = $3,000. The $5,000 paid to JOHN RUIZZEL's own agent for arranging/sourcing the purchase is a buying commission, which is excluded from the transaction value. Total = $45,000 + $2,250 + $3,000 = $50,250 x P50.00 = P2,512,500.00."
-  },
-  "107": {
-    "question": "A shipment of rice consigned to NFA arrived at Port of Cebu with total FOB value of $ 15,000.00. The freight charges per Bill Lading shows $1,200.00. Compute for the dutiable freight?",
-    "choices": {
-      "A": "$ 1,500.00",
-      "B": "$ 1,200.00",
-      "C": "$ 1,300.00",
-      "D": "$ 1,620.00"
-    },
-    "correct": "B",
-    "reason": "Dutiable freight is the actual freight charge shown on the Bill of Lading: $1,200.00."
-  },
-  "108": {
-    "question": "LEEN DEE Enterprise imported 500 bottles of Jack Daniel's Whiskey with total CIF value of $ 16,600.00. The commercial invoice shows freight charges and insurance of 1,000.00 and 600.00, respectively. Compute for the dutiable insurance.",
-    "choices": {
-      "A": "$ 300.00",
-      "B": "$ 305.89",
-      "C": "$ 500.00",
-      "D": "$ 600.00"
+      "A": "P 376,436.16",
+      "B": "P 395,257.97",
+      "C": "P 332,031.64",
+      "D": "P 398,437.97"
     },
     "correct": "D",
-    "reason": "Dutiable insurance is the actual insurance shown on the invoice: $600.00."
+    "reason": "VAT on importation is 12% of the sum of the Dutiable Value, Customs Duty, and miscellaneous expenses: VAT = 12% x (DV + Duty + Misc.) = 12% x P 3,320,316.40 = P 398,437.97."
+  },
+  "106": {
+    "question": "ORIENT EXPRESS Toys Inc. imported a shipment of assorted plastic toys with a FOB value of $14,900.00. The bill of lading shows freight charges of $950.00, and the insurance premium per the insurance certificate is $149.00. The prevailing rate of exchange is P57.0000/$1.00. The applicable rate of duty is 15%, and total miscellaneous expenses (arrastre charges, wharfage dues, customs documentary stamp tax, brokerage fee, and import processing charge) amount to P10,100.00. As a Customs Broker, compute the Dutiable Value.",
+    "choices": {
+      "A": "P 911,943.00",
+      "B": "P 849,300.00",
+      "C": "P 903,450.00",
+      "D": "P 857,793.00"
+    },
+    "correct": "A",
+    "reason": "The Dutiable Value is the sum of the FOB value, freight, and insurance, converted to Philippine Peso at the prevailing rate of exchange: DV = (FOB + Freight + Insurance) x Exchange Rate = ($14,900.00 + $950.00 + $149.00) x P57.0000 = P 911,943.00."
+  },
+  "107": {
+    "question": "ORIENT EXPRESS Toys Inc. imported a shipment of assorted plastic toys with a FOB value of $14,900.00. The bill of lading shows freight charges of $950.00, and the insurance premium per the insurance certificate is $149.00. The prevailing rate of exchange is P57.0000/$1.00. The applicable rate of duty is 15%, and total miscellaneous expenses (arrastre charges, wharfage dues, customs documentary stamp tax, brokerage fee, and import processing charge) amount to P10,100.00. Compute the total Customs Duty.",
+    "choices": {
+      "A": "P 273,582.90",
+      "B": "P 136,791.45",
+      "C": "P 138,306.45",
+      "D": "P 127,395.00"
+    },
+    "correct": "B",
+    "reason": "Customs Duty is computed by multiplying the Dutiable Value by the applicable rate of duty: Duty = DV x Rate = P 911,943.00 x 15% = P 136,791.45."
+  },
+  "108": {
+    "question": "ORIENT EXPRESS Toys Inc. imported a shipment of assorted plastic toys with a FOB value of $14,900.00. The bill of lading shows freight charges of $950.00, and the insurance premium per the insurance certificate is $149.00. The prevailing rate of exchange is P57.0000/$1.00. The applicable rate of duty is 15%, and total miscellaneous expenses (arrastre charges, wharfage dues, customs documentary stamp tax, brokerage fee, and import processing charge) amount to P10,100.00. Compute the total Landed Cost (before Value-Added Tax).",
+    "choices": {
+      "A": "P 1,048,734.45",
+      "B": "P 1,185,894.58",
+      "C": "P 1,058,834.45",
+      "D": "P 996,191.45"
+    },
+    "correct": "C",
+    "reason": "Landed Cost, before VAT, is the sum of the Dutiable Value, Customs Duty, and total miscellaneous expenses: Landed Cost = DV + Duty + Misc. Expenses = P 911,943.00 + P 136,791.45 + P 10,100.00 = P 1,058,834.45."
   },
   "109": {
-    "question": "LANCE BERNALDO Inc. imported 4x40' STC: Black Shoes with total gross weight of 2,000 kgs. The invoice shows CIP value of 14,500.00. The freight charges and insurance indicated in the entry is 1,200.00 and $600.00 respectively. How much is the dutiable freight if the IATA freight rate is P 0.90 per kg?",
+    "question": "ORIENT EXPRESS Toys Inc. imported a shipment of assorted plastic toys with a FOB value of $14,900.00. The bill of lading shows freight charges of $950.00, and the insurance premium per the insurance certificate is $149.00. The prevailing rate of exchange is P57.0000/$1.00. The applicable rate of duty is 15%, and total miscellaneous expenses (arrastre charges, wharfage dues, customs documentary stamp tax, brokerage fee, and import processing charge) amount to P10,100.00. Compute the total Value-Added Tax (VAT) due on the importation.",
     "choices": {
-      "A": "$ 1,200.00",
-      "B": "$ 1,000.00",
-      "C": "$ 1,260.00",
-      "D": "$ 1,100.00"
+      "A": "P 109,433.16",
+      "B": "P 125,848.13",
+      "C": "P 105,883.45",
+      "D": "P 127,060.13"
     },
-    "correct": "A",
-    "reason": "Dutiable freight is the freight indicated in the entry: $1,200.00."
+    "correct": "D",
+    "reason": "VAT on importation is 12% of the sum of the Dutiable Value, Customs Duty, and miscellaneous expenses: VAT = 12% x (DV + Duty + Misc.) = 12% x P 1,058,834.45 = P 127,060.13."
   },
   "110": {
-    "question": "A shipment of 1x20' STC: Wall Clocks imported by RUBINAS Co. arrived at Port of Davao with total FOB value of $ 10,000.00. The freight charges per Bill of Lading paid by RUBINAS Co. is amounting to $ 1,000.00. The RUBINAS Co. also provides local insurance worth P 15,000.00 without certification and official receipt. The rate of exchange is P 40.00/$1.00. How much is the dutiable insurance?",
+    "question": "NIPPON TRADE Corp. imported a shipment of automotive spare parts with a FOB value of ¥1,850,000.00. The bill of lading shows freight charges of ¥95,000.00, and the insurance premium per the insurance certificate is ¥18,500.00. The prevailing rate of exchange is P0.3850/¥1.00. The applicable rate of duty is 10%, and total miscellaneous expenses (arrastre charges, wharfage dues, customs documentary stamp tax, brokerage fee, and import processing charge) amount to P16,000.00. As a Customs Broker, compute the Dutiable Value.",
     "choices": {
-      "A": "$ 375.00",
-      "B": "$ 300.00",
-      "C": "$ 200.00",
-      "D": "$ 275.00"
+      "A": "P 755,947.50",
+      "B": "P 712,250.00",
+      "C": "P 748,825.00",
+      "D": "P 719,372.50"
     },
     "correct": "A",
-    "reason": "Local insurance without certification = 15,000/40 = $375. This is the dutiable insurance."
+    "reason": "The Dutiable Value is the sum of the FOB value, freight, and insurance, converted to Philippine Peso at the prevailing rate of exchange: DV = (FOB + Freight + Insurance) x Exchange Rate = (¥1,850,000.00 + ¥95,000.00 + ¥18,500.00) x P0.3850 = P 755,947.50."
   },
   "111": {
-    "question": "A shipment of general cargo arrived at MICP with total FOB value of $ 15,000.00. The freight charges indicated on the SAD is 1,100.00. The freight charges per Gross Conference Rate is of 1,600.00. How much is the dutiable freight?",
+    "question": "NIPPON TRADE Corp. imported a shipment of automotive spare parts with a FOB value of ¥1,850,000.00. The bill of lading shows freight charges of ¥95,000.00, and the insurance premium per the insurance certificate is ¥18,500.00. The prevailing rate of exchange is P0.3850/¥1.00. The applicable rate of duty is 10%, and total miscellaneous expenses (arrastre charges, wharfage dues, customs documentary stamp tax, brokerage fee, and import processing charge) amount to P16,000.00. Compute the total Customs Duty.",
     "choices": {
-      "A": "$ 1,100.00",
-      "B": "$ 1,000.00",
-      "C": "$ 1,200.00",
-      "D": "$ 1,120.00"
+      "A": "P 151,189.50",
+      "B": "P 75,594.75",
+      "C": "P 77,194.75",
+      "D": "P 71,225.00"
     },
-    "correct": "A",
-    "reason": "Dutiable freight is the freight indicated on the SAD: $1,100.00."
+    "correct": "B",
+    "reason": "Customs Duty is computed by multiplying the Dutiable Value by the applicable rate of duty: Duty = DV x Rate = P 755,947.50 x 10% = P 75,594.75."
   },
   "112": {
-    "question": "A shipment of general cargo arrived at Port of Cebu with total FOB value of $ 28,000.00. The importer provides domestic insurance of P 20,750.00 without certification and official receipt. The Freight per bill of lading is $ 1,500.00. The rate of exchange is P 41.50/$1.00. How much is the dutiable freight?",
+    "question": "NIPPON TRADE Corp. imported a shipment of automotive spare parts with a FOB value of ¥1,850,000.00. The bill of lading shows freight charges of ¥95,000.00, and the insurance premium per the insurance certificate is ¥18,500.00. The prevailing rate of exchange is P0.3850/¥1.00. The applicable rate of duty is 10%, and total miscellaneous expenses (arrastre charges, wharfage dues, customs documentary stamp tax, brokerage fee, and import processing charge) amount to P16,000.00. Compute the total Landed Cost (before Value-Added Tax).",
     "choices": {
-      "A": "$ 500.00",
-      "B": "$ 560.00",
-      "C": "$ 1,500.00",
-      "D": "$ 1,000.00"
+      "A": "P 831,542.25",
+      "B": "P 949,247.32",
+      "C": "P 847,542.25",
+      "D": "P 803,844.75"
     },
     "correct": "C",
-    "reason": "Dutiable freight is the freight shown on the Bill of Lading: $1,500.00."
+    "reason": "Landed Cost, before VAT, is the sum of the Dutiable Value, Customs Duty, and total miscellaneous expenses: Landed Cost = DV + Duty + Misc. Expenses = P 755,947.50 + P 75,594.75 + P 16,000.00 = P 847,542.25."
   },
   "113": {
-    "question": "DAVID MARIANO Inc. imported 1x40' STC: 300 pairs of Basketball Shoes from Xiamen, China with total FOB value of 20,000.00. The freight per Bill of Lading shows 1,300.00. DAVID MARIANO procured local insurance amounting to P 21,000.00 without certification and O.R. How much is the total sum of dutiable freight and insurance if the exchange rate at the date of importation is P 50.00/$1.00?",
+    "question": "NIPPON TRADE Corp. imported a shipment of automotive spare parts with a FOB value of ¥1,850,000.00. The bill of lading shows freight charges of ¥95,000.00, and the insurance premium per the insurance certificate is ¥18,500.00. The prevailing rate of exchange is P0.3850/¥1.00. The applicable rate of duty is 10%, and total miscellaneous expenses (arrastre charges, wharfage dues, customs documentary stamp tax, brokerage fee, and import processing charge) amount to P16,000.00. Compute the total Value-Added Tax (VAT) due on the importation.",
     "choices": {
-      "A": "$ 1,300.00",
-      "B": "$ 420.00",
-      "C": "$ 1,720.00",
-      "D": "$ 2,220.00"
+      "A": "P 90,713.70",
+      "B": "P 99,785.07",
+      "C": "P 84,754.23",
+      "D": "P 101,705.07"
     },
-    "correct": "C",
-    "reason": "Freight = $1,300. Insurance = 21,000/50 = $420. Total = $1,720."
+    "correct": "D",
+    "reason": "VAT on importation is 12% of the sum of the Dutiable Value, Customs Duty, and miscellaneous expenses: VAT = 12% x (DV + Duty + Misc.) = 12% x P 847,542.25 = P 101,705.07."
   },
   "114": {
-    "question": "DANIELLA MOPAS Inc. imported 1x40' STC: Cotton Yarns from Guangzhou, China. The invoice shows FOB value of $ 14,500.00. The entry shows insurance of total 280.00. The freight charges indicated in the Bill of Lading is 1,500.00. Compute for the dutiable insurance.",
+    "question": "EURO DESIGNS Inc. imported a shipment of leather handbags with a FOB value of €22,500.00. The bill of lading shows freight charges of €1,200.00, and the insurance premium per the insurance certificate is €225.00. The prevailing rate of exchange is P61.5000/€1.00. The applicable rate of duty is 15%, and total miscellaneous expenses (arrastre charges, wharfage dues, customs documentary stamp tax, brokerage fee, and import processing charge) amount to P13,200.00. As a Customs Broker, compute the Dutiable Value.",
     "choices": {
-      "A": "$ 280.00",
-      "B": "$ 1,500.00",
-      "C": "$ 290.00",
-      "D": "$ 1,700.00"
+      "A": "P 1,471,387.50",
+      "B": "P 1,383,750.00",
+      "C": "P 1,457,550.00",
+      "D": "P 1,397,587.50"
     },
     "correct": "A",
-    "reason": "Dutiable insurance is the insurance shown on the entry: $280.00."
+    "reason": "The Dutiable Value is the sum of the FOB value, freight, and insurance, converted to Philippine Peso at the prevailing rate of exchange: DV = (FOB + Freight + Insurance) x Exchange Rate = (€22,500.00 + €1,200.00 + €225.00) x P61.5000 = P 1,471,387.50."
   },
   "115": {
-    "question": "A shipment of 1x20' STC: Ethyl Alcohol arrived at Port of Batangas with total CFR value of 35,000.00. The invoice shows freight charges of 2,500.00. Importer procured local insurance premium worth P 50,000.00 with certification and O.R. presented to BOC. The freight charge per bill of lading is $ 2,400.00. Compute for the dutiable freight if the exchange rate is P50.00/$1.00?",
+    "question": "EURO DESIGNS Inc. imported a shipment of leather handbags with a FOB value of €22,500.00. The bill of lading shows freight charges of €1,200.00, and the insurance premium per the insurance certificate is €225.00. The prevailing rate of exchange is P61.5000/€1.00. The applicable rate of duty is 15%, and total miscellaneous expenses (arrastre charges, wharfage dues, customs documentary stamp tax, brokerage fee, and import processing charge) amount to P13,200.00. Compute the total Customs Duty.",
     "choices": {
-      "A": "$ 2,500.00",
-      "B": "$ 1,250.00",
-      "C": "$ 2,400.00",
-      "D": "$ 1,300.00"
+      "A": "P 441,416.25",
+      "B": "P 220,708.13",
+      "C": "P 222,688.13",
+      "D": "P 207,562.50"
     },
-    "correct": "A",
-    "reason": "Dutiable freight is the higher of the freight shown in the commercial invoice ($2,500.00) or the Bill of Lading ($2,400.00), per CMO 22-2007. Since the invoice amount is higher, it is used: $2,500.00."
+    "correct": "B",
+    "reason": "Customs Duty is computed by multiplying the Dutiable Value by the applicable rate of duty: Duty = DV x Rate = P 1,471,387.50 x 15% = P 220,708.13."
   },
   "116": {
-    "question": "A major supermarket situated at the Mall of Asia, Pasay City, Manila imported 15,000 cans of Celsius energy drinks containing sucralose as a non-caloric artificial sweetener. Which is the total specific tax, net of value added tax, if each can have volume capacity of 50 centiliters? Note: Adopted from CuBLE 2021.",
+    "question": "EURO DESIGNS Inc. imported a shipment of leather handbags with a FOB value of €22,500.00. The bill of lading shows freight charges of €1,200.00, and the insurance premium per the insurance certificate is €225.00. The prevailing rate of exchange is P61.5000/€1.00. The applicable rate of duty is 15%, and total miscellaneous expenses (arrastre charges, wharfage dues, customs documentary stamp tax, brokerage fee, and import processing charge) amount to P13,200.00. Compute the total Landed Cost (before Value-Added Tax).",
     "choices": {
-      "A": "P 90,000.00",
-      "B": "P 45,000.00",
-      "C": "P 450,000.00",
-      "D": "P 42,000.00"
+      "A": "P 1,692,095.63",
+      "B": "P 1,909,931.10",
+      "C": "P 1,705,295.63",
+      "D": "P 1,617,658.13"
     },
-    "correct": "B",
-    "reason": "Sucralose is a non-caloric sweetener, not high fructose corn syrup, so the P6.00/liter rate applies (not the P12/liter HFCS rate). 15,000 cans x 0.5L x P6.00 = P45,000.00, net of VAT."
+    "correct": "C",
+    "reason": "Landed Cost, before VAT, is the sum of the Dutiable Value, Customs Duty, and total miscellaneous expenses: Landed Cost = DV + Duty + Misc. Expenses = P 1,471,387.50 + P 220,708.13 + P 13,200.00 = P 1,705,295.63."
   },
   "117": {
-    "question": "Arriving at the Ninoy Aquino International Airport was a shipment of 300 cases powdered juice drinks containing saccharide mixture of high fructose sweetener derived from corn. Each case contains 200 tetra packs with each pack weighing 75 grams. Based on the serving instruction of dissolving each pack with 100 centiliters of water, which is the total specific tax, VAT included? Note: Adopted from CuBLE 2021.",
+    "question": "EURO DESIGNS Inc. imported a shipment of leather handbags with a FOB value of €22,500.00. The bill of lading shows freight charges of €1,200.00, and the insurance premium per the insurance certificate is €225.00. The prevailing rate of exchange is P61.5000/€1.00. The applicable rate of duty is 15%, and total miscellaneous expenses (arrastre charges, wharfage dues, customs documentary stamp tax, brokerage fee, and import processing charge) amount to P13,200.00. Compute the total Value-Added Tax (VAT) due on the importation.",
     "choices": {
-      "A": "P 360,000.00",
-      "B": "P 820,000.00",
-      "C": "P 806,400.00",
-      "D": "P 403,200.00"
+      "A": "P 176,566.50",
+      "B": "P 203,051.48",
+      "C": "P 170,529.56",
+      "D": "P 204,635.48"
     },
-    "correct": "C",
-    "reason": "Total packs = 300 x 200 = 60,000. 100cl = 1L. Tax = P12/L (sweetened beverages under TRAIN). Base tax = 60,000 x 1 x P12 = P720,000. With VAT = P806,400."
+    "correct": "D",
+    "reason": "VAT on importation is 12% of the sum of the Dutiable Value, Customs Duty, and miscellaneous expenses: VAT = 12% x (DV + Duty + Misc.) = 12% x P 1,705,295.63 = P 204,635.48."
   },
   "118": {
-    "question": "A leading convenience store imported 300 cases Full Energy Drink with Non-Caloric Sweetener of 24 cans with 50 cl per case; 450 boxes having 10 packs per box of Energen cereal beverage using pure caloric sweeteners with 2.5 dl per pack; and 300 boxes with 12 packs per box of OldTown White 3-in-1 Coffee mix of 180 ml using purely caloric sweeteners. Compute for the total excise tax of Energen Cereal Beverage, exclusive of value added tax.",
+    "question": "WESTGATE Traders agreed to purchase machinery parts under EXW terms, with an EXW value of $19,800.00. Origin charges incurred to bring the goods to the port of shipment (inland freight, export documentation, and loading onto the carrying vessel) amount to 3% of the EXW value, and these are for the Buyer's account under EXW. Compute the FOB value.",
     "choices": {
-      "A": "P 7,560.00",
-      "B": "P 6,750.00",
-      "C": "P 13,500.00",
-      "D": "P 15,120.00"
+      "A": "P 20,394.00",
+      "B": "P 19,800.00",
+      "C": "P 20,790.00",
+      "D": "P 19,206.00"
     },
-    "correct": "B",
-    "reason": "Energen: 450 boxes x 10 packs = 4,500 packs. 2.5dl = 0.25L. Tax = P6.00/L (caloric sweetener rate). Total = 4,500 x 0.25 x P6.00 = P6,750.00, exclusive of VAT."
+    "correct": "A",
+    "reason": "Since the origin charges needed to bring the goods from the Seller's premises to the port of shipment are for the Buyer's account under EXW, FOB = EXW + Origin Charges = $19,800.00 + (3% x $19,800.00) = $19,800.00 + $594.00 = $ 20,394.00."
   },
   "119": {
-    "question": "A leading convenience store imported 300 cases Full Energy Drink with Non-Caloric Sweetener of 24 cans with 50 cl per case; 450 boxes having 10 packs per box of Energen cereal beverage using pure caloric sweeteners with 2.5 dl per pack; and 300 boxes with 12 packs per box of OldTown White 3-in-1 Coffee mix of 180 ml using purely caloric sweeteners. Compute for the total excise tax of OldTown White 3-in-1 Coffee, net of VAT.",
+    "question": "Using the FOB value computed above for WESTGATE Traders' machinery parts shipment, the bill of lading shows freight charges of $1,350.00 and an insurance premium of $198.00. The prevailing exchange rate is P56.70/$1.00. As a Customs Broker, compute the Dutiable Value.",
     "choices": {
-      "A": "P 3,888.00",
-      "B": "P 4,354.56",
-      "C": "P 0.00",
-      "D": "P 7,776.00"
+      "A": "P 1,156,339.80",
+      "B": "P 1,244,111.40",
+      "C": "P 1,232,884.80",
+      "D": "P 1,122,660.00"
     },
-    "correct": "C",
-    "reason": "OldTown White 3-in-1 Coffee mix contains caloric sweeteners but is classified as coffee mix, which is exempt from sweetened beverage tax under TRAIN Law."
+    "correct": "B",
+    "reason": "Dutiable Value = (FOB + Freight + Insurance) x Exchange Rate = ($20,394.00 + $1,350.00 + $198.00) x P56.70 = P 1,244,111.40."
   },
   "120": {
-    "question": "REDHAIR Dealership, Inc. imported 1 unit of 2026-year model Ford Mustang Ecoboost powered by Internal Combustion Engine in a 1x20' with Gross Importer's Selling Price P3,862,500.00, inclusive of ET and VAT amounted to P637,500.00 while the dealer's SRP, net of ET and VAT, is P4,012,500.00. The importation by REDHAIR Dealership, Inc. has a total customs value and miscellaneous expenses of $34,500.00 and P15,750.00, respectively. The freight indicated in the bill of lading is $1,500.00 per container. Using exchange rate of P55.00/$1.00, compute for the total AVT.",
+    "question": "Mr. JR Dela Rosa imported 1 unit(s) of a brand-new subcompact sedan, with a net manufacturer's/importer's selling price (net of excise tax and VAT) of P480,000.00 per unit. Compute the total Ad Valorem Tax due.",
     "choices": {
-      "A": "P 645,000.00",
-      "B": "P 675,000.00",
-      "C": "P 665,000.00",
-      "D": "P 655,000.00"
-    },
-    "correct": "A",
-    "reason": "Net ISP = Gross ISP - ET - VAT = P3,862,500 - P637,500 = P3,225,000. AVT = 20% = P645,000."
-  },
-  "121": {
-    "question": "SABO Corporation, a car dealer in Mandaluyong imported 15 units of hybrid automobiles, 2026-year model, 7-seater, 2,000cc engine displacement. All units are of the same variant and each unit had a gross manufacturer's selling price of P1,950,000.00 inclusive of the excise tax & VAT. The dealer's suggested retail price, net of VAT and ET, amounted to P1,900,700.00 per unit while the ad valorem & value added taxes had an aggregate sum of P250,000.00 per unit. The total cost and importation had a total value of 1,728,000.00. Compute for the total taxable base to be used in determining Ad Valorem Tax.",
-    "choices": {
-      "A": "P 1,520,560.00",
-      "B": "P 1,700,000.00",
-      "C": "P 1,728,000.00",
-      "D": "P 1,920,000.00"
-    },
-    "correct": "B",
-    "reason": "Since SABO Corporation is a dealer importing the vehicles FOR SALE, the Ad Valorem Tax base is the net manufacturer's/importer's selling price, not the cost of importation (the cost-of-importation/landed-value basis applies only to imported automobiles NOT for sale). Net MSP = Gross MSP - (AVT + VAT) = P1,950,000.00 - P250,000.00 = P1,700,000.00."
-  },
-  "122": {
-    "question": "Facts Given: Total Dutiable Value: P750,000.00, Total Misc. Exp: P12,500.00. The rate of duty is 10%. As a Customs Broker, compute for the total Landed Cost.",
-    "choices": {
-      "A": "P 837,500.00",
-      "B": "P 762,500.00",
-      "C": "P 726,050.00",
-      "D": "P 835,700.00"
-    },
-    "correct": "A",
-    "reason": "Duty = 10% x P750,000 = P75,000. Landed Cost = DV + Duty + Misc = P750,000 + P75,000 + P12,500 = P837,500."
-  },
-  "123": {
-    "question": "Importation of assorted Christmas decors arrived at the MICP with a dutiable value of $32,500.00. The Bureau of Customs has ascertained that the requirements under CMO No. 22-2007 has been complied with. The arrastre charges, wharfage dues, Customs Documentary Stamps, Customs Brokerage fee and Import Processing Charge amounted to P15,250.00 and rate of duty is 10% ad valorem. Prevailing rate of exchange is P 54.50/$1.00. As a Customs Broker, compute for the total VAT.",
-    "choices": {
-      "A": "P 2,199,260.00",
-      "B": "P 235,635.00",
-      "C": "P 2,150,260.00",
-      "D": "P 250,600.00"
-    },
-    "correct": "B",
-    "reason": "VAT = 12% x (DV + Duty + Misc) = 12% x P1,963,625 = P235,635."
-  },
-  "124": {
-    "question": "The National Food Authority imported 5,000 bags of wheat flour with a total FOB Value $50,000.00. The bill of lading shows total freight charges of $5,000.00. The shipment is covered by GSIS insurance in the amount of P 45,750.00. The total miscellaneous expenses amounted to P 15,500.00. The ad valorem duty is 1%. Use the exchange rate P45.75/$1.00. Compute for the dutiable value.",
-    "choices": {
-      "A": "P 2,562,000.00",
-      "B": "P 2,630,625.00",
-      "C": "P 2,584,875.00",
-      "D": "P 2,550,000.00"
-    },
-    "correct": "A",
-    "reason": "FOB = $50,000 x P45.75 = P2,287,500. Freight = $5,000 x P45.75 = P228,750. Insurance = P45,750. DV = P2,287,500 + P228,750 + P45,750 = P2,562,000."
-  },
-  "125": {
-    "question": "The National Food Authority imported 5,000 bags of wheat flour with a total FOB Value $50,000.00. The bill of lading shows total freight charges of $5,000.00. The shipment is covered by GSIS insurance in the amount of P 45,750.00. The total miscellaneous expenses amounted to P 15,500.00. The ad valorem duty is 1%. Use the exchange rate P45.75/$1.00. Compute for the total customs duty, net of Value Added Tax.",
-    "choices": {
-      "A": "P 25,848.75",
-      "B": "P 25,620.00",
-      "C": "P 26,306.25",
-      "D": "P 25,250.00"
-    },
-    "correct": "B",
-    "reason": "Duty = 1% x P2,562,000 = P25,620.00."
-  },
-  "126": {
-    "question": "NAZARETA Inc. imported a shipment of various office supplies under a CIF Incoterm was lodged at the Port of Manila. The declared customs value is $27,930.00. The freight charges and insurance per entry is $930.00 and $140.00, respectively. Compute for the dutiable insurance:",
-    "choices": {
-      "A": "$ 140.00",
-      "B": "$ 558.60",
-      "C": "$ 200.00",
-      "D": "$ 330.00"
-    },
-    "correct": "A",
-    "reason": "Dutiable insurance = $140.00 as indicated in the entry."
-  },
-  "127": {
-    "question": "NAZARETA Inc. imported a shipment of various office supplies under a CIF Incoterm was lodged at the Port of Manila. The declared customs value is $27,930.00. The freight charges and insurance per entry is $930.00 and $140.00, respectively. Compute for the dutiable freight:",
-    "choices": {
-      "A": "$ 930.00",
-      "B": "$ 900.00",
-      "C": "$ 140.00",
-      "D": "$ 500.00"
-    },
-    "correct": "A",
-    "reason": "Dutiable freight = $930.00 as indicated in the entry."
-  },
-  "128": {
-    "question": "A shipment of 1X20' STC: Various Doll Shoes consigned to IRISH MAE Trading shows FOB price of $5.00 per pound. The seller paid the total origin charges of $ 333.00 which is 3% of EXW value. The bill of lading indicated a freight charge of $1,500.00. Compute for the total FOB value:",
-    "choices": {
-      "A": "$ 11,100.00",
-      "B": "$ 11,333.00",
-      "C": "$ 11,433.00",
-      "D": "$ 10,400.00"
+      "A": "P 0.00",
+      "B": "P 9,600.00",
+      "C": "P 19,200.00",
+      "D": "P 24,000.00"
     },
     "correct": "C",
-    "reason": "EXW = $333 / 3% = $11,100. FOB = EXW + Origin charges = $11,100 + $333 = $11,433."
+    "reason": "This net price falls under the regular TRAIN Law bracket rate. Total AVT = Net Price x Rate x Units = P480,000.00 x 4% x 1 = P 19,200.00."
+  },
+  "121": {
+    "question": "METROWAY Motors Corp. imported 3 unit(s) of compact SUVs of the same variant, with a net manufacturer's/importer's selling price (net of excise tax and VAT) of P750,000.00 per unit. Compute the total Ad Valorem Tax due.",
+    "choices": {
+      "A": "P 0.00",
+      "B": "P 45,000.00",
+      "C": "P 90,000.00",
+      "D": "P 225,000.00"
+    },
+    "correct": "D",
+    "reason": "This net price falls under the regular TRAIN Law bracket rate. Total AVT = Net Price x Rate x Units = P750,000.00 x 10% x 3 = P 225,000.00."
+  },
+  "122": {
+    "question": "Atty. Bernardo imported 1 unit(s) of a European luxury sedan, with a net manufacturer's/importer's selling price (net of excise tax and VAT) of P2,300,000.00 per unit. Compute the total Ad Valorem Tax due.",
+    "choices": {
+      "A": "P 460,000.00",
+      "B": "P 0.00",
+      "C": "P 46,000.00",
+      "D": "P 92,000.00"
+    },
+    "correct": "A",
+    "reason": "This net price falls under the regular TRAIN Law bracket rate. Total AVT = Net Price x Rate x Units = P2,300,000.00 x 20% x 1 = P 460,000.00."
+  },
+  "123": {
+    "question": "VELASQUEZ Enterprises imported 1 unit(s) of a luxury SUV, with a net manufacturer's/importer's selling price (net of excise tax and VAT) of P5,500,000.00 per unit. Compute the total Ad Valorem Tax due.",
+    "choices": {
+      "A": "P 0.00",
+      "B": "P 2,750,000.00",
+      "C": "P 110,000.00",
+      "D": "P 220,000.00"
+    },
+    "correct": "B",
+    "reason": "This net price falls under the regular TRAIN Law bracket rate. Total AVT = Net Price x Rate x Units = P5,500,000.00 x 50% x 1 = P 2,750,000.00."
+  },
+  "124": {
+    "question": "STARCITY Motors Inc. imported 5 unit(s) of mid-size sedans of the same variant, with a net manufacturer's/importer's selling price (net of excise tax and VAT) of P620,000.00 per unit. Compute the total Ad Valorem Tax due.",
+    "choices": {
+      "A": "P 0.00",
+      "B": "P 62,000.00",
+      "C": "P 310,000.00",
+      "D": "P 124,000.00"
+    },
+    "correct": "C",
+    "reason": "This net price falls under the regular TRAIN Law bracket rate. Total AVT = Net Price x Rate x Units = P620,000.00 x 10% x 5 = P 310,000.00."
+  },
+  "125": {
+    "question": "GREENPATH Corp. imported 1 unit(s) of a hybrid crossover SUV, with a net manufacturer's/importer's selling price (net of excise tax and VAT) of P1,800,000.00 per unit. Compute the total Ad Valorem Tax due.",
+    "choices": {
+      "A": "P 0.00",
+      "B": "P 36,000.00",
+      "C": "P 72,000.00",
+      "D": "P 180,000.00"
+    },
+    "correct": "D",
+    "reason": "Since the vehicle is a hybrid, the applicable rate is 50% of the regular bracket rate. Total AVT = Net Price x Rate x Units = P1,800,000.00 x 10% x 1 = P 180,000.00."
+  },
+  "126": {
+    "question": "Engr. Villanueva imported 1 unit(s) of a hybrid hatchback, with a net manufacturer's/importer's selling price (net of excise tax and VAT) of P900,000.00 per unit. Compute the total Ad Valorem Tax due.",
+    "choices": {
+      "A": "P 45,000.00",
+      "B": "P 0.00",
+      "C": "P 18,000.00",
+      "D": "P 36,000.00"
+    },
+    "correct": "A",
+    "reason": "Since the vehicle is a hybrid, the applicable rate is 50% of the regular bracket rate. Total AVT = Net Price x Rate x Units = P900,000.00 x 5% x 1 = P 45,000.00."
+  },
+  "127": {
+    "question": "ECOWHEELS Inc. imported 1 unit(s) of a fully electric sedan, with a net manufacturer's/importer's selling price (net of excise tax and VAT) of P2,000,000.00 per unit. Compute the total Ad Valorem Tax due.",
+    "choices": {
+      "A": "P 40,000.00",
+      "B": "P 0.00",
+      "C": "P 80,000.00",
+      "D": "P 100,000.00"
+    },
+    "correct": "B",
+    "reason": "Purely electric vehicles are fully exempt from the Ad Valorem Tax under the TRAIN Law. Total AVT = Net Price x Rate x Units = P2,000,000.00 x 0% x 1 = P 0.00."
+  },
+  "128": {
+    "question": "FARMLAND Agri-Trading imported 1 unit(s) of a diesel pick-up truck used for hauling farm produce, with a net manufacturer's/importer's selling price (net of excise tax and VAT) of P1,200,000.00 per unit. Compute the total Ad Valorem Tax due.",
+    "choices": {
+      "A": "P 24,000.00",
+      "B": "P 48,000.00",
+      "C": "P 0.00",
+      "D": "P 60,000.00"
+    },
+    "correct": "C",
+    "reason": "Pick-up trucks are fully exempt from the Ad Valorem Tax under the TRAIN Law. Total AVT = Net Price x Rate x Units = P1,200,000.00 x 0% x 1 = P 0.00."
+  },
+  "129": {
+    "question": "CAPITAL Fleet Leasing Corp. imported 10 unit(s) of compact sedans, with a net price exactly at the P600,000.00 bracket boundary, with a net manufacturer's/importer's selling price (net of excise tax and VAT) of P600,000.00 per unit. Compute the total Ad Valorem Tax due.",
+    "choices": {
+      "A": "P 0.00",
+      "B": "P 120,000.00",
+      "C": "P 300,000.00",
+      "D": "P 240,000.00"
+    },
+    "correct": "D",
+    "reason": "This net price falls under the regular TRAIN Law bracket rate. Total AVT = Net Price x Rate x Units = P600,000.00 x 4% x 10 = P 240,000.00."
+  },
+  "130": {
+    "question": "DLR Motors imported 1 unit(s) of a mid-size SUV, with a net price exactly at the P1,000,000.00 bracket boundary, with a net manufacturer's/importer's selling price (net of excise tax and VAT) of P1,000,000.00 per unit. Compute the total Ad Valorem Tax due.",
+    "choices": {
+      "A": "P 100,000.00",
+      "B": "P 0.00",
+      "C": "P 20,000.00",
+      "D": "P 40,000.00"
+    },
+    "correct": "A",
+    "reason": "This net price falls under the regular TRAIN Law bracket rate. Total AVT = Net Price x Rate x Units = P1,000,000.00 x 10% x 1 = P 100,000.00."
+  },
+  "131": {
+    "question": "PRESTIGE Auto Gallery imported 1 unit(s) of an imported sports car, with a net price exactly at the P4,000,000.00 bracket boundary, with a net manufacturer's/importer's selling price (net of excise tax and VAT) of P4,000,000.00 per unit. Compute the total Ad Valorem Tax due.",
+    "choices": {
+      "A": "P 0.00",
+      "B": "P 800,000.00",
+      "C": "P 80,000.00",
+      "D": "P 160,000.00"
+    },
+    "correct": "B",
+    "reason": "This net price falls under the regular TRAIN Law bracket rate. Total AVT = Net Price x Rate x Units = P4,000,000.00 x 20% x 1 = P 800,000.00."
+  },
+  "132": {
+    "question": "SUNVALLEY Motors imported 1 unit of a 2027-year model SUV. The Gross Importer's Selling Price, inclusive of Ad Valorem Tax and VAT, is P1,085,000.00. The aggregate of the Ad Valorem Tax and VAT is P185,000.00. Compute the Net Importer's Selling Price (the taxable base).",
+    "choices": {
+      "A": "P 1,085,000.00",
+      "B": "P 960,000.00",
+      "C": "P 900,000.00",
+      "D": "P 976,500.00"
+    },
+    "correct": "C",
+    "reason": "Net ISP = Gross ISP - (AVT + VAT) = P1,085,000.00 - P185,000.00 = P900,000.00."
+  },
+  "133": {
+    "question": "Using the Net Importer's Selling Price computed above for SUNVALLEY Motors (P900,000.00), compute the Ad Valorem Tax due on the unit.",
+    "choices": {
+      "A": "P 36,000.00",
+      "B": "P 180,000.00",
+      "C": "P 45,000.00",
+      "D": "P 90,000.00"
+    },
+    "correct": "D",
+    "reason": "A net price of P900,000.00 falls under the bracket 'over P600,000.00 to P1,000,000.00,' taxed at 10%. AVT = P900,000.00 x 10% = P90,000.00."
+  },
+  "134": {
+    "question": "GOLDTRACK Dealership imported 2 units of a 2027-year model SUV (not classified as a pick-up truck for excise tax purposes). The Gross Manufacturer's Selling Price per unit, inclusive of Ad Valorem Tax and VAT, is P1,431,000.00. The aggregate Ad Valorem Tax and VAT per unit is P231,000.00. Compute the Net Manufacturer's Selling Price per unit (the taxable base).",
+    "choices": {
+      "A": "P 1,200,000.00",
+      "B": "P 1,431,000.00",
+      "C": "P 1,231,000.00",
+      "D": "P 1,216,350.00"
+    },
+    "correct": "A",
+    "reason": "Net MSP per unit = Gross MSP per unit - (AVT + VAT per unit) = P1,431,000.00 - P231,000.00 = P1,200,000.00."
+  },
+  "135": {
+    "question": "Using the Net Manufacturer's Selling Price computed above for GOLDTRACK Dealership (P1,200,000.00 per unit), compute the TOTAL Ad Valorem Tax due for both units.",
+    "choices": {
+      "A": "P 240,000.00",
+      "B": "P 480,000.00",
+      "C": "P 960,000.00",
+      "D": "P 120,000.00"
+    },
+    "correct": "B",
+    "reason": "A net price of P1,200,000.00 per unit falls under the bracket 'over P1,000,000.00 to P4,000,000.00,' taxed at 20%. AVT per unit = P1,200,000.00 x 20% = P240,000.00. For 2 units, total AVT = P240,000.00 x 2 = P480,000.00."
+  },
+  "136": {
+    "question": "Which type of vehicle enjoys full exemption from the Ad Valorem Tax on automobiles under the TRAIN Law?",
+    "choices": {
+      "A": "Hybrid vehicles, regardless of price bracket",
+      "B": "Imported luxury sedans priced below P600,000.00",
+      "C": "Purely electric vehicles and pick-up trucks",
+      "D": "All vehicles assembled domestically, regardless of type"
+    },
+    "correct": "C",
+    "reason": "Under the TRAIN Law, purely electric vehicles and pick-up trucks are fully exempt from the Ad Valorem Tax on automobiles, while hybrid vehicles are taxed at only 50% of the applicable bracket rate (not fully exempt)."
+  },
+  "137": {
+    "question": "Under RA 10963 (TRAIN Law), hybrid vehicles are taxed at what rate relative to the regular Ad Valorem Tax rate applicable to their price bracket?",
+    "choices": {
+      "A": "The full applicable rate, same as non-hybrid vehicles",
+      "B": "25% of the applicable bracket rate",
+      "C": "A fixed flat rate of 5%, regardless of bracket",
+      "D": "50% of the applicable bracket rate"
+    },
+    "correct": "D",
+    "reason": "The TRAIN Law provides that hybrid electric vehicles are subject to the Ad Valorem Tax at only 50% of the rate applicable to their net price bracket, unlike purely electric vehicles and pick-ups, which are fully exempt."
+  },
+  "138": {
+    "question": "What is the basis for computing the Ad Valorem Tax on automobiles under Revenue Regulations No. 5-2018, implementing the TRAIN Law?",
+    "choices": {
+      "A": "The manufacturer's/assembler's or importer's selling price, net of excise tax and value-added tax",
+      "B": "The total landed cost of the vehicle in all cases",
+      "C": "The suggested retail price inclusive of VAT",
+      "D": "The invoice value converted at the prevailing exchange rate, regardless of resale intent"
+    },
+    "correct": "A",
+    "reason": "RR No. 5-2018 provides that the Ad Valorem Tax on automobiles is levied on the manufacturer's/assembler's or importer's selling price, net of excise tax and value-added tax, following a progressive bracketed schedule."
+  },
+  "139": {
+    "question": "For a car dealer that imports automobiles exclusively FOR SALE to the public, what serves as the taxable base for computing the Ad Valorem Tax?",
+    "choices": {
+      "A": "The total cost of importation/landed cost of the shipment",
+      "B": "The net manufacturer's/importer's selling price",
+      "C": "The dutiable value used for customs duty purposes",
+      "D": "The suggested retail price inclusive of excise tax and VAT"
+    },
+    "correct": "B",
+    "reason": "When a dealer imports automobiles for sale, the Ad Valorem Tax base is the net manufacturer's/importer's selling price; the cost-of-importation (landed cost) basis instead applies only to imported automobiles that are NOT for sale (e.g., for the importer's own use)."
+  },
+  "140": {
+    "question": "A record shows that a beverage manufacturer released bottled iced tea drink sweetened purely with sucralose (a non-caloric sweetener). The shipment/production run consists of 500 cases, with 24 bottles/cans per case, each containing 0.5 liters. Compute the total specific tax due on the sweetened beverage, exclusive of VAT.",
+    "choices": {
+      "A": "P 72,000.00",
+      "B": "P 40,320.00",
+      "C": "P 36,000.00",
+      "D": "P 48,000.00"
+    },
+    "correct": "C",
+    "reason": "Total volume = 500 cases x 24 units x 0.5 liters = 6,000.00 liters. Since the beverage uses purely caloric and/or purely non-caloric sweeteners (not HFCS), the applicable rate is P6.00 per liter. Specific tax = 6,000.00 liters x P6.00 = P36,000.00."
+  },
+  "141": {
+    "question": "A record shows that a shipment of carbonated soft drinks sweetened purely with high fructose corn syrup (HFCS) arrived at the Port of Manila. The shipment/production run consists of 800 cases, with 24 bottles/cans per case, each containing 0.33 liters. Compute the total specific tax due on the sweetened beverage, VAT inclusive.",
+    "choices": {
+      "A": "P 38,016.00",
+      "B": "P 76,032.00",
+      "C": "P 42,577.92",
+      "D": "P 85,155.84"
+    },
+    "correct": "D",
+    "reason": "Total volume = 800 cases x 24 units x 0.33 liters = 6,336.00 liters. Since the beverage uses purely high fructose corn syrup, or HFCS combined with another sweetener, the applicable rate is P12.00 per liter. Specific tax = 6,336.00 liters x P12.00 = P76,032.00, and with 12% VAT added, P76,032.00 x 1.12 = P85,155.84."
+  },
+  "142": {
+    "question": "A record shows that ABC Beverages Corp. produced a powdered fruit-flavored drink mix sweetened with a combination of HFCS and a purely caloric sweetener; each sachet, per the manufacturer's serving instructions, is to be dissolved in 240 ml of water. The shipment/production run consists of 1,200 cases, with 100 sachets per case, each containing 0.24 liters. Compute the total specific tax due on the sweetened beverage, exclusive of VAT.",
+    "choices": {
+      "A": "P 345,600.00",
+      "B": "P 172,800.00",
+      "C": "P 387,072.00",
+      "D": "P 435,000.00"
+    },
+    "correct": "A",
+    "reason": "Total volume = 1,200 cases x 100 units x 0.24 liters = 28,800.00 liters. Since the beverage uses purely high fructose corn syrup, or HFCS combined with another sweetener, the applicable rate is P12.00 per liter. Specific tax = 28,800.00 liters x P12.00 = P345,600.00."
+  },
+  "143": {
+    "question": "A record shows that a convenience store chain imported energy drinks sweetened with a mix of caloric and non-caloric sweeteners (no HFCS). The shipment/production run consists of 300 cases, with 24 bottles/cans per case, each containing 0.25 liters. Compute the total specific tax due on the sweetened beverage, exclusive of VAT.",
+    "choices": {
+      "A": "P 21,600.00",
+      "B": "P 10,800.00",
+      "C": "P 12,096.00",
+      "D": "P 16,500.00"
+    },
+    "correct": "B",
+    "reason": "Total volume = 300 cases x 24 units x 0.25 liters = 1,800.00 liters. Since the beverage uses purely caloric and/or purely non-caloric sweeteners (not HFCS), the applicable rate is P6.00 per liter. Specific tax = 1,800.00 liters x P6.00 = P10,800.00."
+  },
+  "144": {
+    "question": "A record shows that a bottling plant released flavored water sweetened purely with high fructose corn syrup. The shipment/production run consists of 2,000 cases, with 12 bottles/cans per case, each containing 1.5 liters. Compute the total specific tax due on the sweetened beverage, VAT inclusive.",
+    "choices": {
+      "A": "P 216,000.00",
+      "B": "P 432,000.00",
+      "C": "P 483,840.00",
+      "D": "P 241,920.00"
+    },
+    "correct": "C",
+    "reason": "Total volume = 2,000 cases x 12 units x 1.5 liters = 36,000.00 liters. Since the beverage uses purely high fructose corn syrup, or HFCS combined with another sweetener, the applicable rate is P12.00 per liter. Specific tax = 36,000.00 liters x P12.00 = P432,000.00, and with 12% VAT added, P432,000.00 x 1.12 = P483,840.00."
+  },
+  "145": {
+    "question": "A record shows that a bottling plant released bottled lemonade sweetened purely with a non-caloric sweetener (aspartame). The shipment/production run consists of 650 cases, with 24 bottles/cans per case, each containing 0.35 liters. Compute the total specific tax due on the sweetened beverage, exclusive of VAT.",
+    "choices": {
+      "A": "P 65,520.00",
+      "B": "P 36,691.20",
+      "C": "P 43,950.00",
+      "D": "P 32,760.00"
+    },
+    "correct": "D",
+    "reason": "Total volume = 650 cases x 24 units x 0.35 liters = 5,460.00 liters. Since the beverage uses purely caloric and/or purely non-caloric sweeteners (not HFCS), the applicable rate is P6.00 per liter. Specific tax = 5,460.00 liters x P6.00 = P32,760.00."
+  },
+  "146": {
+    "question": "A record shows that a soft drink company released cola-flavored carbonated drinks using purely caloric sweetener (cane sugar). The shipment/production run consists of 900 cases, with 24 bottles/cans per case, each containing 1 liters. Compute the total specific tax due on the sweetened beverage, VAT inclusive.",
+    "choices": {
+      "A": "P 145,152.00",
+      "B": "P 259,200.00",
+      "C": "P 129,600.00",
+      "D": "P 290,304.00"
+    },
+    "correct": "A",
+    "reason": "Total volume = 900 cases x 24 units x 1 liters = 21,600.00 liters. Since the beverage uses purely caloric and/or purely non-caloric sweeteners (not HFCS), the applicable rate is P6.00 per liter. Specific tax = 21,600.00 liters x P6.00 = P129,600.00, and with 12% VAT added, P129,600.00 x 1.12 = P145,152.00."
+  },
+  "147": {
+    "question": "A record shows that an importer brought in sports drinks sweetened with a combination of HFCS and non-caloric sweetener. The shipment/production run consists of 250 cases, with 12 bottles/cans per case, each containing 0.75 liters. Compute the total specific tax due on the sweetened beverage, exclusive of VAT.",
+    "choices": {
+      "A": "P 13,500.00",
+      "B": "P 27,000.00",
+      "C": "P 30,240.00",
+      "D": "P 36,750.00"
+    },
+    "correct": "B",
+    "reason": "Total volume = 250 cases x 12 units x 0.75 liters = 2,250.00 liters. Since the beverage uses purely high fructose corn syrup, or HFCS combined with another sweetener, the applicable rate is P12.00 per liter. Specific tax = 2,250.00 liters x P12.00 = P27,000.00."
+  },
+  "148": {
+    "question": "A record shows that a manufacturer released powdered chocolate drink mix sweetened purely with caloric sweetener (refined sugar); each sachet, per serving instructions, is to be dissolved in 180 ml of water. The shipment/production run consists of 1,500 cases, with 48 sachets per case, each containing 0.18 liters. Compute the total specific tax due on the sweetened beverage, VAT inclusive.",
+    "choices": {
+      "A": "P 155,520.00",
+      "B": "P 77,760.00",
+      "C": "P 87,091.20",
+      "D": "P 174,182.40"
+    },
+    "correct": "C",
+    "reason": "Total volume = 1,500 cases x 48 units x 0.18 liters = 12,960.00 liters. Since the beverage uses purely caloric and/or purely non-caloric sweeteners (not HFCS), the applicable rate is P6.00 per liter. Specific tax = 12,960.00 liters x P6.00 = P77,760.00, and with 12% VAT added, P77,760.00 x 1.12 = P87,091.20."
+  },
+  "149": {
+    "question": "A record shows that a manufacturer released bottled calamansi juice drink (not 100% natural, with added purely caloric sweetener). The shipment/production run consists of 700 cases, with 24 bottles/cans per case, each containing 0.3 liters. Compute the total specific tax due on the sweetened beverage, exclusive of VAT.",
+    "choices": {
+      "A": "P 60,480.00",
+      "B": "P 33,868.80",
+      "C": "P 40,800.00",
+      "D": "P 30,240.00"
+    },
+    "correct": "D",
+    "reason": "Total volume = 700 cases x 24 units x 0.3 liters = 5,040.00 liters. Since the beverage uses purely caloric and/or purely non-caloric sweeteners (not HFCS), the applicable rate is P6.00 per liter. Specific tax = 5,040.00 liters x P6.00 = P30,240.00."
+  },
+  "150": {
+    "question": "A beverage company released two products in one shipment: 300 cases of fruit drink sweetened purely with HFCS (24 bottles x 500 ml per case), and 500 cases of iced tea sweetened purely with a caloric sweetener (24 bottles x 400 ml per case). Compute the TOTAL specific tax due for both products combined, exclusive of VAT.",
+    "choices": {
+      "A": "P 72,000.00",
+      "B": "P 43,200.00",
+      "C": "P 28,800.00",
+      "D": "P 50,400.00"
+    },
+    "correct": "A",
+    "reason": "Fruit drink (HFCS, P12/L): 3,600 liters x P12.00 = P43,200.00. Iced tea (caloric sweetener, P6/L): 4,800 liters x P6.00 = P28,800.00. Total specific tax = P43,200.00 + P28,800.00 = P 72,000.00."
+  },
+  "151": {
+    "question": "A beverage company released 300 cases of a sweetened beverage using purely coconut sap sugar as sweetener, with 24 bottles of 500 ml per case. Compute the total specific tax due.",
+    "choices": {
+      "A": "P 21,600.00",
+      "B": "P 0.00",
+      "C": "P 43,200.00",
+      "D": "P 24,192.00"
+    },
+    "correct": "B",
+    "reason": "Beverages sweetened purely with coconut sap sugar or purely with steviol glycosides are expressly exempted from the sweetened beverage tax under the TRAIN Law; hence, the specific tax due is P0.00."
+  },
+  "152": {
+    "question": "A company released 400 cases of a sweetened beverage using purely steviol glycosides as sweetener, with 24 bottles of 500 ml per case. Compute the total specific tax due.",
+    "choices": {
+      "A": "P 28,800.00",
+      "B": "P 57,600.00",
+      "C": "P 0.00",
+      "D": "P 64,512.00"
+    },
+    "correct": "C",
+    "reason": "Steviol glycosides, like coconut sap sugar, is an expressly exempted sweetener under the sweetened beverage tax provisions of the TRAIN Law; hence, the specific tax due is P0.00."
+  },
+  "153": {
+    "question": "Under the sweetened beverage tax, which of the following products is EXEMPT regardless of the type or amount of sweetener it contains?",
+    "choices": {
+      "A": "Carbonated soft drinks using purely caloric sweetener",
+      "B": "Flavored water using purely non-caloric sweetener",
+      "C": "Energy drinks using a combination of HFCS and caloric sweetener",
+      "D": "Plain and flavored milk, including powdered milk and milk-based meal replacement products"
+    },
+    "correct": "D",
+    "reason": "All milk products — plain milk, flavored milk, powdered milk, and milk-based meal replacement products — are expressly excluded from the definition of 'sweetened beverage' and are therefore exempt from the tax, regardless of sweetener used."
+  },
+  "154": {
+    "question": "100% natural fruit or vegetable juices, with no added sugar or caloric sweetener, are treated under the sweetened beverage tax as:",
+    "choices": {
+      "A": "Exempt from the sweetened beverage tax",
+      "B": "Taxable at P6.00 per liter",
+      "C": "Taxable at P12.00 per liter",
+      "D": "Taxable only if imported, exempt if locally produced"
+    },
+    "correct": "A",
+    "reason": "100% natural fruit and vegetable juices without added sugar or caloric sweetener are excluded from the definition of 'sweetened beverage' and are therefore exempt from the tax."
+  },
+  "155": {
+    "question": "Ground coffee, instant soluble coffee, and pre-packaged powdered coffee products (including 3-in-1 coffee mixes) are treated, for purposes of the sweetened beverage tax, as:",
+    "choices": {
+      "A": "Taxable at P6.00 per liter if they contain any caloric sweetener",
+      "B": "Exempt, regardless of whether they contain added sweeteners",
+      "C": "Taxable at P12.00 per liter if HFCS is used",
+      "D": "Taxable only when sold in liquid, ready-to-drink form"
+    },
+    "correct": "B",
+    "reason": "Ground coffee, instant soluble coffee, and pre-packaged powdered coffee products, including coffee mixes such as 3-in-1 variants, are expressly excluded from the sweetened beverage tax even if they contain added sweeteners."
+  },
+  "156": {
+    "question": "Tea, whether in liquid or powder form, is treated under the sweetened beverage tax law as:",
+    "choices": {
+      "A": "Taxable at P6.00 per liter if sweetened with caloric sweetener",
+      "B": "Taxable at P12.00 per liter if sweetened with HFCS",
+      "C": "Exempt, whether or not it is sweetened",
+      "D": "Taxable only if sold as bottled iced tea"
+    },
+    "correct": "C",
+    "reason": "Tea, whether in liquid or powder form, is included among the express exemptions from the sweetened beverage tax, regardless of whether it is sweetened."
+  },
+  "157": {
+    "question": "Meal replacement and medically indicated beverages are treated under the sweetened beverage tax law as:",
+    "choices": {
+      "A": "Taxable at P6.00 per liter",
+      "B": "Taxable at P12.00 per liter",
+      "C": "Taxable only if sold without a doctor's prescription",
+      "D": "Exempt from the sweetened beverage tax"
+    },
+    "correct": "D",
+    "reason": "Meal replacement and medically indicated beverages are expressly excluded from the definition of 'sweetened beverage' and are therefore exempt from the tax."
+  },
+  "158": {
+    "question": "A beverage using a combination of purely caloric and purely non-caloric sweeteners (with no high fructose corn syrup) is taxed at what rate per liter of volume capacity?",
+    "choices": {
+      "A": "P6.00 per liter",
+      "B": "P12.00 per liter",
+      "C": "P0.00 (exempt)",
+      "D": "P18.00 per liter"
+    },
+    "correct": "A",
+    "reason": "Beverages using purely caloric sweeteners, purely non-caloric sweeteners, or a mix of caloric and non-caloric sweeteners (without HFCS) are taxed at P6.00 per liter of volume capacity."
+  },
+  "159": {
+    "question": "A beverage using purely high fructose corn syrup (HFCS), or HFCS in combination with any other caloric or non-caloric sweetener, is taxed at what rate per liter of volume capacity?",
+    "choices": {
+      "A": "P6.00 per liter",
+      "B": "P12.00 per liter",
+      "C": "P0.00 (exempt)",
+      "D": "P24.00 per liter"
+    },
+    "correct": "B",
+    "reason": "Beverages using purely HFCS, or HFCS in combination with any other sweetener, are taxed at the higher rate of P12.00 per liter of volume capacity."
+  },
+  "160": {
+    "question": "What is the basis used to determine the taxable volume of a powdered or concentrated sweetened beverage product for purposes of the sweetened beverage tax?",
+    "choices": {
+      "A": "The dry weight of the powder in kilograms",
+      "B": "The volume of the empty container only",
+      "C": "The volume of the beverage as reconstituted per the product's label or manufacturer's directions for use",
+      "D": "The suggested retail price divided by the unit price per liter"
+    },
+    "correct": "C",
+    "reason": "For powdered or concentrated products, the tax is based on the volume of the beverage as it is intended to be prepared or reconstituted for consumption, following the serving instructions printed on the product label."
+  },
+  "161": {
+    "question": "Under the TRAIN Law, the specific tax on sweetened beverages is a form of what kind of tax?",
+    "choices": {
+      "A": "Ad valorem tax based on the retail price",
+      "B": "A one-time registration fee on beverage manufacturers",
+      "C": "A tariff imposed only on imported beverages, not locally manufactured ones",
+      "D": "Specific tax, imposed per liter of volume capacity rather than on value"
+    },
+    "correct": "D",
+    "reason": "The sweetened beverage tax is a specific tax, computed per liter of volume capacity of the beverage, rather than as a percentage of its selling price or value."
+  },
+  "162": {
+    "question": "A fuel depot withdrew 50,000 liters of automotive diesel fuel oil from its refinery. Assume the applicable specific tax rate is P6.00 per liter. Compute the total excise tax due, exclusive of VAT.",
+    "choices": {
+      "A": "P 300,000.00",
+      "B": "P 336,000.00",
+      "C": "P 500,000.00",
+      "D": "P 250,000.00"
+    },
+    "correct": "A",
+    "reason": "Excise Tax = Volume x Rate = 50,000 liters x P6.00/liter = P 300,000.00."
+  },
+  "163": {
+    "question": "Using the same facts (50,000 liters of diesel, rate P6.00 per liter), compute the total excise tax due, VAT inclusive.",
+    "choices": {
+      "A": "P 300,000.00",
+      "B": "P 336,000.00",
+      "C": "P 560,000.00",
+      "D": "P 280,000.00"
+    },
+    "correct": "B",
+    "reason": "Excise Tax (exclusive of VAT) = 50,000 x P6.00 = P300,000.00. VAT-inclusive amount = P300,000.00 x 1.12 = P 336,000.00."
+  },
+  "164": {
+    "question": "An oil company withdrew 20,000 liters of unleaded premium gasoline. Assume the applicable specific tax rate is P10.00 per liter. Compute the total excise tax due, exclusive of VAT.",
+    "choices": {
+      "A": "P 224,000.00",
+      "B": "P 120,000.00",
+      "C": "P 200,000.00",
+      "D": "P 140,000.00"
+    },
+    "correct": "C",
+    "reason": "Excise Tax = Volume x Rate = 20,000 liters x P10.00/liter = P 200,000.00."
+  },
+  "165": {
+    "question": "A depot withdrew 8,000 liters of kerosene for general use. Assume the applicable specific tax rate is P5.00 per liter. Compute the total excise tax due, exclusive of VAT.",
+    "choices": {
+      "A": "P 44,800.00",
+      "B": "P 24,000.00",
+      "C": "P 32,000.00",
+      "D": "P 40,000.00"
+    },
+    "correct": "D",
+    "reason": "Excise Tax = Volume x Rate = 8,000 liters x P5.00/liter = P 40,000.00."
+  },
+  "166": {
+    "question": "An LPG refilling plant withdrew 15,000 kilograms of liquefied petroleum gas for industrial use (not covered by any household-use exemption). Assume the applicable specific tax rate is P3.00 per kilogram. Compute the total excise tax due, exclusive of VAT.",
+    "choices": {
+      "A": "P 45,000.00",
+      "B": "P 50,400.00",
+      "C": "P 15,000.00",
+      "D": "P 30,000.00"
+    },
+    "correct": "A",
+    "reason": "Excise Tax = Weight x Rate = 15,000 kilograms x P3.00/kilogram = P 45,000.00."
+  },
+  "167": {
+    "question": "A manufacturer withdrew 5,000 liters of lubricating oil. Assume the applicable specific tax rate is P10.00 per liter. Compute the total excise tax due, VAT inclusive.",
+    "choices": {
+      "A": "P 50,000.00",
+      "B": "P 56,000.00",
+      "C": "P 44,800.00",
+      "D": "P 50,400.00"
+    },
+    "correct": "B",
+    "reason": "Excise Tax (exclusive) = 5,000 x P10.00 = P50,000.00. VAT-inclusive = P50,000.00 x 1.12 = P 56,000.00."
+  },
+  "168": {
+    "question": "A refinery withdrew 30,000 liters of bunker fuel oil. Assume the applicable specific tax rate is P6.00 per liter. Compute the total excise tax due, exclusive of VAT.",
+    "choices": {
+      "A": "P 201,600.00",
+      "B": "P 135,000.00",
+      "C": "P 180,000.00",
+      "D": "P 75,000.00"
+    },
+    "correct": "C",
+    "reason": "Excise Tax = Volume x Rate = 30,000 liters x P6.00/liter = P 180,000.00."
+  },
+  "169": {
+    "question": "A single shipment consisted of 12,000 liters of diesel (assumed rate P6.00/liter) and 3,000 liters of kerosene (assumed rate P5.00/liter). Compute the TOTAL excise tax due for both products combined, exclusive of VAT.",
+    "choices": {
+      "A": "P 72,000.00",
+      "B": "P 15,000.00",
+      "C": "P 97,440.00",
+      "D": "P 87,000.00"
+    },
+    "correct": "D",
+    "reason": "Diesel: 12,000 x P6.00 = P72,000.00. Kerosene: 3,000 x P5.00 = P15,000.00. Total = P72,000.00 + P15,000.00 = P 87,000.00."
+  },
+  "170": {
+    "question": "Excise tax on petroleum products under the National Internal Revenue Code, as amended, is imposed as what type of tax?",
+    "choices": {
+      "A": "Specific tax, based on volume or weight, not on selling price",
+      "B": "Ad valorem tax, based on a percentage of the selling price",
+      "C": "A one-time import surcharge collected only on imported fuel",
+      "D": "Value-added tax collected in lieu of excise tax"
+    },
+    "correct": "A",
+    "reason": "Petroleum products are subject to a specific tax, computed per liter of volume capacity (or per kilogram, for LPG), rather than an ad valorem tax based on value or selling price."
+  },
+  "171": {
+    "question": "Under Republic Act No. 12316 (2026), what event authorizes the President to suspend or reduce the excise tax on certain petroleum products?",
+    "choices": {
+      "A": "When the Philippine Peso depreciates by more than 10% against the US Dollar in a single month",
+      "B": "When the average Dubai crude oil price reaches or exceeds a specified threshold (US$80 per barrel) for a defined period, upon recommendation of the Development Budget Coordination Committee",
+      "C": "When Congress passes a joint resolution for each individual fuel shipment",
+      "D": "When the Bureau of Customs certifies that fuel reserves exceed 90 days' supply"
+    },
+    "correct": "B",
+    "reason": "RA 12316 grants the President the authority to suspend or reduce excise taxes on certain petroleum products (such as LPG and kerosene) when the average Dubai crude oil price reaches or exceeds US$80 per barrel for a specified period, upon the recommendation of the DBCC."
+  },
+  "172": {
+    "question": "A cigarette manufacturer released 10,000 packs of cigarettes (20 sticks per pack). Assume the applicable specific tax rate is P70.00 per pack. Compute the total excise tax due, exclusive of VAT.",
+    "choices": {
+      "A": "P 784,000.00",
+      "B": "P 600,000.00",
+      "C": "P 700,000.00",
+      "D": "P 450,000.00"
+    },
+    "correct": "C",
+    "reason": "Excise Tax = Packs x Rate = 10,000 packs x P70.00/pack = P 700,000.00."
+  },
+  "173": {
+    "question": "Using the same facts (10,000 packs of cigarettes, rate P70.00 per pack), compute the total excise tax due, VAT inclusive.",
+    "choices": {
+      "A": "P 700,000.00",
+      "B": "P 672,000.00",
+      "C": "P 504,000.00",
+      "D": "P 784,000.00"
+    },
+    "correct": "D",
+    "reason": "Excise Tax (exclusive of VAT) = 10,000 x P70.00 = P700,000.00. VAT-inclusive = P700,000.00 x 1.12 = P 784,000.00."
+  },
+  "174": {
+    "question": "A shipment consisted of 500 cases of cigarettes, with 50 reams per case and 10 packs per ream (20 sticks per pack). Assume the specific tax rate is P70.00 per pack. Compute the total excise tax due, exclusive of VAT.",
+    "choices": {
+      "A": "P 17,500,000.00",
+      "B": "P 11,250,000.00",
+      "C": "P 15,000,000.00",
+      "D": "P 19,600,000.00"
+    },
+    "correct": "A",
+    "reason": "Total packs = 500 cases x 50 reams x 10 packs = 250,000 packs. Excise Tax = 250,000 packs x P70.00 = P 17,500,000.00."
+  },
+  "175": {
+    "question": "A manufacturer released 25,000 packs of heated tobacco product (HTP) units (20 units per pack). Assume the specific tax rate is P45.00 per pack. Compute the total excise tax due, exclusive of VAT.",
+    "choices": {
+      "A": "P 1,260,000.00",
+      "B": "P 1,125,000.00",
+      "C": "P 875,000.00",
+      "D": "P 1,500,000.00"
+    },
+    "correct": "B",
+    "reason": "Excise Tax = Packs x Rate = 25,000 packs x P45.00/pack = P 1,125,000.00."
+  },
+  "176": {
+    "question": "A company imported 40,000 milliliters of nicotine-containing vapor product (classic/freebase nicotine, liquid form). Assume the applicable specific tax rate is P6.00 per 10 milliliters or a fraction thereof. Compute the total excise tax due.",
+    "choices": {
+      "A": "P 26,880.00",
+      "B": "P 240,000.00",
+      "C": "P 24,000.00",
+      "D": "P 16,000.00"
+    },
+    "correct": "C",
+    "reason": "Taxable units = 40,000 ml / 10 ml = 4,000 units. Excise Tax = 4,000 x P6.00 = P 24,000.00."
+  },
+  "177": {
+    "question": "Under RA 11346, as amended, after the fixed schedule of increases through 2023, the specific tax rate on cigarette packs is subject to what automatic annual adjustment starting 2024?",
+    "choices": {
+      "A": "An automatic increase of 10% every year thereafter",
+      "B": "An automatic increase of 2% every year thereafter",
+      "C": "No further automatic increase; the rate is frozen at the 2023 level",
+      "D": "An automatic increase of 5% every year thereafter"
+    },
+    "correct": "D",
+    "reason": "Under RA 11346 (the Tobacco Tax Law), after the fixed yearly increases scheduled through 2023, the specific tax rate on cigarettes automatically increases by 5% every year thereafter."
+  },
+  "178": {
+    "question": "The excise tax on cigarettes under the Sin Tax Reform laws is a form of what kind of tax?",
+    "choices": {
+      "A": "Specific tax, imposed per pack regardless of the net retail price",
+      "B": "Ad valorem tax, based on a percentage of the net retail price",
+      "C": "Value-added tax collected at the point of retail sale",
+      "D": "A luxury tax imposed only on premium cigarette brands"
+    },
+    "correct": "A",
+    "reason": "Cigarettes are subject to a specific tax, a fixed peso amount per pack, rather than an ad valorem tax based on a percentage of selling price."
+  },
+  "179": {
+    "question": "A retailer held 8,000 packs of cigarettes in inventory at the time a new, higher specific tax rate took effect. Assume the new rate is P5.00 per pack higher than the old rate. Compute the additional (floor stocks) tax due on the existing inventory.",
+    "choices": {
+      "A": "P 44,800.00",
+      "B": "P 40,000.00",
+      "C": "P 24,000.00",
+      "D": "P 60,000.00"
+    },
+    "correct": "B",
+    "reason": "Floor Stocks Tax = Packs on Hand x Rate Differential = 8,000 packs x P5.00 = P 40,000.00."
+  },
+  "180": {
+    "question": "A brewery released 20,000 liters of beer (fermented liquor). Assume the applicable specific tax rate is P43.30 per liter. Compute the total excise tax due, exclusive of VAT.",
+    "choices": {
+      "A": "P 969,920.00",
+      "B": "P 700,000.00",
+      "C": "P 866,000.00",
+      "D": "P 780,000.00"
+    },
+    "correct": "C",
+    "reason": "Excise Tax = Volume x Rate = 20,000 liters x P43.30/liter = P 866,000.00."
+  },
+  "181": {
+    "question": "Using the same facts (20,000 liters of beer, rate P43.30 per liter), compute the total excise tax due, VAT inclusive.",
+    "choices": {
+      "A": "P 866,000.00",
+      "B": "P 784,000.00",
+      "C": "P 873,600.00",
+      "D": "P 969,920.00"
+    },
+    "correct": "D",
+    "reason": "Excise Tax (exclusive) = 20,000 x P43.30 = P866,000.00. VAT-inclusive = P866,000.00 x 1.12 = P 969,920.00."
+  },
+  "182": {
+    "question": "A distillery released 500 liters of whisky with an alcohol content of 40% by volume. Assume the specific tax rate is P52.00 per proof liter, where a 'proof liter' is a liter of spirit at 50% alcohol by volume (i.e., Proof Liters = Volume x Actual Alcohol Strength ÷ 50%). Compute the total excise tax due, exclusive of VAT.",
+    "choices": {
+      "A": "P 20,800.00",
+      "B": "P 26,000.00",
+      "C": "P 23,296.00",
+      "D": "P 10,400.00"
+    },
+    "correct": "A",
+    "reason": "Proof Liters = 500 liters x (40% ÷ 50%) = 400 proof liters. Excise Tax = 400 proof liters x P52.00 = P 20,800.00."
+  },
+  "183": {
+    "question": "A bonded warehouse withdrew 1,200 proof liters of rectified spirits. Assume the specific tax rate is P52.00 per proof liter. Compute the total excise tax due, exclusive of VAT.",
+    "choices": {
+      "A": "P 69,888.00",
+      "B": "P 62,400.00",
+      "C": "P 50,400.00",
+      "D": "P 54,000.00"
+    },
+    "correct": "B",
+    "reason": "Excise Tax = Proof Liters x Rate = 1,200 x P52.00 = P 62,400.00."
+  },
+  "184": {
+    "question": "A winery released 3,000 liters of still wine with a net retail price of P480.00 per 750-ml bottle. Assume the applicable specific tax rate for this classification is P50.00 per liter. Compute the total excise tax due, exclusive of VAT.",
+    "choices": {
+      "A": "P 168,000.00",
+      "B": "P 117,000.00",
+      "C": "P 150,000.00",
+      "D": "P 2,100,000.00"
+    },
+    "correct": "C",
+    "reason": "Excise Tax = Volume x Rate = 3,000 liters x P50.00/liter = P 150,000.00."
+  },
+  "185": {
+    "question": "A specialty wine importer released 200 liters of sparkling wine. Assume the applicable specific tax rate for sparkling wine is P700.00 per liter. Compute the total excise tax due, exclusive of VAT.",
+    "choices": {
+      "A": "P 156,800.00",
+      "B": "P 10,000.00",
+      "C": "P 86,400.00",
+      "D": "P 140,000.00"
+    },
+    "correct": "D",
+    "reason": "Excise Tax = Volume x Rate = 200 liters x P700.00/liter = P 140,000.00."
+  },
+  "186": {
+    "question": "Under the National Internal Revenue Code, a 'proof liter' used in computing the excise tax on distilled spirits refers to what?",
+    "choices": {
+      "A": "A liter of proof spirit, i.e., liquor containing one-half (50%) alcohol by volume at a temperature of 15 degrees Celsius",
+      "B": "A liter of spirit at 100% (pure) alcohol by volume",
+      "C": "A liter of spirit measured at its actual proof, however high or low",
+      "D": "A standard 750-ml bottle of distilled spirits, regardless of alcohol content"
+    },
+    "correct": "A",
+    "reason": "A 'proof liter' is defined as a liter of proof spirit — liquor containing one-half (50%) alcohol by volume at 15°C — and is the unit used in computing specific tax on distilled spirits, requiring conversion from actual volume and alcohol strength."
+  },
+  "187": {
+    "question": "A single shipment combined 10,000 liters of beer (rate P43.30 per liter) and 1,000 liters of still wine (rate P50.00 per liter). Compute the TOTAL excise tax due for both products combined, exclusive of VAT.",
+    "choices": {
+      "A": "P 433,000.00",
+      "B": "P 483,000.00",
+      "C": "P 50,000.00",
+      "D": "P 540,960.00"
+    },
+    "correct": "B",
+    "reason": "Beer: 10,000 x P43.30 = P433,000.00. Wine: 1,000 x P50.00 = P50,000.00. Total = P433,000.00 + P50,000.00 = P 483,000.00."
+  },
+  "188": {
+    "question": "A mining company extracted copper concentrate with an actual market value of gross output of P5,000,000.00. Assume the applicable excise tax rate is 4%. Compute the total excise tax due.",
+    "choices": {
+      "A": "P 100,000.00",
+      "B": "P 300,000.00",
+      "C": "P 200,000.00",
+      "D": "P 224,000.00"
+    },
+    "correct": "C",
+    "reason": "Excise Tax = Actual Market Value of Gross Output x Rate = P5,000,000.00 x 4% = P 200,000.00."
+  },
+  "189": {
+    "question": "A quarrying operation extracted sand and gravel with an actual market value of gross output of P800,000.00. Assume the excise tax rate is 4%. Compute the total excise tax due.",
+    "choices": {
+      "A": "P 16,000.00",
+      "B": "P 80,000.00",
+      "C": "P 35,840.00",
+      "D": "P 32,000.00"
+    },
+    "correct": "D",
+    "reason": "Excise Tax = Actual Market Value of Gross Output x Rate = P800,000.00 x 4% = P 32,000.00."
+  },
+  "190": {
+    "question": "A company extracted indigenous petroleum with a fair international market value equivalent to P112,000,000.00. Assume the applicable excise tax rate for indigenous petroleum is 6%. Compute the total excise tax due.",
+    "choices": {
+      "A": "P 6,720,000.00",
+      "B": "P 3,360,000.00",
+      "C": "P 4,480,000.00",
+      "D": "P 7,526,400.00"
+    },
+    "correct": "A",
+    "reason": "Excise Tax = Fair International Market Value x Rate = P112,000,000.00 x 6% = P 6,720,000.00."
+  },
+  "191": {
+    "question": "Excise tax on mineral products (metallic minerals, non-metallic minerals, and quarry resources) is based on what?",
+    "choices": {
+      "A": "The invoice value declared by the buyer of the minerals",
+      "B": "The actual market value of the gross output at the time of removal",
+      "C": "The dutiable value used for customs duty purposes on exported minerals",
+      "D": "A fixed peso amount per metric ton, regardless of value"
+    },
+    "correct": "B",
+    "reason": "Excise tax on mineral products is an ad valorem tax based on the actual market value of the gross output of the minerals at the time of removal."
+  },
+  "192": {
+    "question": "Under the TRAIN Law, the excise tax rate on minerals, mineral products, and quarry resources was increased from what rate to what rate?",
+    "choices": {
+      "A": "From 4% to 6%",
+      "B": "From 1% to 2%",
+      "C": "From 2% to 4%",
+      "D": "From 5% to 10%"
+    },
+    "correct": "C",
+    "reason": "The TRAIN Law doubled the excise tax rate on minerals, mineral products, and quarry resources from 2% to 4% of the actual market value of the gross output."
+  },
+  "193": {
+    "question": "Under Section 423 of the CMTA, what is the current de minimis value, at or below which no duties and taxes are collected on an imported shipment?",
+    "choices": {
+      "A": "P10.00 or below, based on the FOB value",
+      "B": "P50,000.00 or below, based on the CIF value",
+      "C": "P5,000.00 or below, based on the landed cost",
+      "D": "P10,000.00 or below, based on the FOB or FCA value"
+    },
+    "correct": "D",
+    "reason": "Under Section 423 of the CMTA, as implemented by Customs Administrative Order No. 02-2016 (as amended), no duties and taxes are collected on goods with an FOB or FCA value of P10,000.00 or below."
+  },
+  "194": {
+    "question": "A parcel has a declared FOB value of P9,800.00. Under the de minimis rule, is this shipment subject to duties and taxes?",
+    "choices": {
+      "A": "No, because its FOB value does not exceed the P10,000.00 de minimis threshold",
+      "B": "Yes, because only shipments valued at P10.00 or below are exempt",
+      "C": "Yes, but only the amount in excess of P5,000.00 is taxed",
+      "D": "No, but only if the consignee is an individual, not a corporation"
+    },
+    "correct": "A",
+    "reason": "Since the parcel's FOB value of P9,800.00 does not exceed the P10,000.00 de minimis threshold under CMTA Section 423, it is not subject to duties and taxes."
+  },
+  "195": {
+    "question": "A parcel has a declared FOB value of P12,500.00. Under the de minimis rule, how should this shipment generally be treated for purposes of duties and taxes?",
+    "choices": {
+      "A": "Only the P2,500.00 excess over P10,000.00 is subject to duties and taxes",
+      "B": "The entire value becomes subject to the applicable duties and taxes, since it exceeds the P10,000.00 threshold",
+      "C": "It remains duty-free since it is close to the threshold",
+      "D": "It automatically qualifies for the balikbayan box exemption instead"
+    },
+    "correct": "B",
+    "reason": "Because the de minimis rule under CMTA Section 423 applies only when the FOB or FCA value does not exceed the threshold, a shipment valued above P10,000.00 loses the exemption altogether, and its full value becomes subject to the applicable duties and taxes."
+  },
+  "196": {
+    "question": "The de minimis threshold under the CMTA is subject to periodic adjustment. How often, and based on what index, is it adjusted by the Secretary of Finance?",
+    "choices": {
+      "A": "Every year, based on the foreign exchange rate",
+      "B": "Every five (5) years, based on inflation targets set by the Bangko Sentral",
+      "C": "Every three (3) years from the CMTA's effectivity, based on the Consumer Price Index",
+      "D": "It is a fixed value under the CMTA and can never be adjusted"
+    },
+    "correct": "C",
+    "reason": "The CMTA provides that the de minimis value shall be adjusted by the Secretary of Finance every three (3) years after the CMTA's effectivity, to its present value using the Consumer Price Index."
+  },
+  "197": {
+    "question": "Are imported tobacco goods, wines, and spirits within the de minimis value threshold still subject to excise tax?",
+    "choices": {
+      "A": "No, all de minimis importations are completely free of any tax",
+      "B": "No, only VAT is still collected on them",
+      "C": "Yes, but only if the importer is a corporation, not an individual",
+      "D": "Yes, de minimis importations of tobacco goods, wines, and spirits remain subject to excise tax under the NIRC, as amended"
+    },
+    "correct": "D",
+    "reason": "Even if within the de minimis value threshold, importations of tobacco goods, wines, and spirits remain subject to excise tax under the National Internal Revenue Code, as amended."
+  },
+  "198": {
+    "question": "Which of the following shipments, despite having a value within the de minimis threshold, would still be excluded from immediate release as a de minimis importation?",
+    "choices": {
+      "A": "A shipment declared as having 'no commercial value' or qualified by the phrase 'for customs purposes'",
+      "B": "A shipment of ordinary household goods valued at exactly P9,500.00",
+      "C": "A shipment consigned to a government agency",
+      "D": "A shipment arriving through an accredited courier"
+    },
+    "correct": "A",
+    "reason": "Shipments declared as 'without commercial value,' 'of no commercial value,' or qualified by phrases such as 'for customs purposes,' are excluded from immediate release as de minimis importations, even if nominally within the threshold."
+  },
+  "199": {
+    "question": "Before the CMTA took effect, what was the de minimis threshold under the old Tariff and Customs Code of the Philippines?",
+    "choices": {
+      "A": "P1,000.00",
+      "B": "P10.00",
+      "C": "P5,000.00",
+      "D": "There was no de minimis threshold under the old law"
+    },
+    "correct": "B",
+    "reason": "Under the old Tariff and Customs Code of the Philippines, the de minimis threshold was only P10.00, a decades-old figure that the CMTA's Section 423 substantially raised to P10,000.00."
+  },
+  "200": {
+    "question": "The de minimis rule under Section 423 of the CMTA is based on which value of the goods?",
+    "choices": {
+      "A": "CIF (Cost, Insurance, and Freight) value",
+      "B": "Total landed cost, inclusive of duties and taxes",
+      "C": "FOB (Free on Board) or FCA (Free Carrier) value",
+      "D": "Suggested retail price in the Philippines"
+    },
+    "correct": "C",
+    "reason": "CMTA Section 423 expressly bases the de minimis threshold on the FOB or FCA value of the goods, not on CIF value or landed cost."
+  },
+  "201": {
+    "question": "Under CMTA Section 423, which agency of government is responsible for adjusting the de minimis value periodically?",
+    "choices": {
+      "A": "The Bureau of Customs Commissioner, acting alone",
+      "B": "The Bangko Sentral ng Pilipinas",
+      "C": "The Department of Trade and Industry",
+      "D": "The Secretary of Finance"
+    },
+    "correct": "D",
+    "reason": "The CMTA assigns to the Secretary of Finance the authority to adjust the de minimis value every three years, to reflect its present value using the Consumer Price Index."
+  },
+  "202": {
+    "question": "Under the CMTA, a duty drawback allows for the refund of duties paid on imported materials under what general condition?",
+    "choices": {
+      "A": "When the imported materials are used in the manufacture of goods that are subsequently exported",
+      "B": "When the imported goods are simply re-exported in the same condition within 24 hours",
+      "C": "When the importer requests a refund within 10 years of importation, for any reason",
+      "D": "When the goods are sold at a loss in the domestic market"
+    },
+    "correct": "A",
+    "reason": "A duty drawback refunds customs duties paid on imported materials that are used in manufacturing or processing goods which are subsequently exported, encouraging export-oriented manufacturing."
+  },
+  "203": {
+    "question": "ABC Manufacturing imported raw materials and paid P500,000.00 in customs duties. It later exported finished goods made from 80% of those materials. Assuming the applicable drawback rate is 100% of the duties attributable to the exported portion, compute the refundable drawback amount.",
+    "choices": {
+      "A": "P 500,000.00",
+      "B": "P 400,000.00",
+      "C": "P 100,000.00",
+      "D": "P 250,000.00"
+    },
+    "correct": "B",
+    "reason": "Refundable Drawback = Total Duties Paid x Percentage Exported = P500,000.00 x 80% = P 400,000.00."
+  },
+  "204": {
+    "question": "Within what period, as a general rule, must a claim for drawback be filed under customs law?",
+    "choices": {
+      "A": "Within thirty (30) days from the date of importation of the raw materials",
+      "B": "At any time, since drawback claims do not prescribe",
+      "C": "Within one (1) year from the date of exportation of the manufactured or processed article",
+      "D": "Within five (5) years from the date the goods are sold domestically"
+    },
+    "correct": "C",
+    "reason": "As a general rule, a claim for drawback must be filed within one (1) year from the date of exportation of the article manufactured or produced using the imported, duty-paid materials."
+  },
+  "205": {
+    "question": "What is the key difference between a duty drawback and an ordinary tax refund under customs law?",
+    "choices": {
+      "A": "A drawback applies only to VAT, while a refund applies only to customs duty",
+      "B": "There is no difference; the terms are used interchangeably in all cases",
+      "C": "A drawback is granted automatically, while a refund always requires a court order",
+      "D": "A drawback specifically refunds duties paid on imported materials used in manufacturing goods for export, while a refund covers duties or taxes erroneously or excessively collected"
+    },
+    "correct": "D",
+    "reason": "A drawback is a specific mechanism refunding duties paid on imported materials used to manufacture goods that are later exported, while a refund more broadly covers duties or taxes that were erroneously, excessively, or illegally collected."
+  },
+  "206": {
+    "question": "XYZ Corp. imported component parts and paid P1,200,000.00 in customs duties and P600,000.00 in VAT. It exported 60% of the finished products made from these parts. Assuming duty drawback (but not VAT) is claimable at 100% of the proportionate duty, compute the amount XYZ Corp. may claim as drawback.",
+    "choices": {
+      "A": "P 720,000.00",
+      "B": "P 1,200,000.00",
+      "C": "P 1,080,000.00",
+      "D": "P 480,000.00"
+    },
+    "correct": "A",
+    "reason": "Drawback is computed only on the customs duty attributable to the exported portion: P1,200,000.00 x 60% = P 720,000.00. VAT is not included, since the problem specifies drawback applies to duty only."
+  },
+  "207": {
+    "question": "A customs broker charges a brokerage fee under a prescribed schedule: 1% of the dutiable value for shipments with a dutiable value of P1,000,000.00 or below, subject to a minimum fee of P3,500.00. For a shipment with a dutiable value of P280,000.00, compute the brokerage fee.",
+    "choices": {
+      "A": "P 2,800.00",
+      "B": "P 3,500.00",
+      "C": "P 5,600.00",
+      "D": "P 3,920.00"
+    },
+    "correct": "B",
+    "reason": "1% of P280,000.00 = P2,800.00, which is below the P3,500.00 minimum fee. The broker therefore charges the minimum fee of P 3,500.00."
+  },
+  "208": {
+    "question": "Using the same brokerage fee schedule (1% of dutiable value, minimum P3,500.00), compute the brokerage fee for a shipment with a dutiable value of P750,000.00.",
+    "choices": {
+      "A": "P 3,500.00",
+      "B": "P 15,000.00",
+      "C": "P 7,500.00",
+      "D": "P 11,250.00"
+    },
+    "correct": "C",
+    "reason": "1% of P750,000.00 = P7,500.00, which exceeds the P3,500.00 minimum, so the broker charges P 7,500.00."
+  },
+  "209": {
+    "question": "Arrastre charges are billed at P450.00 per cubic meter (CBM) or fraction thereof. For a shipment measuring 12.3 CBM, compute the total arrastre charges.",
+    "choices": {
+      "A": "P 5,535.00",
+      "B": "P 5,400.00",
+      "C": "P 6,300.00",
+      "D": "P 5,850.00"
+    },
+    "correct": "D",
+    "reason": "Since arrastre is billed per CBM 'or fraction thereof,' 12.3 CBM is rounded up to 13 CBM. Total Arrastre = 13 x P450.00 = P 5,850.00."
+  },
+  "210": {
+    "question": "Wharfage dues are assessed at P35.00 per metric ton or fraction thereof. For a shipment weighing 8,450 kilograms, compute the total wharfage dues.",
+    "choices": {
+      "A": "P 315.00",
+      "B": "P 295.75",
+      "C": "P 280.00",
+      "D": "P 350.00"
+    },
+    "correct": "A",
+    "reason": "8,450 kilograms = 8.45 metric tons, rounded up to 9 metric tons since wharfage is billed per metric ton 'or fraction thereof.' Total Wharfage = 9 x P35.00 = P 315.00."
+  },
+  "211": {
+    "question": "The Customs Documentary Stamp (CDS) tax is a fixed fee of P265.00 per import entry. If a broker processes 18 import entries in one week, compute the total Customs Documentary Stamp tax paid for the week.",
+    "choices": {
+      "A": "P 3,975.00",
+      "B": "P 4,770.00",
+      "C": "P 5,300.00",
+      "D": "P 5,342.40"
+    },
+    "correct": "B",
+    "reason": "Total CDS = Fee per Entry x Number of Entries = P265.00 x 18 = P 4,770.00."
+  },
+  "212": {
+    "question": "The Import Processing Charge (IPC) is P1,000.00 for shipments with a dutiable value not exceeding P2,000,000.00. If three separate shipments, each valued below P2,000,000.00, are processed under three separate import entries, compute the total IPC due for all three shipments.",
+    "choices": {
+      "A": "P 1,000.00",
+      "B": "P 2,000.00",
+      "C": "P 3,000.00",
+      "D": "P 3,360.00"
+    },
+    "correct": "C",
+    "reason": "Total IPC = Fee per Entry x Number of Entries = P1,000.00 x 3 = P 3,000.00."
+  },
+  "213": {
+    "question": "A broker's total billing to a client consists of: Brokerage fee P7,500.00, Arrastre P5,850.00, Wharfage P315.00, Customs Documentary Stamp tax P265.00, and Import Processing Charge P1,000.00. Compute the total brokerage billing, exclusive of VAT.",
+    "choices": {
+      "A": "P 13,930.00",
+      "B": "P 16,930.00",
+      "C": "P 16,721.60",
+      "D": "P 14,930.00"
+    },
+    "correct": "D",
+    "reason": "Total Billing = P7,500.00 + P5,850.00 + P315.00 + P265.00 + P1,000.00 = P 14,930.00."
+  },
+  "214": {
+    "question": "Using the total brokerage billing above (P14,930.00), compute the VAT on the broker's professional/service fees, assuming VAT applies at 12% on the total billing.",
+    "choices": {
+      "A": "P 1,791.60",
+      "B": "P 1,493.00",
+      "C": "P 447.90",
+      "D": "P 2,239.50"
+    },
+    "correct": "A",
+    "reason": "VAT = Total Billing x 12% = P14,930.00 x 12% = P 1,791.60."
+  },
+  "215": {
+    "question": "Which of the following is generally NOT part of a customs broker's standard billing to a client for processing a routine import entry?",
+    "choices": {
+      "A": "Brokerage fee",
+      "B": "The Ad Valorem Tax on automobiles",
+      "C": "Arrastre charges",
+      "D": "Wharfage dues"
+    },
+    "correct": "B",
+    "reason": "The Ad Valorem Tax on automobiles is a specific excise tax applicable only to automobile shipments, unlike brokerage fees, arrastre charges, and wharfage dues, which are standard items in a broker's billing for most ordinary import shipments."
+  },
+  "216": {
+    "question": "A customs brokerage firm employs a tiered commission structure where 2% of the brokerage fees earned by a junior broker go to the firm as an administrative fee. If a junior broker earned P18,000.00 in brokerage fees for the month, compute the amount retained by the firm.",
+    "choices": {
+      "A": "P 900.00",
+      "B": "P 180.00",
+      "C": "P 360.00",
+      "D": "P 403.20"
+    },
+    "correct": "C",
+    "reason": "Amount Retained by Firm = Brokerage Fees Earned x Administrative Fee Rate = P18,000.00 x 2% = P 360.00."
+  },
+  "217": {
+    "question": "Convert 2,500 kilograms to metric tons.",
+    "choices": {
+      "A": "25.00",
+      "B": "0.25",
+      "C": "250.00",
+      "D": "2.50"
+    },
+    "correct": "D",
+    "reason": "1 metric ton = 1,000 kilograms. 2,500 kg ÷ 1,000 = 2.5 metric tons."
+  },
+  "218": {
+    "question": "A shipment weighs 3.75 metric tons. Convert this to kilograms.",
+    "choices": {
+      "A": "3,750.00",
+      "B": "375.00",
+      "C": "37,500.00",
+      "D": "3.75"
+    },
+    "correct": "A",
+    "reason": "1 metric ton = 1,000 kilograms. 3.75 metric tons x 1,000 = 3,750 kilograms."
+  },
+  "219": {
+    "question": "Convert 15,000 milliliters to liters.",
+    "choices": {
+      "A": "1.50",
+      "B": "15.00",
+      "C": "150.00",
+      "D": "1,500.00"
+    },
+    "correct": "B",
+    "reason": "1 liter = 1,000 milliliters. 15,000 ml ÷ 1,000 = 15 liters."
+  },
+  "220": {
+    "question": "A container has a volume of 33 cubic meters (CBM). Convert this to cubic feet (1 CBM = 35.3147 cubic feet), rounded to two decimal places.",
+    "choices": {
+      "A": "0.93",
+      "B": "116.54",
+      "C": "1,165.39",
+      "D": "11,653.85"
+    },
+    "correct": "C",
+    "reason": "Cubic Feet = CBM x 35.3147 = 33 x 35.3147 = 1,165.39 cubic feet."
+  },
+  "221": {
+    "question": "Convert 500 pounds to kilograms (1 lb = 0.453592 kg), rounded to two decimal places.",
+    "choices": {
+      "A": "1,102.31",
+      "B": "22.68",
+      "C": "2,267.96",
+      "D": "226.80"
+    },
+    "correct": "D",
+    "reason": "Kilograms = Pounds x 0.453592 = 500 x 0.453592 = 226.80 kilograms."
+  },
+  "222": {
+    "question": "A shipment's gross weight is 1,250 kilograms and its net weight is 1,180 kilograms. Compute the total tare weight (packaging weight).",
+    "choices": {
+      "A": "70.00",
+      "B": "2,430.00",
+      "C": "-70.00",
+      "D": "1,250.00"
+    },
+    "correct": "A",
+    "reason": "Tare Weight = Gross Weight - Net Weight = 1,250 kg - 1,180 kg = 70.00 kilograms."
+  },
+  "223": {
+    "question": "An invoice shows a unit price of $4.50 per piece for 2,800 pieces. Compute the total FOB value.",
+    "choices": {
+      "A": "$ 622.22",
+      "B": "$ 12,600.00",
+      "C": "$ 11,200.00",
+      "D": "$ 14,000.00"
+    },
+    "correct": "B",
+    "reason": "Total FOB Value = Unit Price x Quantity = $4.50 x 2,800 = $ 12,600.00."
+  },
+  "224": {
+    "question": "Using an exchange rate of P56.50 per US$1.00, convert a dutiable value of $22,400.00 to Philippine Peso.",
+    "choices": {
+      "A": "P 396.46",
+      "B": "P 1,232,000.00",
+      "C": "P 1,265,600.00",
+      "D": "P 1,299,200.00"
+    },
+    "correct": "C",
+    "reason": "Dutiable Value in PHP = $22,400.00 x P56.50 = P 1,265,600.00."
+  },
+  "225": {
+    "question": "A crate's CBM is computed from its dimensions: 1.2 meters x 0.8 meters x 1.5 meters. Compute its volume in CBM.",
+    "choices": {
+      "A": "3.50",
+      "B": "7.92",
+      "C": "0.96",
+      "D": "1.44"
+    },
+    "correct": "D",
+    "reason": "CBM = Length x Width x Height = 1.2 x 0.8 x 1.5 = 1.44 CBM."
+  },
+  "226": {
+    "question": "Convert 2.2046 pounds to kilograms, using the standard conversion factor where 1 kilogram = 2.2046 pounds.",
+    "choices": {
+      "A": "1.00",
+      "B": "2.20",
+      "C": "0.45",
+      "D": "4.41"
+    },
+    "correct": "A",
+    "reason": "Since 1 kilogram is defined as equal to 2.2046 pounds, 2.2046 pounds is exactly 1.00 kilogram."
   }
 }```
-
-## File: ./frontend/src/data/defaultQuizzes/cl.json
-```
-{}
-```
 
 ## File: ./frontend/src/data/defaultQuizzes/cdp.json
 ```
 {
-  "_batch": "CDP Mock Board Exams (verified subset — see _verification_note)",
+  "_batch": "CDP practice questions for CuBLE 2027: original file plus 150 new questions",
   "1002": {
     "question": "Derelicts and goods salvaged from foreign vessels are prima facie dutiable. What is an example of such goods that are dutiable?",
     "choices": {
@@ -68935,7 +70008,8 @@
       "C": "Security equal to 100% of ascertained D&T conditioned to re-exportation within 6 months from acceptance of import entry or payment of D&T",
       "D": "The ATA Carnet shall be cancelled."
     },
-    "correct": "C"
+    "correct": "D",
+    "note": "Answer changed from C to D. CMTA Sec. 800(d) does require security of 100% and re-export within six months; cancelling the ATA Carnet is not a requirement."
   },
   "1332": {
     "question": "What is the maximum amount that qualified Filipinos while abroad may send balikbayan boxes which contain personal and household effects only and are not in commercial quantities intended for barter, sale or for hire?",
@@ -68955,7 +70029,8 @@
       "C": "Six (6) months from acceptance of goods declaration which may be extended for another six (6) months from the expiration of the original period.",
       "D": "None of the choices"
     },
-    "correct": "A"
+    "correct": "D",
+    "note": "Answer changed from A to D. CMTA Sec. 800 counts the three months from the expiration of the consultant's term or contract, not from acceptance of the goods declaration."
   },
   "1334": {
     "question": "In the case of photographic and cinematographic films, undeveloped, exposed outside the Philippines by resident Filipino citizens or by producing companies of Philippine registry where the principal actors and artists are employed for the production are Filipinos upon re-importation may enter conditionally free. Aside from identification what is the other requirement so that the goods may enter conditionally free?",
@@ -68965,7 +70040,8 @@
       "C": "Affidavit by a disinterested party that the exposed films are the same films previously exported from the Philippines.",
       "D": "Any of the choices is proper"
     },
-    "correct": "D"
+    "correct": "A",
+    "note": "Answer changed from D to A. CMTA Sec. 800(k) requires an affidavit by the importer, plus identification."
   },
   "1339": {
     "question": "An equipment was sent abroad for repair after compliance with procedures under Section 800 of CMTA. After repair the equipment was returned to the Philippines through consolidated shipment and covered by a HBL. To repair the equipment some old screws were replaced at a cost of US$100.00, the stand of the equipment was also replaced at a cost of US$200.00 and cost of labor amounted to US$200.00. How shall the customs duty be computed?",
@@ -68996,7 +70072,8 @@
       "C": "The statement is correct if vessel is of Philippine registry.",
       "D": "The statement is correct if crew of vessel are all Filipinos."
     },
-    "correct": "A"
+    "correct": "C",
+    "note": "Answer changed from A to C. CMTA Sec. 800(a): aquatic products must be gathered by Philippine-registered vessels and imported in them or in attached crafts."
   },
   "1344": {
     "question": "A balikbayan brings household appliances beyond the duty-free privilege value. What is the proper treatment?",
@@ -69342,5885 +70419,6640 @@
     },
     "correct": "B"
   },
-  "_verification_note": "This file was checked against the full text of RA 10863 (CMTA, Sec. 100-800[l]), CMO 06-2020 (Informal Entry/SVI/CPRS), CAO 06-2016 & CMO 15-2017 (Returning Residents/OFW), CAO 02-2022 (ATA Carnet), CAO 01-2017 (traveler de minimis), the Florence Agreement/book duty exemption rules, and official BOC/DOF pages. 11 answers were corrected (each has its own 'note' field with the source). Questions whose specific tested fact (a number, office, form, box, code, or CMTA sub-section beyond 800(l)) could not be confirmed against any of those sources were removed rather than left unverified."
+  "2001": {
+    "question": "When does importation begin under the CMTA?",
+    "choices": {
+      "A": "When the goods declaration is lodged electronically",
+      "B": "When the duties and taxes are paid",
+      "C": "When the last package is discharged from the carrying vessel or aircraft",
+      "D": "When the carrying vessel or aircraft enters Philippine territory with the intention to unload therein"
+    },
+    "correct": "D",
+    "note": "CMTA Sec. 103."
+  },
+  "2002": {
+    "question": "Duties and taxes on a dutiable shipment have been paid at the port of entry and the legal permit for withdrawal has been granted. What is the status of the importation?",
+    "choices": {
+      "A": "It is deemed abandoned if not withdrawn on the same day",
+      "B": "It is deemed terminated",
+      "C": "It is deemed to have just begun",
+      "D": "It remains pending until a post clearance audit is finished"
+    },
+    "correct": "B",
+    "note": "CMTA Sec. 103(a)."
+  },
+  "2003": {
+    "question": "Which CMTA section covers Advance Lodgement and Clearance?",
+    "choices": {
+      "A": "Sec. 409",
+      "B": "Sec. 412",
+      "C": "Sec. 403",
+      "D": "Sec. 407"
+    },
+    "correct": "A",
+    "note": "CMTA Sec. 409."
+  },
+  "2004": {
+    "question": "Unless relieved by laws or regulations, the importer's liability for duties, taxes and charges attaching on importation is:",
+    "choices": {
+      "A": "A personal debt due to the government, dischargeable only by payment in full",
+      "B": "A liability that ends once the goods leave the carrying vessel",
+      "C": "A debt of the carrier that the importer merely guarantees",
+      "D": "A liability limited to the declared value of the goods"
+    },
+    "correct": "A",
+    "note": "CMTA Sec. 405."
+  },
+  "2005": {
+    "question": "While imported goods are still in customs custody, how may the government enforce unpaid duties and taxes against the goods themselves?",
+    "choices": {
+      "A": "Through a retention right of the arrastre operator",
+      "B": "Through a pledge held by the customs broker",
+      "C": "Through a lien on the imported goods",
+      "D": "Through a mortgage voluntarily signed by the importer"
+    },
+    "correct": "C",
+    "note": "CMTA Sec. 405."
+  },
+  "2006": {
+    "question": "A wallet bought online with an FOB value of P9,800 arrives in the Philippines. What is the duty and tax treatment?",
+    "choices": {
+      "A": "Full duties and taxes are collected because it was bought online",
+      "B": "Only VAT is collected",
+      "C": "No duty or tax is collected because it is within the de minimis value",
+      "D": "Only customs duty is collected"
+    },
+    "correct": "C",
+    "note": "CMTA Sec. 423; CAO 01-2025."
+  },
+  "2007": {
+    "question": "Under CAO 01-2025 on e-commerce, goods with an FOB value of P25,000 fall under which category?",
+    "choices": {
+      "A": "Category 2 - Low-Value, Non-Dutiable Goods",
+      "B": "Category 3 - Low-Value, Dutiable Goods",
+      "C": "Category 4 - High-Value Goods",
+      "D": "Category 1 - Correspondence and Documents"
+    },
+    "correct": "B",
+    "note": "CAO 01-2025, Sec. 3: above de minimis but below P50,000."
+  },
+  "2008": {
+    "question": "Under CAO 01-2025, an e-commerce shipment with an FOB value of exactly P50,000 is classified as:",
+    "choices": {
+      "A": "Low-Value, Non-Dutiable Goods",
+      "B": "Correspondence and Documents",
+      "C": "Low-Value, Dutiable Goods",
+      "D": "High-Value Goods"
+    },
+    "correct": "D",
+    "note": "CAO 01-2025: High-Value means P50,000 or more."
+  },
+  "2009": {
+    "question": "Under CAO 01-2025, business documents with no commercial value fall under:",
+    "choices": {
+      "A": "Category 4",
+      "B": "Category 1",
+      "C": "Category 2",
+      "D": "Category 3"
+    },
+    "correct": "B",
+    "note": "CAO 01-2025, Sec. 3."
+  },
+  "2010": {
+    "question": "Which of the following is NOT covered by CAO 02-2021 on the informal entry process?",
+    "choices": {
+      "A": "Personal and household effects not in commercial quantity",
+      "B": "De minimis importations",
+      "C": "Commercial goods with FOB value below P50,000",
+      "D": "Informal entry goods subject to duties and taxes"
+    },
+    "correct": "B",
+    "note": "CAO 02-2021 excludes accompanied baggage, de minimis importations and relief consignments."
+  },
+  "2011": {
+    "question": "A commercial shipment has an FCA value of exactly P50,000. Which entry process applies?",
+    "choices": {
+      "A": "De minimis release",
+      "B": "Informal entry process",
+      "C": "Either one, at the option of the importer",
+      "D": "Formal entry process"
+    },
+    "correct": "D",
+    "note": "CMTA Sec. 402: informal entry covers commercial goods of LESS than P50,000."
+  },
+  "2012": {
+    "question": "When does an assessment become final?",
+    "choices": {
+      "A": "Fifteen (15) days after discharge of the goods",
+      "B": "Thirty (30) days after lodgement of the goods declaration",
+      "C": "Upon release of the goods from customs custody",
+      "D": "Fifteen (15) days after the importer or consignee receives the notice of assessment"
+    },
+    "correct": "D",
+    "note": "CMTA Sec. 429."
+  },
+  "2013": {
+    "question": "Absent fraud, the finality of a duty assessment becomes conclusive upon all parties after:",
+    "choices": {
+      "A": "Three (3) years from final payment, or upon completion of the post clearance audit",
+      "B": "One (1) year from release of the goods",
+      "C": "Ten (10) years from importation",
+      "D": "Five (5) years from lodgement of the goods declaration"
+    },
+    "correct": "A",
+    "note": "CMTA Sec. 430."
+  },
+  "2014": {
+    "question": "An importer disputes the assessment made by the customs officer. How may the goods be released while the dispute is pending?",
+    "choices": {
+      "A": "The District Collector may release them upon security covering the disputed amount",
+      "B": "They are released free of any security",
+      "C": "The customs broker may release them upon a written undertaking alone",
+      "D": "They cannot be released until the Court of Tax Appeals decides"
+    },
+    "correct": "A",
+    "note": "CMTA Sec. 425: the assessment is tentative."
+  },
+  "2015": {
+    "question": "Under the CMTA, when may express air shipments be released before payment of duties and taxes?",
+    "choices": {
+      "A": "When the consignee is an individual",
+      "B": "At any time, as express shipments are exempt",
+      "C": "Upon posting of sufficient security",
+      "D": "Upon presentation of the air waybill only"
+    },
+    "correct": "C",
+    "note": "CMTA Sec. 439."
+  },
+  "2016": {
+    "question": "As a general rule, imported goods shall be released from customs custody when:",
+    "choices": {
+      "A": "The goods declaration has been lodged",
+      "B": "The vessel has filed its manifest",
+      "C": "Duties and taxes are paid or secured and legal requirements are complied with",
+      "D": "The goods have been discharged and inventoried"
+    },
+    "correct": "C",
+    "note": "CMTA Sec. 431."
+  },
+  "2017": {
+    "question": "How shall goods exported from the Philippines be declared?",
+    "choices": {
+      "A": "Through a verbal declaration to the arrastre operator",
+      "B": "Through an import goods declaration marked 'for export'",
+      "C": "No declaration is required for exports",
+      "D": "Through an electronically signed export declaration lodged with a competent customs office"
+    },
+    "correct": "D",
+    "note": "CMTA Sec. 500."
+  },
+  "2018": {
+    "question": "Who may self-certify the origin of goods for export?",
+    "choices": {
+      "A": "Any exporter, without conditions",
+      "B": "The carrier of the goods",
+      "C": "An exporter accredited to do so",
+      "D": "The foreign buyer"
+    },
+    "correct": "C",
+    "note": "CMTA Sec. 503."
+  },
+  "2019": {
+    "question": "Goods in customs transit from the port of entry to a customs bonded warehouse are:",
+    "choices": {
+      "A": "Not charged duties and taxes at the port of entry",
+      "B": "Fully assessed and paid at the port of entry",
+      "C": "Charged half of the duties at the port of entry",
+      "D": "Treated as abandoned upon leaving the port"
+    },
+    "correct": "A",
+    "note": "CMTA Sec. 601."
+  },
+  "2020": {
+    "question": "What is the minimum general transportation security that carriers of goods in customs transit must post?",
+    "choices": {
+      "A": "P10,000",
+      "B": "P500,000",
+      "C": "P100,000",
+      "D": "P50,000"
+    },
+    "correct": "D",
+    "note": "CMTA Sec. 602."
+  },
+  "2021": {
+    "question": "Goods admitted for transshipment must be exported within what period from arrival, unless extended?",
+    "choices": {
+      "A": "One (1) year",
+      "B": "Thirty (30) days",
+      "C": "Sixty (60) days",
+      "D": "Fifteen (15) days"
+    },
+    "correct": "B",
+    "note": "CMTA Sec. 603."
+  },
+  "2022": {
+    "question": "What is the duty treatment of goods properly entered for transshipment?",
+    "choices": {
+      "A": "They pay 50% of the regular duty",
+      "B": "They pay duties and taxes upon arrival, refundable on export",
+      "C": "They are not subject to the payment of duties and taxes",
+      "D": "They pay only VAT"
+    },
+    "correct": "C",
+    "note": "CMTA Sec. 603."
+  },
+  "2023": {
+    "question": "Goods entered for immediate re-exportation were covered by security. When is the security released?",
+    "choices": {
+      "A": "Upon lodgement of the export declaration",
+      "B": "Thirty (30) days after departure of the vessel",
+      "C": "Upon loading of the goods on the carrying vessel",
+      "D": "Upon proof that the goods were landed outside the Philippines"
+    },
+    "correct": "D",
+    "note": "CMTA Sec. 604."
+  },
+  "2024": {
+    "question": "What is the maximum storage period of non-perishable goods in a customs bonded warehouse, counted from arrival?",
+    "choices": {
+      "A": "Six (6) months",
+      "B": "Three (3) years",
+      "C": "Three (3) months",
+      "D": "One (1) year"
+    },
+    "correct": "D",
+    "note": "CMTA Sec. 811."
+  },
+  "2025": {
+    "question": "A shipment of perishable goods is stored in a customs bonded warehouse. What is the storage period and possible extension?",
+    "choices": {
+      "A": "Three (3) months from arrival, extendible for another three (3) months upon written request",
+      "B": "One (1) month from arrival, not extendible",
+      "C": "One (1) year from arrival, extendible for another year",
+      "D": "Six (6) months from arrival, extendible for another six (6) months"
+    },
+    "correct": "A",
+    "note": "CMTA Sec. 811."
+  },
+  "2026": {
+    "question": "Goods entered for warehousing are not withdrawn within the storage period allowed by law. What happens?",
+    "choices": {
+      "A": "They are released free of duties",
+      "B": "They are deemed abandoned",
+      "C": "The storage period renews automatically",
+      "D": "They are converted to goods in transit"
+    },
+    "correct": "B",
+    "note": "CMTA Secs. 811 and 1129."
+  },
+  "2027": {
+    "question": "The security required upon entry of goods for warehousing shall be equal to:",
+    "choices": {
+      "A": "The full value of the goods",
+      "B": "One hundred fifty percent (150%) of the duties and taxes",
+      "C": "The computed duties and taxes",
+      "D": "Fifty percent (50%) of the dutiable value"
+    },
+    "correct": "C",
+    "note": "CMTA Sec. 808."
+  },
+  "2028": {
+    "question": "When is a warehouse operator liable for duties and taxes on goods lost in the warehouse?",
+    "choices": {
+      "A": "When the loss is due to the operator's gross negligence or willful misconduct",
+      "B": "Only when the importer proves the operator profited",
+      "C": "Never, since the Bureau controls the warehouse",
+      "D": "Only when the loss happens after the storage period"
+    },
+    "correct": "A",
+    "note": "CMTA Sec. 805."
+  },
+  "2029": {
+    "question": "Which of the following is a NON-manufacturing type of customs bonded warehouse?",
+    "choices": {
+      "A": "Common manufacturing bonded warehouse",
+      "B": "Industry-specific manufacturing bonded warehouse",
+      "C": "Public bonded warehouse",
+      "D": "Miscellaneous manufacturing bonded warehouse"
+    },
+    "correct": "C",
+    "note": "CMTA Secs. 802-803."
+  },
+  "2030": {
+    "question": "Goods in a free zone are to be withdrawn into the customs territory. When is the goods declaration required?",
+    "choices": {
+      "A": "At the time of withdrawal",
+      "B": "Only upon admission into the free zone",
+      "C": "No declaration is needed",
+      "D": "One (1) year after withdrawal"
+    },
+    "correct": "A",
+    "note": "CMTA Sec. 814."
+  },
+  "2031": {
+    "question": "Fish caught by a Philippine-registered fishing vessel were brought to the Philippines by a foreign-registered cargo vessel not attached to the fishing vessel. Do they qualify as conditionally exempt under Sec. 800(a)?",
+    "choices": {
+      "A": "No, they must be imported on the same Philippine vessel or crafts attached to it",
+      "B": "Yes, provided the crew of the carrying vessel are Filipinos",
+      "C": "Yes, because the fishing vessel is of Philippine registry",
+      "D": "Yes, provided the fish were not processed"
+    },
+    "correct": "A",
+    "note": "CMTA Sec. 800(a)."
+  },
+  "2032": {
+    "question": "Undeveloped films exposed abroad by resident Filipino citizens are re-imported. Aside from identification that they are the same films previously exported, what is required?",
+    "choices": {
+      "A": "Affidavit by the leading actors",
+      "B": "Affidavit by a disinterested third party",
+      "C": "Affidavit by the importer",
+      "D": "Certificate of Origin from the foreign country"
+    },
+    "correct": "C",
+    "note": "CMTA Sec. 800(k)."
+  },
+  "2033": {
+    "question": "A foreign consultant's contract with the Philippine government ends. Within what period must the conditionally exempt goods be exported, without extension?",
+    "choices": {
+      "A": "Thirty (30) days after the expiration of the contract",
+      "B": "Three (3) months from acceptance of the goods declaration",
+      "C": "Six (6) months from arrival in the Philippines",
+      "D": "Three (3) months after the expiration of the term or contract"
+    },
+    "correct": "D",
+    "note": "CMTA Sec. 800, paragraph on foreign consultants and experts."
+  },
+  "2034": {
+    "question": "A foreign machine is brought in for reconditioning and will be re-exported. What security is required?",
+    "choices": {
+      "A": "Fifty percent (50%) of the duties, taxes and other charges",
+      "B": "One hundred percent (100%) of the duties, taxes and other charges",
+      "C": "No security, since the machine is for re-export",
+      "D": "One hundred fifty percent (150%) of the duties and taxes"
+    },
+    "correct": "B",
+    "note": "CMTA Sec. 800(d)."
+  },
+  "2035": {
+    "question": "Salvage equipment not available locally was admitted with security. What is the re-export period and possible extension?",
+    "choices": {
+      "A": "Six (6) months from acceptance of the goods declaration, extendible by not more than six (6) months",
+      "B": "Three (3) months from discharge, not extendible",
+      "C": "Three (3) months from acceptance, extendible by three (3) months",
+      "D": "One (1) year from arrival, extendible by one (1) year"
+    },
+    "correct": "A",
+    "note": "CMTA Sec. 800(b)."
+  },
+  "2036": {
+    "question": "A returning resident stayed abroad for three (3) years and has not used the privilege in the past six (6) months. What is the maximum value of personal and household effects exempt from duty and tax?",
+    "choices": {
+      "A": "P350,000",
+      "B": "P250,000",
+      "C": "P150,000",
+      "D": "P100,000"
+    },
+    "correct": "C",
+    "note": "CMTA Sec. 800(f): less than five years abroad."
+  },
+  "2037": {
+    "question": "The duty-free personal and household effects of a returning resident must arrive not later than how many days after the owner's return?",
+    "choices": {
+      "A": "Ninety (90) days",
+      "B": "Sixty (60) days",
+      "C": "Fifteen (15) days",
+      "D": "One hundred eighty (180) days"
+    },
+    "correct": "B",
+    "note": "CMTA Sec. 800(f)."
+  },
+  "2038": {
+    "question": "Goods donated to a relief organization for free distribution to the needy are claimed as duty exempt. Certification may come from which agencies, as applicable?",
+    "choices": {
+      "A": "DOF, BIR or BSP",
+      "B": "DTI, DOLE or DILG",
+      "C": "DFA, DND or DOJ",
+      "D": "DSWD, DepEd or DOH"
+    },
+    "correct": "D",
+    "note": "CMTA Sec. 800(m)."
+  },
+  "2039": {
+    "question": "An importer states in writing to the District Collector the intention to abandon a shipment. What is the effect?",
+    "choices": {
+      "A": "The carrier becomes the owner of the goods",
+      "B": "The goods are returned to the supplier automatically",
+      "C": "The goods become property of the government",
+      "D": "The importer may reclaim them any time before auction"
+    },
+    "correct": "C",
+    "note": "CMTA Secs. 1129(a) and 1130."
+  },
+  "2040": {
+    "question": "The importer paid the assessed duties but, after due notice, did not claim the goods. After how many days from payment are they deemed abandoned?",
+    "choices": {
+      "A": "Fifteen (15) days",
+      "B": "Thirty (30) days",
+      "C": "Sixty (60) days",
+      "D": "Ninety (90) days"
+    },
+    "correct": "B",
+    "note": "CMTA Sec. 1129(d)."
+  },
+  "2041": {
+    "question": "Goods were impliedly abandoned but the Bureau has not yet disposed of them. Within what period after the prescribed period lapses may the owner reclaim them?",
+    "choices": {
+      "A": "Sixty (60) days",
+      "B": "One (1) year",
+      "C": "Five (5) days",
+      "D": "Thirty (30) days"
+    },
+    "correct": "D",
+    "note": "CMTA Sec. 1130: all legal requirements, duties, taxes, fees and expenses must be settled."
+  },
+  "2042": {
+    "question": "A consignee receives due notice but still fails to file the goods declaration within the period allowed by law. The shipment is:",
+    "choices": {
+      "A": "Expressly abandoned",
+      "B": "Converted into a warehousing entry",
+      "C": "Automatically released under tentative assessment",
+      "D": "Impliedly abandoned"
+    },
+    "correct": "D",
+    "note": "CMTA Sec. 1129(b)."
+  },
+  "2043": {
+    "question": "A protest against the assessment must be filed with the Commissioner:",
+    "choices": {
+      "A": "When payment is made or within fifteen (15) days thereafter",
+      "B": "Within one (1) year from lodgement",
+      "C": "Within sixty (60) days from release of the goods",
+      "D": "Within thirty (30) days from discharge of the goods"
+    },
+    "correct": "A",
+    "note": "CMTA Sec. 1106."
+  },
+  "2044": {
+    "question": "A party adversely affected by an appealable ruling of the Commissioner may appeal to the Court of Tax Appeals within:",
+    "choices": {
+      "A": "Ninety (90) days",
+      "B": "Thirty (30) days",
+      "C": "Ten (10) days",
+      "D": "Sixty (60) days"
+    },
+    "correct": "B",
+    "note": "CMTA Sec. 1104."
+  },
+  "2045": {
+    "question": "An overpayment of duty due to an error in assessment amounts to P3,000. Under the CMTA, will a refund be granted?",
+    "choices": {
+      "A": "No, because the amount is below P5,000",
+      "B": "Yes, any overpayment is refundable",
+      "C": "Yes, but only as a tax credit",
+      "D": "No, because assessment errors are never refundable"
+    },
+    "correct": "A",
+    "note": "CMTA Sec. 903; the P5,000 floor may be adjusted by the Secretary of Finance."
+  },
+  "2046": {
+    "question": "To claim drawback on imported materials used in manufactured goods, exportation must be made within what period from importation?",
+    "choices": {
+      "A": "Six (6) months",
+      "B": "One (1) year",
+      "C": "Three (3) years",
+      "D": "Two (2) years"
+    },
+    "correct": "B",
+    "note": "CMTA Sec. 900."
+  },
+  "2047": {
+    "question": "The drawback or refund of duty on imported fuel used to propel vessels engaged in trade with foreign countries shall not exceed:",
+    "choices": {
+      "A": "99% of the duty",
+      "B": "110% of the duty",
+      "C": "50% of the duty",
+      "D": "75% of the duty"
+    },
+    "correct": "A",
+    "note": "CMTA Sec. 900(a)."
+  },
+  "2048": {
+    "question": "A post clearance audit may cover a goods declaration within how many years from final payment of duties and taxes or customs clearance?",
+    "choices": {
+      "A": "Five (5) years",
+      "B": "Three (3) years",
+      "C": "Ten (10) years",
+      "D": "One (1) year"
+    },
+    "correct": "B",
+    "note": "CMTA Sec. 1000."
+  },
+  "2049": {
+    "question": "How long must a customs broker keep records of a goods declaration?",
+    "choices": {
+      "A": "Ten (10) years from registration with the BOC",
+      "B": "Three (3) years from the date of filing of the goods declaration",
+      "C": "Five (5) years from arrival of the vessel",
+      "D": "One (1) year from release of the goods"
+    },
+    "correct": "B",
+    "note": "CMTA Sec. 1003."
+  },
+  "2050": {
+    "question": "A post clearance audit finds a deficiency due to the importer's negligence. What is the fine?",
+    "choices": {
+      "A": "Six (6) times the revenue loss",
+      "B": "50% of the revenue loss",
+      "C": "125% of the revenue loss",
+      "D": "250% of the revenue loss"
+    },
+    "correct": "C",
+    "note": "CMTA Sec. 1005."
+  },
+  "2051": {
+    "question": "The reduction or cancellation, in whole or in part, of duties and taxes that have not yet been paid is called:",
+    "choices": {
+      "A": "Compromise",
+      "B": "Drawback",
+      "C": "Abatement",
+      "D": "Refund"
+    },
+    "correct": "C",
+    "note": "CMTA Sec. 102(a)."
+  },
+  "2052": {
+    "question": "The return, in whole or in part, of duties and taxes already paid is called:",
+    "choices": {
+      "A": "Reexportation",
+      "B": "Refund",
+      "C": "Abatement",
+      "D": "Security"
+    },
+    "correct": "B",
+    "note": "CMTA Sec. 102."
+  },
+  "2053": {
+    "question": "Goods in free circulation in the Philippines that leave the country to stay permanently abroad undergo:",
+    "choices": {
+      "A": "Actual or outright exportation",
+      "B": "Transshipment",
+      "C": "Customs transit",
+      "D": "Reexportation"
+    },
+    "correct": "A",
+    "note": "CMTA Sec. 102(b)."
+  },
+  "2054": {
+    "question": "The act of bringing imported goods, directly or through transit, into a free zone is called:",
+    "choices": {
+      "A": "Lodgement",
+      "B": "Admission",
+      "C": "Release",
+      "D": "Clearance"
+    },
+    "correct": "B",
+    "note": "CMTA Sec. 102(c)."
+  },
+  "2055": {
+    "question": "Which term means an accredited trade participant that meets international standards for a secure supply chain?",
+    "choices": {
+      "A": "Authorized Economic Operator",
+      "B": "Value Added Service Provider",
+      "C": "Non-Vessel Operating Common Carrier",
+      "D": "Super Green Lane broker"
+    },
+    "correct": "A",
+    "note": "CMTA Sec. 102(g)."
+  },
+  "2056": {
+    "question": "The completion of customs formalities needed to let goods enter for consumption, be warehoused, transit, be exported or move to another procedure is called:",
+    "choices": {
+      "A": "Clearance",
+      "B": "Assessment",
+      "C": "Lodgement",
+      "D": "Appraisal"
+    },
+    "correct": "A",
+    "note": "CMTA Sec. 102(k)."
+  },
+  "2057": {
+    "question": "Which best describes a 'customs officer' under the CMTA?",
+    "choices": {
+      "A": "Any employee of the Department of Finance",
+      "B": "Any clerical employee assigned at a port",
+      "C": "A licensed customs broker dealing with the Bureau",
+      "D": "A Bureau official who exercises discretion and is not doing purely clerical work"
+    },
+    "correct": "D",
+    "note": "CMTA Sec. 102(p)."
+  },
+  "2058": {
+    "question": "Registering a goods declaration with the Bureau is known as:",
+    "choices": {
+      "A": "Liquidation",
+      "B": "Release",
+      "C": "Assessment",
+      "D": "Lodgement"
+    },
+    "correct": "D",
+    "note": "CMTA Sec. 102(dd)."
+  },
+  "2059": {
+    "question": "A carrier that issues its own transport documents, often for less-than-container-load shipments, with or without owning vessels is a:",
+    "choices": {
+      "A": "Customs broker",
+      "B": "Non-Vessel Operating Common Carrier",
+      "C": "Customs facility operator",
+      "D": "Arrastre operator"
+    },
+    "correct": "B",
+    "note": "CMTA Sec. 102(ee)."
+  },
+  "2060": {
+    "question": "Importing goods without the required documents or without clearance through customs, to evade duties and taxes, is:",
+    "choices": {
+      "A": "Misclassification",
+      "B": "Constructive importation",
+      "C": "Outright smuggling",
+      "D": "Technical smuggling"
+    },
+    "correct": "C",
+    "note": "CMTA Sec. 102(ff)."
+  },
+  "2061": {
+    "question": "An importer declares a false quantity and value in the goods declaration to lower the taxes due. This is:",
+    "choices": {
+      "A": "Transshipment",
+      "B": "Technical smuggling",
+      "C": "Abandonment",
+      "D": "Outright smuggling"
+    },
+    "correct": "B",
+    "note": "CMTA Sec. 102(pp)."
+  },
+  "2062": {
+    "question": "The action by the Bureau that places goods under clearance at the disposal of the party concerned is:",
+    "choices": {
+      "A": "Admission",
+      "B": "Release of goods",
+      "C": "Entry",
+      "D": "Lodgement"
+    },
+    "correct": "B",
+    "note": "CMTA Sec. 102(kk)."
+  },
+  "2063": {
+    "question": "Releasing goods that are the subject of a dispute after a cash bond equal to the duties and taxes due is posted is called:",
+    "choices": {
+      "A": "Advance clearance",
+      "B": "Tentative release",
+      "C": "Conditional importation",
+      "D": "Provisional lodgement"
+    },
+    "correct": "B",
+    "note": "CMTA Sec. 102(qq)."
+  },
+  "2064": {
+    "question": "The movement of goods under customs control from one customs office to another is called:",
+    "choices": {
+      "A": "Admission",
+      "B": "Reexportation",
+      "C": "Transshipment",
+      "D": "Transit"
+    },
+    "correct": "D",
+    "note": "CMTA Sec. 102(rr)."
+  },
+  "2065": {
+    "question": "Goods are moved under customs control from the importing means of transport to the exporting one within the same customs office. This is:",
+    "choices": {
+      "A": "Warehousing",
+      "B": "Transshipment",
+      "C": "Admission",
+      "D": "Transit"
+    },
+    "correct": "B",
+    "note": "CMTA Sec. 102(ss)."
+  },
+  "2066": {
+    "question": "A person who deals with the Bureau for and on behalf of another in importing, exporting, moving or storing goods is a:",
+    "choices": {
+      "A": "Traveler",
+      "B": "Foreign exporter",
+      "C": "Customs officer",
+      "D": "Third party"
+    },
+    "correct": "D",
+    "note": "CMTA Sec. 102(uu)."
+  },
+  "2067": {
+    "question": "The place where a vessel or aircraft unloads shipments for dispatch to the consignees is the:",
+    "choices": {
+      "A": "Port of loading",
+      "B": "Free zone",
+      "C": "Port of discharge",
+      "D": "Customs warehouse"
+    },
+    "correct": "C",
+    "note": "CMTA Sec. 102(ii)."
+  },
+  "2068": {
+    "question": "Which statement about conditional importation is correct?",
+    "choices": {
+      "A": "The goods may be freely sold once released",
+      "B": "The goods become permanently duty free upon arrival",
+      "C": "Duties are relieved on condition that the goods are re-exported within a set period without substantial change",
+      "D": "The goods must be substantially transformed before re-export"
+    },
+    "correct": "C",
+    "note": "CMTA Sec. 102(m)."
+  },
+  "2069": {
+    "question": "Unpaid duties and taxes accrue legal interest from final assessment at what rate?",
+    "choices": {
+      "A": "25% per annum",
+      "B": "6% per annum",
+      "C": "20% per annum",
+      "D": "12% per annum"
+    },
+    "correct": "C",
+    "note": "CMTA Sec. 104."
+  },
+  "2070": {
+    "question": "As a rule, imported goods for consumption are subject to the duty rates in force on:",
+    "choices": {
+      "A": "The date of importation",
+      "B": "The date of shipment from the exporting country",
+      "C": "The date the goods leave customs custody",
+      "D": "The date of the purchase order"
+    },
+    "correct": "A",
+    "note": "CMTA Sec. 105."
+  },
+  "2071": {
+    "question": "For goods withdrawn from a warehouse for consumption, the applicable duty rate is the one in force on:",
+    "choices": {
+      "A": "The date of withdrawal",
+      "B": "The date the goods were loaded abroad",
+      "C": "The date of the warehouse operator's accreditation",
+      "D": "The date of the commercial invoice"
+    },
+    "correct": "A",
+    "note": "CMTA Sec. 105."
+  },
+  "2072": {
+    "question": "Goods are sold at a customs public auction. Which duty rate applies?",
+    "choices": {
+      "A": "The rate in force on the date of seizure",
+      "B": "The rate in force on the date of importation",
+      "C": "The rate in force on the date of the auction",
+      "D": "The rate in force on the date of abandonment"
+    },
+    "correct": "C",
+    "note": "CMTA Sec. 105."
+  },
+  "2073": {
+    "question": "Which of the following is NOT listed as a possible declarant?",
+    "choices": {
+      "A": "The importer",
+      "B": "An authorized customs broker",
+      "C": "The exporter",
+      "D": "The arrastre operator"
+    },
+    "correct": "D",
+    "note": "CMTA Sec. 106."
+  },
+  "2074": {
+    "question": "A licensed customs broker signs a goods declaration for an importer. Which statement is correct?",
+    "choices": {
+      "A": "The broker answers for the accuracy of the declaration but not for payment of the duties and taxes",
+      "B": "The broker answers for both and the importer for neither",
+      "C": "The broker answers for payment but not for accuracy",
+      "D": "The broker answers for neither accuracy nor payment"
+    },
+    "correct": "A",
+    "note": "CMTA Sec. 107."
+  },
+  "2075": {
+    "question": "How does the CMTA treat inadvertent errors in a goods declaration made without fraud or gross negligence?",
+    "choices": {
+      "A": "No substantial penalties are imposed",
+      "B": "The goods are automatically forfeited",
+      "C": "A 500% surcharge is imposed",
+      "D": "The declarant's accreditation is revoked"
+    },
+    "correct": "A",
+    "note": "CMTA Sec. 108."
+  },
+  "2076": {
+    "question": "A decision or advance ruling requested from the Bureau is due within how many days from submission of the required documents?",
+    "choices": {
+      "A": "Ninety (90) days",
+      "B": "Ten (10) days",
+      "C": "Thirty (30) days",
+      "D": "Sixty (60) days"
+    },
+    "correct": "C",
+    "note": "CMTA Sec. 113."
+  },
+  "2077": {
+    "question": "A party adversely affected by a decision of the Bureau has how long from receipt to appeal under the general right of appeal?",
+    "choices": {
+      "A": "Forty-five (45) days",
+      "B": "Sixty (60) days",
+      "C": "Five (5) days",
+      "D": "Fifteen (15) days"
+    },
+    "correct": "D",
+    "note": "CMTA Sec. 114."
+  },
+  "2078": {
+    "question": "Which statement about free importation and exportation is correct?",
+    "choices": {
+      "A": "Goods may move without permits or licenses unless a law or regulation provides otherwise",
+      "B": "Permits are required only for goods above P50,000",
+      "C": "All goods need an import permit",
+      "D": "Only government goods may move without permits"
+    },
+    "correct": "A",
+    "note": "CMTA Sec. 116."
+  },
+  "2079": {
+    "question": "Which of the following is a PROHIBITED importation under Sec. 118?",
+    "choices": {
+      "A": "Adulterated or misbranded food or drugs",
+      "B": "Lottery and sweepstakes tickets",
+      "C": "Firearms and ammunition",
+      "D": "Opium pipes"
+    },
+    "correct": "A",
+    "note": "CMTA Secs. 118-119: the other three are listed as restricted."
+  },
+  "2080": {
+    "question": "Which of the following is a RESTRICTED importation, allowed only when authorized by law or regulation?",
+    "choices": {
+      "A": "Materials advocating treason or rebellion",
+      "B": "Obscene or immoral materials",
+      "C": "Explosives and firearms",
+      "D": "Infringing goods"
+    },
+    "correct": "C",
+    "note": "CMTA Secs. 118-119."
+  },
+  "2081": {
+    "question": "After a declaration of calamity, which treatment applies to relief consignments?",
+    "choices": {
+      "A": "Priority and simplified procedures, including clearance outside regular working hours",
+      "B": "Formal entry with no provisional declaration allowed",
+      "C": "Automatic forfeiture if unclaimed within one day",
+      "D": "Full physical examination of every package"
+    },
+    "correct": "A",
+    "note": "CMTA Sec. 120."
+  },
+  "2082": {
+    "question": "Relief consignments are exempt from duties and taxes when imported:",
+    "choices": {
+      "A": "At any time by any private company",
+      "B": "Only if carried by a Philippine vessel",
+      "C": "Only for resale at low prices",
+      "D": "During a state of calamity and intended for a specific calamity area for its victims"
+    },
+    "correct": "D",
+    "note": "CMTA Sec. 121."
+  },
+  "2083": {
+    "question": "District Collectors and assessors may not be assigned in the same area for more than:",
+    "choices": {
+      "A": "Three (3) years",
+      "B": "Six (6) years",
+      "C": "Five (5) years",
+      "D": "One (1) year"
+    },
+    "correct": "A",
+    "note": "CMTA Sec. 201."
+  },
+  "2084": {
+    "question": "Interpretations of the CMTA made by the Commissioner are subject to review by the:",
+    "choices": {
+      "A": "Tariff Commission",
+      "B": "Secretary of Trade and Industry",
+      "C": "Secretary of Finance",
+      "D": "District Collector"
+    },
+    "correct": "C",
+    "note": "CMTA Sec. 201."
+  },
+  "2085": {
+    "question": "Who may open or close a port of entry?",
+    "choices": {
+      "A": "The Commissioner of Customs alone",
+      "B": "The District Collector, with approval of the port authority",
+      "C": "The President, upon recommendation of the Secretary of Finance",
+      "D": "The Secretary of Transportation"
+    },
+    "correct": "C",
+    "note": "CMTA Sec. 208."
+  },
+  "2086": {
+    "question": "The designation of an acting District Collector must be reported to the Commissioner within:",
+    "choices": {
+      "A": "Three (3) days",
+      "B": "Five (5) days",
+      "C": "Twenty-four (24) hours",
+      "D": "Fifteen (15) days"
+    },
+    "correct": "C",
+    "note": "CMTA Sec. 211."
+  },
+  "2087": {
+    "question": "Customs officers need to search a dwelling house. What is required?",
+    "choices": {
+      "A": "A mission order from the Commissioner only",
+      "B": "A search warrant issued by a judge",
+      "C": "A written order of the District Collector only",
+      "D": "No authority, as customs police power covers dwellings"
+    },
+    "correct": "B",
+    "note": "CMTA Sec. 220."
+  },
+  "2088": {
+    "question": "A pursuit of a vessel begins in Philippine territorial waters and the vessel flees to the high seas. What may customs do?",
+    "choices": {
+      "A": "End the pursuit at the territorial limit",
+      "B": "Wait until the vessel returns to port",
+      "C": "Refer the matter only to the flag state",
+      "D": "Continue the pursuit and seize the vessel on the high seas"
+    },
+    "correct": "D",
+    "note": "CMTA Sec. 300."
+  },
+  "2089": {
+    "question": "Who may declare premises to be subject to customs jurisdiction, by executive order?",
+    "choices": {
+      "A": "The Secretary of Finance",
+      "B": "The District Collector",
+      "C": "The Commissioner of Customs",
+      "D": "The President"
+    },
+    "correct": "D",
+    "note": "CMTA Sec. 304."
+  },
+  "2090": {
+    "question": "Who appoints the Commissioner of Customs?",
+    "choices": {
+      "A": "The Secretary of Finance",
+      "B": "The President",
+      "C": "The Civil Service Commission",
+      "D": "The Commission on Appointments"
+    },
+    "correct": "B",
+    "note": "CMTA Sec. 200."
+  },
+  "2091": {
+    "question": "Vessels and aircraft engaged in foreign trade must use:",
+    "choices": {
+      "A": "Private wharves only",
+      "B": "Any port chosen by the master",
+      "C": "Any free zone pier",
+      "D": "Designated ports of entry"
+    },
+    "correct": "D",
+    "note": "CMTA Sec. 1201."
+  },
+  "2092": {
+    "question": "Unauthorized tugboats and other craft must keep what minimum distance from an arriving vessel in foreign trade?",
+    "choices": {
+      "A": "10 meters",
+      "B": "50 meters",
+      "C": "500 meters",
+      "D": "100 meters"
+    },
+    "correct": "B",
+    "note": "CMTA Sec. 1202."
+  },
+  "2093": {
+    "question": "Which of these must the master present to the boarding officers when the vessel enters?",
+    "choices": {
+      "A": "The goods declaration of each consignee",
+      "B": "The Tax Exemption Indorsement",
+      "C": "The stowage plan",
+      "D": "The importer's income tax return"
+    },
+    "correct": "C",
+    "note": "CMTA Sec. 1203."
+  },
+  "2094": {
+    "question": "How must the electronic copy of the cargo manifest from a foreign port be submitted?",
+    "choices": {
+      "A": "After assessment of all goods declarations",
+      "B": "Only upon request of the consignee",
+      "C": "In advance, within the cut-off period set by the Bureau",
+      "D": "Thirty (30) days after unloading"
+    },
+    "correct": "C",
+    "note": "CMTA Sec. 1204."
+  },
+  "2095": {
+    "question": "At which port or ports are TWO hard copies of the manifest required?",
+    "choices": {
+      "A": "Subic and Clark only",
+      "B": "All ports of entry",
+      "C": "Port of Cebu and Port of Davao",
+      "D": "Port of Manila and Manila International Container Port"
+    },
+    "correct": "D",
+    "note": "CMTA Sec. 1204: other ports require one."
+  },
+  "2096": {
+    "question": "A cargo manifest is written in a foreign language other than English. What is required?",
+    "choices": {
+      "A": "The vessel must be denied entry",
+      "B": "It must come with an English translation",
+      "C": "It is accepted as is",
+      "D": "It must be rewritten in Filipino only"
+    },
+    "correct": "B",
+    "note": "CMTA Sec. 1205."
+  },
+  "2097": {
+    "question": "A vessel departs before entry is made and no weather or other necessity forced it. What may the District Collector do?",
+    "choices": {
+      "A": "Forfeit all cargo of other ports",
+      "B": "Nothing, since it has not yet entered",
+      "C": "Cancel the master's passport",
+      "D": "Arrest the vessel and bring it back"
+    },
+    "correct": "D",
+    "note": "CMTA Sec. 1209."
+  },
+  "2098": {
+    "question": "Physical inspection of goods covered by an alert order must be done within:",
+    "choices": {
+      "A": "12 hours",
+      "B": "5 days",
+      "C": "48 hours",
+      "D": "15 days"
+    },
+    "correct": "C",
+    "note": "CMTA Sec. 1111."
+  },
+  "2099": {
+    "question": "For PERISHABLE goods, within what period must the District Collector issue a release order or a warrant of seizure?",
+    "choices": {
+      "A": "Fifteen (15) days",
+      "B": "Five (5) days",
+      "C": "Two (2) days",
+      "D": "Ten (10) days"
+    },
+    "correct": "C",
+    "note": "CMTA Sec. 1116: five days for other goods."
+  },
+  "2100": {
+    "question": "Who has authority to issue a warrant of seizure and detention, upon probable cause?",
+    "choices": {
+      "A": "The District Collector",
+      "B": "The arrastre operator",
+      "C": "The customs examiner",
+      "D": "The Secretary of Trade and Industry"
+    },
+    "correct": "A",
+    "note": "CMTA Sec. 1117."
+  },
+  "2101": {
+    "question": "No owner or agent of seized property appears within how many days after service of the warrant before it is forfeited?",
+    "choices": {
+      "A": "Thirty (30) days",
+      "B": "Fifteen (15) days",
+      "C": "Sixty (60) days",
+      "D": "Five (5) days"
+    },
+    "correct": "B",
+    "note": "CMTA Sec. 1121."
+  },
+  "2102": {
+    "question": "In forfeiture proceedings, who carries the burden of proof?",
+    "choices": {
+      "A": "The customs examiner",
+      "B": "The District Collector",
+      "C": "The Commissioner",
+      "D": "The claimant"
+    },
+    "correct": "D",
+    "note": "CMTA Sec. 1123."
+  },
+  "2103": {
+    "question": "In which case is settlement of a forfeiture by payment of fine NOT allowed?",
+    "choices": {
+      "A": "When the goods arrived by air",
+      "B": "When the goods are machinery",
+      "C": "When the importer is a first-time importer",
+      "D": "When there is fraud"
+    },
+    "correct": "D",
+    "note": "CMTA Sec. 1124."
+  },
+  "2104": {
+    "question": "The fine offered to settle a forfeiture case is equivalent to what percentage of the landed cost?",
+    "choices": {
+      "A": "10%",
+      "B": "30%",
+      "C": "50%",
+      "D": "100%"
+    },
+    "correct": "B",
+    "note": "CMTA Sec. 1124."
+  },
+  "2105": {
+    "question": "The redemption value of forfeited goods is what percentage of the landed cost?",
+    "choices": {
+      "A": "30%",
+      "B": "50%",
+      "C": "250%",
+      "D": "100%"
+    },
+    "correct": "D",
+    "note": "CMTA Sec. 1124."
+  },
+  "2106": {
+    "question": "Whose approval is needed to settle a forfeiture case by fine or redemption?",
+    "choices": {
+      "A": "The Commissioner of Customs",
+      "B": "The port operator",
+      "C": "The Tariff Commission",
+      "D": "The President"
+    },
+    "correct": "A",
+    "note": "CMTA Sec. 1124."
+  },
+  "2107": {
+    "question": "Within how many days from receipt of the District Collector's decision in a forfeiture case (non-perishable goods) may the party appeal to the Commissioner?",
+    "choices": {
+      "A": "Fifteen (15) days",
+      "B": "Thirty (30) days",
+      "C": "Sixty (60) days",
+      "D": "Five (5) days"
+    },
+    "correct": "A",
+    "note": "CMTA Sec. 1126: five days for perishable goods."
+  },
+  "2108": {
+    "question": "A District Collector's forfeiture decision is adverse to the government. What happens?",
+    "choices": {
+      "A": "It is reviewed only if the claimant appeals",
+      "B": "It goes directly to the Supreme Court",
+      "C": "It is automatically reviewed by the Commissioner",
+      "D": "It becomes final at once"
+    },
+    "correct": "C",
+    "note": "CMTA Sec. 1127."
+  },
+  "2109": {
+    "question": "A goods declaration was filed but, after due notice, the assessed duties remain unpaid. After how many days from final assessment are the goods deemed abandoned?",
+    "choices": {
+      "A": "Forty-five (45) days",
+      "B": "Five (5) days",
+      "C": "Fifteen (15) days",
+      "D": "Ninety (90) days"
+    },
+    "correct": "C",
+    "note": "CMTA Sec. 1129(c)."
+  },
+  "2110": {
+    "question": "Which of the following CANNOT be the subject of compromise by the Commissioner?",
+    "choices": {
+      "A": "Forfeiture cases",
+      "B": "Fines",
+      "C": "Surcharges",
+      "D": "Fines and surcharges approved by the Secretary of Finance"
+    },
+    "correct": "A",
+    "note": "CMTA Sec. 1131."
+  },
+  "2111": {
+    "question": "Distraint and levy are NOT allowed when the duties and taxes involved are not more than:",
+    "choices": {
+      "A": "P5,000",
+      "B": "P10,000",
+      "C": "P100,000",
+      "D": "P50,000"
+    },
+    "correct": "B",
+    "note": "CMTA Sec. 1132."
+  },
+  "2112": {
+    "question": "When may the Commissioner place a delinquent importer's property under constructive distraint?",
+    "choices": {
+      "A": "When the importer changes customs brokers",
+      "B": "When the importer is retiring from business, leaving, or concealing assets",
+      "C": "When the importer pays under protest",
+      "D": "When the importer files an appeal on time"
+    },
+    "correct": "B",
+    "note": "CMTA Sec. 1133."
+  },
+  "2113": {
+    "question": "No criminal case under the CMTA may be filed without the approval of the:",
+    "choices": {
+      "A": "District Collector",
+      "B": "Commissioner of Customs",
+      "C": "Tariff Commission",
+      "D": "Secretary of Foreign Affairs"
+    },
+    "correct": "B",
+    "note": "CMTA Sec. 1138."
+  },
+  "2114": {
+    "question": "Which of the following is NOT subject to disposition by the Bureau?",
+    "choices": {
+      "A": "Goods under a provisional declaration still within the period to complete it",
+      "B": "Abandoned goods",
+      "C": "Forfeited goods after liability is established",
+      "D": "Warehoused goods not withdrawn within the allowed period"
+    },
+    "correct": "A",
+    "note": "CMTA Sec. 1139."
+  },
+  "2115": {
+    "question": "Public auction of goods for disposition is held within 30 days after a posted and published notice of how many days?",
+    "choices": {
+      "A": "Ten (10) days",
+      "B": "Three (3) days",
+      "C": "Forty-five (45) days",
+      "D": "Twenty (20) days"
+    },
+    "correct": "A",
+    "note": "CMTA Sec. 1141."
+  },
+  "2116": {
+    "question": "Which persons are barred from bidding in customs auctions?",
+    "choices": {
+      "A": "All government employees",
+      "B": "Customs officers, their spouses, and relatives within the fourth degree",
+      "C": "All accredited importers",
+      "D": "All licensed customs brokers"
+    },
+    "correct": "B",
+    "note": "CMTA Sec. 1142."
+  },
+  "2117": {
+    "question": "In applying the proceeds of an auction of abandoned goods, which is paid first?",
+    "choices": {
+      "A": "Freight and lighterage",
+      "B": "Arrastre and storage charges",
+      "C": "Appraisal and sale costs",
+      "D": "Customs duties"
+    },
+    "correct": "D",
+    "note": "CMTA Sec. 1143."
+  },
+  "2118": {
+    "question": "Certified perishable goods may be sold at auction after a notice of how many days?",
+    "choices": {
+      "A": "Fifteen (15) days",
+      "B": "Thirty (30) days",
+      "C": "Ten (10) days",
+      "D": "Three (3) days"
+    },
+    "correct": "D",
+    "note": "CMTA Sec. 1144."
+  },
+  "2119": {
+    "question": "To which agency are forfeited explosives turned over?",
+    "choices": {
+      "A": "Armed Forces of the Philippines",
+      "B": "Department of Trade and Industry",
+      "C": "Dangerous Drugs Board",
+      "D": "Bangko Sentral ng Pilipinas"
+    },
+    "correct": "A",
+    "note": "CMTA Sec. 1147."
+  },
+  "2120": {
+    "question": "To which agency are forfeited narcotics and opium pipes turned over?",
+    "choices": {
+      "A": "Armed Forces of the Philippines",
+      "B": "Dangerous Drugs Board",
+      "C": "Tariff Commission",
+      "D": "Bangko Sentral ng Pilipinas"
+    },
+    "correct": "B",
+    "note": "CMTA Sec. 1147."
+  },
+  "2121": {
+    "question": "Unsold goods may be donated, officially used, re-exported or sold by negotiation after how many failed public biddings?",
+    "choices": {
+      "A": "Three (3)",
+      "B": "Two (2)",
+      "C": "One (1)",
+      "D": "Five (5)"
+    },
+    "correct": "B",
+    "note": "CMTA Sec. 1149, with approval of the Secretary of Finance."
+  },
+  "2122": {
+    "question": "Net proceeds of customs auctions, after the lawful deductions and claims, go to the:",
+    "choices": {
+      "A": "Port operator",
+      "B": "Forfeiture Fund",
+      "C": "Informer's personal account",
+      "D": "District Collector's office fund"
+    },
+    "correct": "B",
+    "note": "CMTA Sec. 1151."
+  },
+  "2123": {
+    "question": "What surcharge applies to misdeclaration, misclassification or undervaluation found without intent to defraud, where a surcharge is due?",
+    "choices": {
+      "A": "250% of the duty and tax due",
+      "B": "500% of the duty and tax due",
+      "C": "25% of the duty and tax due",
+      "D": "125% of the duty and tax due"
+    },
+    "correct": "A",
+    "note": "CMTA Sec. 1400."
+  },
+  "2124": {
+    "question": "The misdeclaration is intentional or fraudulent. What surcharge applies?",
+    "choices": {
+      "A": "500% of the duty and tax due",
+      "B": "250% of the duty and tax due",
+      "C": "100% of the duty and tax due",
+      "D": "300% of the duty and tax due"
+    },
+    "correct": "A",
+    "note": "CMTA Sec. 1400."
+  },
+  "2125": {
+    "question": "No surcharge for misdeclaration is imposed when the discrepancy in duty is:",
+    "choices": {
+      "A": "Less than 50%",
+      "B": "Less than 30%",
+      "C": "Less than 10%",
+      "D": "More than 30%"
+    },
+    "correct": "C",
+    "note": "CMTA Sec. 1400."
+  },
+  "2126": {
+    "question": "A discrepancy of more than what percentage is prima facie evidence of fraud?",
+    "choices": {
+      "A": "50%",
+      "B": "10%",
+      "C": "20%",
+      "D": "30%"
+    },
+    "correct": "D",
+    "note": "CMTA Sec. 1400."
+  },
+  "2127": {
+    "question": "A person refuses to produce records required by the Bureau. What surcharge applies on the dutiable value?",
+    "choices": {
+      "A": "50%",
+      "B": "20%",
+      "C": "100%",
+      "D": "5%"
+    },
+    "correct": "B",
+    "note": "CMTA Sec. 1402."
+  },
+  "2128": {
+    "question": "Dutiable goods found in baggage were not declared. They may be released upon payment of duties plus a surcharge of:",
+    "choices": {
+      "A": "10% of the landed cost",
+      "B": "30% of the landed cost",
+      "C": "250% of the landed cost",
+      "D": "100% of the landed cost"
+    },
+    "correct": "B",
+    "note": "CMTA Sec. 1404."
+  },
+  "2129": {
+    "question": "Unlawful importation where the appraised value exceeds P200 million is punished with:",
+    "choices": {
+      "A": "A fine of P300,000 only",
+      "B": "Suspension of accreditation only",
+      "C": "Six (6) months of imprisonment only",
+      "D": "Reclusion perpetua and a fine of at least P50 million"
+    },
+    "correct": "D",
+    "note": "CMTA Sec. 1401."
+  },
+  "2130": {
+    "question": "What surcharge applies to unauthorized withdrawal of goods from a bonded warehouse?",
+    "choices": {
+      "A": "25%",
+      "B": "10%",
+      "C": "50%",
+      "D": "125%"
+    },
+    "correct": "C",
+    "note": "CMTA Sec. 1422."
+  },
+  "2131": {
+    "question": "Assessed duties are not paid within 15 days of final assessment. What surcharge for late payment initially applies?",
+    "choices": {
+      "A": "30%",
+      "B": "2%",
+      "C": "10%",
+      "D": "50%"
+    },
+    "correct": "C",
+    "note": "CMTA Sec. 1425: 25% if delinquent for more than a year."
+  },
+  "2132": {
+    "question": "Which penalty covers failure to keep the records required by law?",
+    "choices": {
+      "A": "A written reprimand only",
+      "B": "Imprisonment of 1 to 30 days only",
+      "C": "Imprisonment of 3 years and 1 day to 6 years and/or a fine of P1 million",
+      "D": "A fine of P5,000 only"
+    },
+    "correct": "C",
+    "note": "CMTA Sec. 1427."
+  },
+  "2133": {
+    "question": "A general violation of the CMTA or its rules with no specific penalty carries a fine of:",
+    "choices": {
+      "A": "P100,000 to P300,000",
+      "B": "P1,000 to P5,000",
+      "C": "P1 million to P10 million",
+      "D": "P10,000 to P25,000"
+    },
+    "correct": "A",
+    "note": "CMTA Sec. 1430, which also allows imprisonment."
+  },
+  "2134": {
+    "question": "Besides imprisonment and fine, a customs officer convicted of the offenses in Sec. 1431 also suffers:",
+    "choices": {
+      "A": "Perpetual disqualification from public office",
+      "B": "Loss of one year of leave credits",
+      "C": "Suspension for thirty days",
+      "D": "Reassignment to another port"
+    },
+    "correct": "A",
+    "note": "CMTA Sec. 1431."
+  },
+  "2135": {
+    "question": "Customs takes samples of goods during examination. What must be done?",
+    "choices": {
+      "A": "The samples are automatically forfeited",
+      "B": "The importer must buy them back",
+      "C": "Nothing needs to be recorded",
+      "D": "A receipt must be issued for the samples"
+    },
+    "correct": "D",
+    "note": "CMTA Sec. 416."
+  },
+  "2136": {
+    "question": "As a general rule, who bears the expense of customs examination?",
+    "choices": {
+      "A": "The Secretary of Finance",
+      "B": "The foreign exporter in all cases",
+      "C": "The customs examiner",
+      "D": "The importer"
+    },
+    "correct": "D",
+    "note": "CMTA Secs. 419-422."
+  },
+  "2137": {
+    "question": "As a general rule, duty shall not be assessed on:",
+    "choices": {
+      "A": "More than the entered value",
+      "B": "Imported machinery",
+      "C": "Less than the entered value",
+      "D": "The transaction value"
+    },
+    "correct": "C",
+    "note": "CMTA Sec. 428, subject to its exceptions."
+  },
+  "2138": {
+    "question": "For which postal items is a separate goods declaration required?",
+    "choices": {
+      "A": "All postcards",
+      "B": "Items of no commercial value",
+      "C": "Ordinary letters",
+      "D": "Prohibited or regulated goods"
+    },
+    "correct": "D",
+    "note": "CMTA Sec. 438."
+  },
+  "2139": {
+    "question": "The advance clearance program for containerized cargo is:",
+    "choices": {
+      "A": "Limited to government cargo",
+      "B": "Limited to perishable air cargo",
+      "C": "Mandatory for all importers",
+      "D": "Voluntary"
+    },
+    "correct": "D",
+    "note": "CMTA Sec. 440."
+  },
+  "2140": {
+    "question": "What document is required for goods to move under customs transit?",
+    "choices": {
+      "A": "Transit permit",
+      "B": "Tax Exemption Indorsement",
+      "C": "Export declaration",
+      "D": "Certificate of Origin"
+    },
+    "correct": "A",
+    "note": "CMTA Sec. 600."
+  },
+  "2141": {
+    "question": "What is needed to withdraw goods from a customs bonded warehouse?",
+    "choices": {
+      "A": "A search warrant",
+      "B": "A withdrawal permit",
+      "C": "An alert order",
+      "D": "A tax credit certificate"
+    },
+    "correct": "B",
+    "note": "CMTA Sec. 809."
+  },
+  "2142": {
+    "question": "Goods kept in a bonded warehouse within the storage period and not withdrawn for consumption or another dutiable movement are:",
+    "choices": {
+      "A": "Not yet subjected to duty",
+      "B": "Taxed monthly at the full rate",
+      "C": "Charged twice the duty",
+      "D": "Deemed forfeited"
+    },
+    "correct": "A",
+    "note": "CMTA Sec. 812."
+  },
+  "2143": {
+    "question": "How long are bonded warehouse records kept available to the District Collector?",
+    "choices": {
+      "A": "Three (3) years",
+      "B": "Five (5) years",
+      "C": "One (1) year",
+      "D": "Ten (10) years"
+    },
+    "correct": "A",
+    "note": "CMTA Sec. 813."
+  },
+  "2144": {
+    "question": "Which is the general rule for goods in free zones?",
+    "choices": {
+      "A": "They pay half the regular duty",
+      "B": "They are not subject to duty and tax unless another law provides otherwise",
+      "C": "They are exempt only for thirty days",
+      "D": "They pay full duty upon admission"
+    },
+    "correct": "B",
+    "note": "CMTA Sec. 815."
+  },
+  "2145": {
+    "question": "Eligible drawback claims are paid or credited within how many days from receipt of a properly completed claim?",
+    "choices": {
+      "A": "One hundred twenty (120) days",
+      "B": "One (1) year",
+      "C": "Sixty (60) days",
+      "D": "Fifteen (15) days"
+    },
+    "correct": "C",
+    "note": "CMTA Sec. 901."
+  },
+  "2146": {
+    "question": "Obvious clerical errors in the computation of duties may be corrected if discovered within what period after release from customs custody?",
+    "choices": {
+      "A": "Six (6) months",
+      "B": "Fifteen (15) days",
+      "C": "Three (3) years",
+      "D": "One (1) year"
+    },
+    "correct": "D",
+    "note": "CMTA Sec. 912."
+  },
+  "2147": {
+    "question": "An application for an advance ruling must be filed at least how many days before importation?",
+    "choices": {
+      "A": "Thirty (30) days",
+      "B": "One hundred eighty (180) days",
+      "C": "Fifteen (15) days",
+      "D": "Ninety (90) days"
+    },
+    "correct": "D",
+    "note": "CMTA Sec. 1103."
+  },
+  "2148": {
+    "question": "Within how many days from receiving a protest must the Commissioner decide it?",
+    "choices": {
+      "A": "Ten (10) days",
+      "B": "Sixty (60) days",
+      "C": "Thirty (30) days",
+      "D": "Ninety (90) days"
+    },
+    "correct": "C",
+    "note": "CMTA Sec. 1110."
+  },
+  "2149": {
+    "question": "During a post clearance audit, the importer denies access to records. What is the effect?",
+    "choices": {
+      "A": "The declared value is accepted as final",
+      "B": "The goods declaration is deemed withdrawn",
+      "C": "A presumption arises that the transaction value is inaccurate",
+      "D": "The audit is closed"
+    },
+    "correct": "C",
+    "note": "CMTA Sec. 1002."
+  },
+  "2150": {
+    "question": "A protest under the CMTA is limited to which goods?",
+    "choices": {
+      "A": "All goods carried by the same vessel",
+      "B": "The goods covered by one goods declaration",
+      "C": "Any goods of the same tariff heading at any port",
+      "D": "All shipments of the importer within the year"
+    },
+    "correct": "B",
+    "note": "CMTA Sec. 1108."
+  },
+  "_verification_note": "IDs 1002-1444 are the original file; its questions were not all re-checked, and only 1331, 1333, 1334 and 1341 had their answers changed (see each 'note'). IDs 2001-2150 are new and cite their basis in 'note' (RA 10863 from the Supreme Court E-Library copy, CAO 01-2025, and CAO 02-2021 as reported by PortCalls; checked December 2026). Recheck for newer issuances before the exam. Earlier note from the original file: This file was checked against the full text of RA 10863 (CMTA, Sec. 100-800[l]), CMO 06-2020 (Informal Entry/SVI/CPRS), CAO 06-2016 & CMO 15-2017 (Returning Residents/OFW), CAO 02-2022 (ATA Carnet), CAO 01-2017 (traveler de minimis), the Florence Agreement/book duty exemption rules, and official BOC/DOF pages. 11 answers were corrected (each has its own 'note' field with the source). Questions whose specific tested fact (a number, office, form, box, code, or CMTA sub-section beyond 800(l)) could not be confirmed against any of those sources were removed rather than left unverified."
+}```
+
+## File: ./frontend/src/data/defaultQuizzes/cl.json
+```
+{
+  "_batch": "CuBLE 2027 Practice - CL (Customs Laws, Rules, Regulations, Ethics and Customs Broker Practices) - complete set",
+  "_verification_note": "Customs Administration Essentials: IDs 2001-2062. Administrative and Judicial Proceedings: 2101-2154 and 2301 onward. Ethics and Practice: 2201-2230 and 2401 onward. Based on the 2017 PRC syllabus. Sources: RA 10863, RA 9280 and RA 10912 text (some CMTA sections from study-site copies and excerpts); Code of Ethics from a study-site copy; PRC Res. 2286 and BOC issuances from news and agency reports, not the full issuances. Not an official PRC question set.",
+  "2001": {
+    "question": "Which of the following is a declared policy of the State under the CMTA?",
+    "choices": {
+      "A": "To transfer customs administration to private operators",
+      "B": "To raise import duties on all goods to the highest rate",
+      "C": "To require import permits for all goods entering the country",
+      "D": "To protect and enhance government revenue"
+    },
+    "correct": "D",
+    "note": "CMTA Sec. 101"
+  },
+  "2002": {
+    "question": "The reduction or diminution, in whole or in part, of duties and taxes where payment has not been made is called:",
+    "choices": {
+      "A": "Abatement",
+      "B": "Refund",
+      "C": "Drawback",
+      "D": "Compromise"
+    },
+    "correct": "A",
+    "note": "CMTA Sec. 102(a)"
+  },
+  "2003": {
+    "question": "The return, in whole or in part, of duties and taxes already paid on goods is known as:",
+    "choices": {
+      "A": "Abatement",
+      "B": "Refund",
+      "C": "Deferment",
+      "D": "Remission"
+    },
+    "correct": "B",
+    "note": "CMTA Sec. 102(ll)"
+  },
+  "2004": {
+    "question": "The customs procedure applicable to goods in free circulation which leave Philippine territory and are intended to remain permanently outside it is:",
+    "choices": {
+      "A": "Actual or outright exportation",
+      "B": "Reexportation",
+      "C": "Customs transit",
+      "D": "Customs transshipment"
+    },
+    "correct": "A",
+    "note": "CMTA Sec. 102(b)"
+  },
+  "2005": {
+    "question": "The act of bringing imported goods directly or through transit into a free zone is called:",
+    "choices": {
+      "A": "Admission",
+      "B": "Entry",
+      "C": "Clearance",
+      "D": "Lodgement"
+    },
+    "correct": "A",
+    "note": "CMTA Sec. 102(c)"
+  },
+  "2006": {
+    "question": "Areas in the Philippines where customs and tariff laws may be enforced are referred to as:",
+    "choices": {
+      "A": "Customs premises",
+      "B": "Customs territory",
+      "C": "Customs district",
+      "D": "Port of entry"
+    },
+    "correct": "B",
+    "note": "CMTA Sec. 102(q)"
+  },
+  "2007": {
+    "question": "What distinguishes a customs officer from a clerk or employee under the CMTA?",
+    "choices": {
+      "A": "The officer must be a licensed customs broker",
+      "B": "The officer is appointed directly by the President",
+      "C": "The officer's duty involves the exercise of discretion",
+      "D": "The officer's duty is mainly clerical or manual"
+    },
+    "correct": "C",
+    "note": "CMTA Sec. 102(p)"
+  },
+  "2008": {
+    "question": "Under the CMTA, an Authorized Economic Operator (AEO) is accredited by the:",
+    "choices": {
+      "A": "Philippine Economic Zone Authority",
+      "B": "Bureau of Customs",
+      "C": "Tariff Commission",
+      "D": "Department of Trade and Industry"
+    },
+    "correct": "B",
+    "note": "CMTA Sec. 102(g)"
+  },
+  "2009": {
+    "question": "Importing goods without complete customs prescribed importation documents, or without clearance from customs or regulatory agencies, to evade duties and taxes is:",
+    "choices": {
+      "A": "Outright smuggling",
+      "B": "Misclassification",
+      "C": "Technical smuggling",
+      "D": "Undervaluation"
+    },
+    "correct": "A",
+    "note": "CMTA Sec. 102(ff)"
+  },
+  "2010": {
+    "question": "Importing goods by means of a fraudulent, falsified or erroneous declaration of their nature, kind, quality, quantity or weight to reduce or avoid duties and taxes is:",
+    "choices": {
+      "A": "Unlawful transshipment",
+      "B": "Customs diversion",
+      "C": "Outright smuggling",
+      "D": "Technical smuggling"
+    },
+    "correct": "D",
+    "note": "CMTA Sec. 102(pp)"
+  },
+  "2011": {
+    "question": "Goods are transferred under customs control from the importing means of transport to the exporting means of transport within the area of one customs office. This procedure is:",
+    "choices": {
+      "A": "Transshipment",
+      "B": "Transit",
+      "C": "Admission",
+      "D": "Reexportation"
+    },
+    "correct": "A",
+    "note": "CMTA Sec. 102(ss)"
+  },
+  "2012": {
+    "question": "Any person who deals directly with the Bureau for and on behalf of another person regarding the importation, exportation, movement or storage of goods is a:",
+    "choices": {
+      "A": "Carrier",
+      "B": "Freight forwarder",
+      "C": "Consignee",
+      "D": "Third party"
+    },
+    "correct": "D",
+    "note": "CMTA Sec. 102(uu)"
+  },
+  "2013": {
+    "question": "The chief port of entry of a Customs District and the permanent station of its District Collector is the:",
+    "choices": {
+      "A": "Inland customs office",
+      "B": "Principal port of entry",
+      "C": "Port of discharge",
+      "D": "Subport of entry"
+    },
+    "correct": "B",
+    "note": "CMTA Sec. 102(hh)"
+  },
+  "2014": {
+    "question": "Under the flexible clause, an increased protective tariff rate shall in no case be higher than:",
+    "choices": {
+      "A": "200% ad valorem",
+      "B": "100% ad valorem",
+      "C": "10% ad valorem",
+      "D": "50% ad valorem"
+    },
+    "correct": "B",
+    "note": "CMTA Sec. 102(u)"
+  },
+  "2015": {
+    "question": "Under the flexible clause, the additional duty that may be imposed on all imports shall not exceed:",
+    "choices": {
+      "A": "100% ad valorem",
+      "B": "10% ad valorem",
+      "C": "25% ad valorem",
+      "D": "5% ad valorem"
+    },
+    "correct": "B",
+    "note": "CMTA Sec. 102(u)"
+  },
+  "2016": {
+    "question": "When does importation begin?",
+    "choices": {
+      "A": "When the carrying vessel or aircraft enters Philippine territory intending to unload there",
+      "B": "When the goods are discharged at the port of entry",
+      "C": "When the goods declaration is lodged with the Bureau",
+      "D": "When the goods are loaded at the port of exportation on a vessel bound for the Philippines"
+    },
+    "correct": "A",
+    "note": "CMTA Sec. 103"
+  },
+  "2017": {
+    "question": "For dutiable goods, importation is deemed terminated when duties, taxes and other charges have been paid or secured at the port of entry and:",
+    "choices": {
+      "A": "The vessel has completed unloading its cargo",
+      "B": "The goods have been physically examined",
+      "C": "The goods declaration has been lodged",
+      "D": "A legal permit for withdrawal has been granted"
+    },
+    "correct": "D",
+    "note": "CMTA Sec. 103"
+  },
+  "2018": {
+    "question": "Goods previously exported from the Philippines and then imported back are, as a general rule:",
+    "choices": {
+      "A": "Subject to duty upon importation",
+      "B": "Automatically exempt from duty",
+      "C": "Treated as goods in transit",
+      "D": "Prohibited from reentry"
+    },
+    "correct": "A",
+    "note": "CMTA Sec. 104"
+  },
+  "2019": {
+    "question": "Goods admitted into a free zone are later withdrawn into the customs territory. Which duty rate applies?",
+    "choices": {
+      "A": "The rate at the time of exportation to the Philippines",
+      "B": "The rate at the time of admission into the free zone",
+      "C": "The rate at the time of withdrawal",
+      "D": "The lower of the admission and withdrawal rates"
+    },
+    "correct": "C",
+    "note": "CMTA Sec. 105"
+  },
+  "2020": {
+    "question": "For goods sold at customs public auction, the applicable duty rate is the rate on the date of the:",
+    "choices": {
+      "A": "Auction",
+      "B": "Lodgement of the goods declaration",
+      "C": "Abandonment of the goods",
+      "D": "Arrival of the carrying vessel"
+    },
+    "correct": "A",
+    "note": "CMTA Sec. 105"
+  },
+  "2021": {
+    "question": "Which of the following may lodge a goods declaration as declarant?",
+    "choices": {
+      "A": "An arrastre operator that has physical custody of the goods",
+      "B": "A warehouse operator without authority from the holder",
+      "C": "A customs broker acting under the authority of the importer",
+      "D": "A carrier relying only on its inward manifest"
+    },
+    "correct": "C",
+    "note": "CMTA Sec. 106"
+  },
+  "2022": {
+    "question": "Regarding a goods declaration, the licensed customs broker is responsible for:",
+    "choices": {
+      "A": "Payment of duties and taxes, but not its accuracy",
+      "B": "Neither its accuracy nor the payment of duties and taxes",
+      "C": "Both its accuracy and the payment of duties and taxes",
+      "D": "Its accuracy, but not the payment of duties and taxes"
+    },
+    "correct": "D",
+    "note": "CMTA Sec. 107"
+  },
+  "2023": {
+    "question": "When the declarant is assisted by a licensed customs broker, who must sign the goods declaration?",
+    "choices": {
+      "A": "The broker and the District Collector",
+      "B": "The customs broker only",
+      "C": "The declarant only",
+      "D": "Both the declarant and the customs broker"
+    },
+    "correct": "D",
+    "note": "CMTA Sec. 107"
+  },
+  "2024": {
+    "question": "The Bureau shall not impose substantial penalties for errors in a goods declaration when they are:",
+    "choices": {
+      "A": "Inadvertent, without fraudulent intent or gross negligence",
+      "B": "Committed by a first-time importer, whatever the intent",
+      "C": "Discovered only after the goods have been released",
+      "D": "Admitted in writing by the importer before payment"
+    },
+    "correct": "A",
+    "note": "CMTA Sec. 108"
+  },
+  "2025": {
+    "question": "A designated third party transacting business with the Bureau has:",
+    "choices": {
+      "A": "Only those rights approved by the District Collector for each shipment",
+      "B": "Fewer rights but the same obligations as the designating party",
+      "C": "Rights only, while all obligations stay with the designating party",
+      "D": "The same rights and obligations as the designating party"
+    },
+    "correct": "D",
+    "note": "CMTA Sec. 110"
+  },
+  "2026": {
+    "question": "As far as practicable, changes in customs law, procedures or requirements shall be made readily available:",
+    "choices": {
+      "A": "Within 30 days after implementation",
+      "B": "Upon submission of the Bureau's annual report",
+      "C": "Prior to their effective date of implementation",
+      "D": "Only upon written request of a stakeholder"
+    },
+    "correct": "C",
+    "note": "CMTA Sec. 111"
+  },
+  "2027": {
+    "question": "A ruling or decision requested by an interested party under Section 113 shall be issued by the Bureau within how many days from submission of the necessary documents and information?",
+    "choices": {
+      "A": "45 days",
+      "B": "60 days",
+      "C": "30 days",
+      "D": "15 days"
+    },
+    "correct": "C",
+    "note": "CMTA Sec. 113"
+  },
+  "2028": {
+    "question": "Imported goods are deemed \"entered\" for consumption when the goods declaration is:",
+    "choices": {
+      "A": "Printed and certified by a customs officer",
+      "B": "Finally assessed and the duties are paid",
+      "C": "Electronically lodged with the required supporting documents",
+      "D": "Signed by both the declarant and the broker"
+    },
+    "correct": "C",
+    "note": "CMTA Sec. 115"
+  },
+  "2029": {
+    "question": "Unless otherwise provided by law or regulation, all goods may be imported and exported:",
+    "choices": {
+      "A": "Without import or export permits, clearances or licenses",
+      "B": "Subject to prior clearance from the Department of Finance",
+      "C": "Only through an accredited importer with a license",
+      "D": "Only after securing a permit from the Bureau"
+    },
+    "correct": "A",
+    "note": "CMTA Sec. 116"
+  },
+  "2030": {
+    "question": "For regulated goods, when may requirements be submitted after arrival but before release from customs custody?",
+    "choices": {
+      "A": "In all cases, upon posting of a cash bond",
+      "B": "In all cases, upon the importer's written undertaking",
+      "C": "Whenever the District Collector is absent",
+      "D": "Only in cases provided for by governing laws or regulations"
+    },
+    "correct": "D",
+    "note": "CMTA Sec. 117"
+  },
+  "2031": {
+    "question": "Which of the following is a PROHIBITED importation?",
+    "choices": {
+      "A": "Roulette wheels and marked cards",
+      "B": "Lottery and sweepstakes tickets",
+      "C": "Drugs and instruments designed for producing unlawful abortion",
+      "D": "Firearms and parts thereof"
+    },
+    "correct": "C",
+    "note": "CMTA Sec. 118; the other choices are restricted goods under Sec. 119"
+  },
+  "2032": {
+    "question": "Which of the following is a RESTRICTED, rather than prohibited, importation?",
+    "choices": {
+      "A": "Paintings of an obscene or immoral character",
+      "B": "Infringing goods under the Intellectual Property Code",
+      "C": "Dynamite, gunpowder and ammunitions",
+      "D": "Written matter inciting rebellion against the government"
+    },
+    "correct": "C",
+    "note": "CMTA Sec. 119; the other choices are prohibited under Sec. 118"
+  },
+  "2033": {
+    "question": "Goods made of gold or silver are prohibited importations when:",
+    "choices": {
+      "A": "They are imported in commercial quantities",
+      "B": "They were not purchased through a letter of credit",
+      "C": "They are consigned to a private individual",
+      "D": "Their mark does not indicate the actual fineness of the metal"
+    },
+    "correct": "D",
+    "note": "CMTA Sec. 118(d)"
+  },
+  "2034": {
+    "question": "Narcotics may be legally imported by the government or a person authorized by the Dangerous Drugs Board for:",
+    "choices": {
+      "A": "Transshipment to another country",
+      "B": "Industrial purposes",
+      "C": "Medicinal purposes",
+      "D": "Display in public expositions"
+    },
+    "correct": "C",
+    "note": "CMTA Sec. 119(d)"
+  },
+  "2035": {
+    "question": "The restriction on the import or export of goods listed in Section 119 also includes restriction on their:",
+    "choices": {
+      "A": "Transit",
+      "B": "Duty drawback",
+      "C": "Local manufacture",
+      "D": "Domestic sale only"
+    },
+    "correct": "A",
+    "note": "CMTA Sec. 119"
+  },
+  "2036": {
+    "question": "The Bureau of Customs is headed by a Commissioner assisted by:",
+    "choices": {
+      "A": "Exactly five Deputy Commissioners",
+      "B": "At least two but not more than four Deputy Commissioners",
+      "C": "At least six but not more than eight Deputy Commissioners",
+      "D": "At least four but not more than six Deputy Commissioners"
+    },
+    "correct": "D",
+    "note": "CMTA Sec. 200"
+  },
+  "2037": {
+    "question": "Which statement about Deputy Commissioners is correct?",
+    "choices": {
+      "A": "The President appoints them, and none may come from the ranks of the Bureau",
+      "B": "The Commissioner appoints them, and a majority come from the private sector",
+      "C": "The Secretary of Finance appoints them, and all come from the ranks of the Bureau",
+      "D": "The President appoints them, and at least a majority come from the ranks of the Bureau"
+    },
+    "correct": "D",
+    "note": "CMTA Sec. 200"
+  },
+  "2038": {
+    "question": "The Commissioner's exclusive and original jurisdiction to interpret the CMTA is subject to review by the:",
+    "choices": {
+      "A": "President",
+      "B": "Secretary of Finance",
+      "C": "Court of Appeals",
+      "D": "Tariff Commission"
+    },
+    "correct": "B",
+    "note": "CMTA Sec. 201(a)"
+  },
+  "2039": {
+    "question": "Which power of the Commissioner may NOT be delegated?",
+    "choices": {
+      "A": "Compromise or abatement of customs obligations",
+      "B": "Collection of customs revenue",
+      "C": "Supervision of cargo examination",
+      "D": "Assessment of duties and taxes"
+    },
+    "correct": "A",
+    "note": "CMTA Sec. 201(e)"
+  },
+  "2040": {
+    "question": "Delegable powers of the Commissioner may be delegated to a customs officer with a rank equivalent to at least:",
+    "choices": {
+      "A": "Section chief",
+      "B": "Deputy Commissioner",
+      "C": "District Collector",
+      "D": "Division chief"
+    },
+    "correct": "D",
+    "note": "CMTA Sec. 201(e)"
+  },
+  "2041": {
+    "question": "District Collectors and other customs officers performing assessment functions shall not remain in the same area of assignment for more than:",
+    "choices": {
+      "A": "Five years",
+      "B": "One year",
+      "C": "Three years",
+      "D": "Six years"
+    },
+    "correct": "C",
+    "note": "CMTA Sec. 201(f)"
+  },
+  "2042": {
+    "question": "Over which cases does the Bureau of Customs exercise exclusive original jurisdiction?",
+    "choices": {
+      "A": "Administrative cases against customs brokers' licenses",
+      "B": "Forfeiture cases under the CMTA",
+      "C": "Appeals from the Court of Tax Appeals",
+      "D": "Criminal prosecutions for smuggling"
+    },
+    "correct": "B",
+    "note": "CMTA Sec. 202(j)"
+  },
+  "2043": {
+    "question": "Which of the following is NOT a function of the Bureau of Customs?",
+    "choices": {
+      "A": "Supervision over the handling of foreign mails",
+      "B": "Registration and licensing of customs brokers",
+      "C": "Control over the entrance and clearance of vessels in foreign commerce",
+      "D": "Border control to prevent entry of smuggled goods"
+    },
+    "correct": "B",
+    "note": "CMTA Sec. 202; licensing is under the PRC (RA 9280)"
+  },
+  "2044": {
+    "question": "The Commissioner's annual report on the performance of the Bureau must be submitted on or before:",
+    "choices": {
+      "A": "April 15 of the following year",
+      "B": "January 31 of the following year",
+      "C": "March 31 of the following year",
+      "D": "June 30 of the following year"
+    },
+    "correct": "C",
+    "note": "CMTA Sec. 203"
+  },
+  "2045": {
+    "question": "Rules and regulations to enforce the CMTA are promulgated by the:",
+    "choices": {
+      "A": "Secretary of Finance, subject to the approval of the Congress",
+      "B": "District Collector, subject to the approval of the Commissioner",
+      "C": "Commissioner, subject to the approval of the Secretary of Finance",
+      "D": "Commissioner, subject to the approval of the Tariff Commission"
+    },
+    "correct": "C",
+    "note": "CMTA Sec. 204"
+  },
+  "2046": {
+    "question": "Which office is NOT among those regularly furnished electronic copies of goods declarations under Section 205?",
+    "choices": {
+      "A": "Philippine Statistics Authority",
+      "B": "Bureau of Internal Revenue",
+      "C": "Tariff Commission",
+      "D": "Bangko Sentral ng Pilipinas"
+    },
+    "correct": "D",
+    "note": "CMTA Sec. 205"
+  },
+  "2047": {
+    "question": "Who may open or close a port of entry?",
+    "choices": {
+      "A": "The Secretary of Finance, upon recommendation of the Commissioner",
+      "B": "The President, upon recommendation of the Secretary of Finance",
+      "C": "The Commissioner, upon approval of the Secretary of Finance",
+      "D": "The Congress, upon recommendation of the District Collector"
+    },
+    "correct": "B",
+    "note": "CMTA Sec. 208"
+  },
+  "2048": {
+    "question": "Which of the following is named in the CMTA as a principal port of entry?",
+    "choices": {
+      "A": "Puerto Princesa",
+      "B": "Dumaguete",
+      "C": "Tagbilaran",
+      "D": "Limay"
+    },
+    "correct": "D",
+    "note": "CMTA Sec. 207"
+  },
+  "2049": {
+    "question": "A District Collector who designates a senior customs officer as temporary successor must report it to the Commissioner within:",
+    "choices": {
+      "A": "24 hours",
+      "B": "48 hours",
+      "C": "15 days",
+      "D": "5 days"
+    },
+    "correct": "A",
+    "note": "CMTA Sec. 211"
+  },
+  "2050": {
+    "question": "Members of the AFP and national law enforcement agencies may exercise police authority under the CMTA:",
+    "choices": {
+      "A": "At any time, without any authorization",
+      "B": "Upon authorization of the Commissioner",
+      "C": "Upon order of the District Prosecutor",
+      "D": "Upon request of the importer"
+    },
+    "correct": "B",
+    "note": "CMTA Sec. 214(b)"
+  },
+  "2051": {
+    "question": "A dwelling house may be entered and searched only upon:",
+    "choices": {
+      "A": "An alert order duly served on the occupant",
+      "B": "A mission order issued by the Commissioner",
+      "C": "A warrant issued by a judge of a competent court",
+      "D": "A written authority of the District Collector"
+    },
+    "correct": "C",
+    "note": "CMTA Sec. 220"
+  },
+  "2052": {
+    "question": "A security guard lives inside a warehouse used for storage of goods. For purposes of search under the CMTA, the warehouse is:",
+    "choices": {
+      "A": "Not considered a dwelling house",
+      "B": "Searchable only with a judge's warrant",
+      "C": "Searchable only in the owner's presence",
+      "D": "Considered a dwelling house"
+    },
+    "correct": "A",
+    "note": "CMTA Sec. 219"
+  },
+  "2053": {
+    "question": "A person fails to produce proof of payment of duties on imported goods openly offered for sale. The goods may be seized if proof is not produced within:",
+    "choices": {
+      "A": "45 days",
+      "B": "15 days",
+      "C": "30 days",
+      "D": "5 days"
+    },
+    "correct": "B",
+    "note": "CMTA Sec. 224"
+  },
+  "2054": {
+    "question": "A vessel subject to seizure flees while being pursued from within Philippine territorial waters. The Bureau may:",
+    "choices": {
+      "A": "Continue the pursuit and seize the vessel on the high seas",
+      "B": "Pursue only up to the limit of territorial waters",
+      "C": "Pursue beyond territorial waters only with a court warrant",
+      "D": "Seize it only after it returns to a Philippine port"
+    },
+    "correct": "A",
+    "note": "CMTA Sec. 300"
+  },
+  "2055": {
+    "question": "Which goods are subject to customs control?",
+    "choices": {
+      "A": "Only goods covered by a formal entry process",
+      "B": "All goods entering or leaving the customs territory, whether dutiable or not",
+      "C": "Only regulated, restricted and prohibited goods",
+      "D": "Only imported goods that are liable to duties and taxes"
+    },
+    "correct": "B",
+    "note": "CMTA Sec. 301"
+  },
+  "2056": {
+    "question": "When public interest requires, who may declare by executive order a public wharf or street in a port of entry as necessary for customs purposes?",
+    "choices": {
+      "A": "Secretary of Finance",
+      "B": "President",
+      "C": "Commissioner",
+      "D": "District Collector"
+    },
+    "correct": "B",
+    "note": "CMTA Sec. 304"
+  },
+  "2057": {
+    "question": "A party requests a ruling and the Bureau has issued it. Within how many days from issuance must the requesting party be notified?",
+    "choices": {
+      "A": "10 days",
+      "B": "15 days",
+      "C": "3 days",
+      "D": "30 days"
+    },
+    "correct": "C",
+    "note": "CMTA Sec. 1501"
+  },
+  "2058": {
+    "question": "Customs dues, fees and charges under Section 1300 are collected for:",
+    "choices": {
+      "A": "Internal revenue taxes on domestic sales",
+      "B": "Arrastre services rendered by private port operators",
+      "C": "Penalties imposed on customs brokers by the PRC",
+      "D": "Services rendered and documents issued by the Bureau"
+    },
+    "correct": "D",
+    "note": "CMTA Sec. 1300"
+  },
+  "2059": {
+    "question": "Who may increase or decrease the dues, fees and charges collectible by the Bureau?",
+    "choices": {
+      "A": "The Secretary of Finance, upon recommendation of the Commissioner",
+      "B": "The President, upon recommendation of the Tariff Commission",
+      "C": "The Commissioner, upon recommendation of the District Collector",
+      "D": "The District Collector, upon approval of the Commissioner"
+    },
+    "correct": "A",
+    "note": "CMTA Sec. 1301"
+  },
+  "2060": {
+    "question": "For easy reference of published rulings, each application for ruling is assigned:",
+    "choices": {
+      "A": "A title and unique ruling number",
+      "B": "A goods declaration number",
+      "C": "A warrant and docket number",
+      "D": "A barcode and tariff heading"
+    },
+    "correct": "A",
+    "note": "CMTA Sec. 1502"
+  },
+  "2061": {
+    "question": "The cash reward to informers or whistleblowers instrumental in collecting additional revenues is equivalent to:",
+    "choices": {
+      "A": "10% of actual proceeds or additional collection",
+      "B": "20% of actual proceeds or additional collection",
+      "C": "30% of the landed cost of the goods",
+      "D": "50% of the fines and surcharges imposed"
+    },
+    "correct": "B",
+    "note": "CMTA Sec. 1512"
+  },
+  "2062": {
+    "question": "The Bureau may outsource its non-sovereign and ancillary functions to a private entity, subject to the approval of the:",
+    "choices": {
+      "A": "District Collector",
+      "B": "Commission on Audit",
+      "C": "Secretary of Finance",
+      "D": "President"
+    },
+    "correct": "C",
+    "note": "CMTA Sec. 1513"
+  },
+  "2101": {
+    "question": "A party adversely affected by a decision or omission of the Bureau on an importation shall have the right to appeal within:",
+    "choices": {
+      "A": "10 days from receipt of the decision or order",
+      "B": "30 days from receipt of the decision or order",
+      "C": "15 days from receipt of the decision or order",
+      "D": "45 days from receipt of the decision or order"
+    },
+    "correct": "C",
+    "note": "CMTA Sec. 114"
+  },
+  "2102": {
+    "question": "The importer disputes the duties and taxes initially assessed. The assessment is deemed:",
+    "choices": {
+      "A": "Provisional and unappealable",
+      "B": "Final",
+      "C": "Tentative",
+      "D": "Void"
+    },
+    "correct": "C",
+    "note": "CMTA Sec. 425"
+  },
+  "2103": {
+    "question": "The District Collector may release goods under tentative assessment upon posting of security covering:",
+    "choices": {
+      "A": "Twice the total landed cost of the goods",
+      "B": "The duties and taxes equivalent to the disputed amount",
+      "C": "Thirty percent of the disputed amount",
+      "D": "The full dutiable value of the goods"
+    },
+    "correct": "B",
+    "note": "CMTA Sec. 425"
+  },
+  "2104": {
+    "question": "Assessment shall be deemed final how many days after the importer or consignee receives the notice of assessment?",
+    "choices": {
+      "A": "60 days",
+      "B": "15 days",
+      "C": "30 days",
+      "D": "10 days"
+    },
+    "correct": "B",
+    "note": "CMTA Sec. 429"
+  },
+  "2105": {
+    "question": "Without fraud, after final assessment and release, the assessment becomes conclusive on all parties how long from final payment or upon completion of post clearance audit?",
+    "choices": {
+      "A": "1 year",
+      "B": "10 years",
+      "C": "5 years",
+      "D": "3 years"
+    },
+    "correct": "D",
+    "note": "CMTA Sec. 430"
+  },
+  "2106": {
+    "question": "An appraisal approved by the District Collector may be altered upon statement of error, within how long after payment of duties?",
+    "choices": {
+      "A": "6 months",
+      "B": "3 years",
+      "C": "1 year",
+      "D": "15 days"
+    },
+    "correct": "C",
+    "note": "CMTA Sec. 427(1)"
+  },
+  "2107": {
+    "question": "The District Collector finds the appraisal low and requests reappraisal from the Commissioner. This must be done within how long after payment?",
+    "choices": {
+      "A": "30 days",
+      "B": "15 days",
+      "C": "5 days",
+      "D": "1 year"
+    },
+    "correct": "B",
+    "note": "CMTA Sec. 427(2)"
+  },
+  "2108": {
+    "question": "While the final determination of dutiable value is delayed, the importer may secure release upon sufficient security. Which goods can never be released this way?",
+    "choices": {
+      "A": "Goods valued under Method Six",
+      "B": "Perishable goods",
+      "C": "Prohibited goods",
+      "D": "Goods bought from a related seller"
+    },
+    "correct": "C",
+    "note": "CMTA Sec. 707"
+  },
+  "2109": {
+    "question": "Before taking a final decision that the declared value cannot be accepted, the District Collector must:",
+    "choices": {
+      "A": "Forward the records to the Court of Tax Appeals",
+      "B": "Communicate the grounds for doubt and give the importer a chance to respond",
+      "C": "Issue a warrant of seizure and set the case for hearing",
+      "D": "Declare the goods abandoned after due notice"
+    },
+    "correct": "B",
+    "note": "CMTA Sec. 707"
+  },
+  "2110": {
+    "question": "In compulsory acquisition, the government pays a price equal to the goods':",
+    "choices": {
+      "A": "Total landed cost plus 20% legal interest",
+      "B": "Declared customs value plus any duties already paid",
+      "C": "Current domestic market value less duties",
+      "D": "Appraised value plus a 30% margin"
+    },
+    "correct": "B",
+    "note": "CMTA Sec. 709"
+  },
+  "2111": {
+    "question": "Payment for goods acquired under compulsory acquisition shall be made within how many working days from issuance of the Commissioner's warrant?",
+    "choices": {
+      "A": "10",
+      "B": "20",
+      "C": "15",
+      "D": "30"
+    },
+    "correct": "A",
+    "note": "CMTA Sec. 709"
+  },
+  "2112": {
+    "question": "An importer dissatisfied with the Commissioner's decision on compulsory acquisition may first appeal to the:",
+    "choices": {
+      "A": "Court of Appeals, within 15 working days",
+      "B": "Court of Tax Appeals, within 30 working days",
+      "C": "Tariff Commission, within 20 working days",
+      "D": "Secretary of Finance, within 20 working days"
+    },
+    "correct": "D",
+    "note": "CMTA Sec. 709"
+  },
+  "2113": {
+    "question": "A protest under Section 1106 is presented to the:",
+    "choices": {
+      "A": "Secretary of Finance",
+      "B": "District Collector",
+      "C": "Court of Tax Appeals",
+      "D": "Commissioner"
+    },
+    "correct": "D",
+    "note": "CMTA Sec. 1106"
+  },
+  "2114": {
+    "question": "A protest must be presented at the time of payment of the amount claimed due the government, or within how many days thereafter?",
+    "choices": {
+      "A": "45 days",
+      "B": "15 days",
+      "C": "30 days",
+      "D": "5 days"
+    },
+    "correct": "B",
+    "note": "CMTA Sec. 1106"
+  },
+  "2115": {
+    "question": "Which matter is expressly excluded from protest under Section 1106?",
+    "choices": {
+      "A": "Rules of origin issues",
+      "B": "Decisions of the District Collector on other customs issues",
+      "C": "Customs valuation of imported goods",
+      "D": "Fixing of fines in seizure cases"
+    },
+    "correct": "D",
+    "note": "CMTA Sec. 1106"
+  },
+  "2116": {
+    "question": "A protest must be in what form?",
+    "choices": {
+      "A": "Written, stating the objection and the reasons for it",
+      "B": "A petition verified and filed with a regional trial court",
+      "C": "A request annotated on the face of the invoice",
+      "D": "Verbal, confirmed in writing only if the protest is denied"
+    },
+    "correct": "A",
+    "note": "CMTA Sec. 1106"
+  },
+  "2117": {
+    "question": "When a protest is filed in proper form, the Commissioner shall decide within how many days from receipt?",
+    "choices": {
+      "A": "30 days",
+      "B": "45 days",
+      "C": "10 days",
+      "D": "90 days"
+    },
+    "correct": "A",
+    "note": "CMTA Sec. 1110"
+  },
+  "2118": {
+    "question": "Written orders issued by customs officers, as authorized by the Commissioner, on the basis of derogatory information on possible noncompliance are:",
+    "choices": {
+      "A": "Mission orders",
+      "B": "Hold departure orders",
+      "C": "Warrants of seizure",
+      "D": "Alert orders"
+    },
+    "correct": "D",
+    "note": "CMTA Sec. 1111"
+  },
+  "2119": {
+    "question": "An alert order may be issued only:",
+    "choices": {
+      "A": "After the assessment has become conclusive",
+      "B": "Before arrival of the carrying vessel",
+      "C": "After release of the goods from customs custody",
+      "D": "After lodgement of the goods declaration and before release of the goods"
+    },
+    "correct": "D",
+    "note": "CMTA Sec. 1111"
+  },
+  "2120": {
+    "question": "A vessel carries smuggled goods in commercial quantities and is not a common carrier. What is the effect of the mere carrying or holding on board?",
+    "choices": {
+      "A": "Only the smuggled goods are subject to forfeiture",
+      "B": "There is no effect unless the goods are unloaded",
+      "C": "The vessel is fined but cannot be forfeited",
+      "D": "The vessel becomes subject to forfeiture"
+    },
+    "correct": "D",
+    "note": "CMTA Sec. 1113(a)"
+  },
+  "2121": {
+    "question": "Which of the following is subject to seizure and forfeiture?",
+    "choices": {
+      "A": "A common carrier, not chartered or leased, unaware of a passenger's goods",
+      "B": "A trunk used as a device to conceal goods that are subject to forfeiture",
+      "C": "Goods under tentative assessment released upon sufficient security",
+      "D": "Goods under a provisional declaration still within the 45-day period"
+    },
+    "correct": "B",
+    "note": "CMTA Sec. 1113"
+  },
+  "2122": {
+    "question": "Dutiable goods found in the baggage of a person arriving from abroad and not declared by that person are:",
+    "choices": {
+      "A": "Treated as conditionally duty-free",
+      "B": "Subject to seizure and forfeiture",
+      "C": "Released upon payment of regular duties only",
+      "D": "Treated as expressly abandoned"
+    },
+    "correct": "B",
+    "note": "CMTA Sec. 1113"
+  },
+  "2123": {
+    "question": "In forfeiture proceedings, the burden of proof is borne by the:",
+    "choices": {
+      "A": "District Collector",
+      "B": "Seizing officer",
+      "C": "Claimant",
+      "D": "Bureau of Customs"
+    },
+    "correct": "C",
+    "note": "CMTA Sec. 1123"
+  },
+  "2124": {
+    "question": "A discrepancy between the legally determined and declared duty and tax is prima facie evidence of fraud when it is more than:",
+    "choices": {
+      "A": "10%",
+      "B": "20%",
+      "C": "50%",
+      "D": "30%"
+    },
+    "correct": "D",
+    "note": "CMTA Sec. 1400"
+  },
+  "2125": {
+    "question": "Who may allow settlement of a pending seizure case by payment of fine or redemption during the forfeiture proceeding?",
+    "choices": {
+      "A": "Seizing officer, subject to the approval of the District Collector",
+      "B": "Secretary of Finance, subject to the approval of the President",
+      "C": "District Collector, subject to the approval of the Commissioner",
+      "D": "Court of Tax Appeals, upon motion of the claimant"
+    },
+    "correct": "C",
+    "note": "CMTA Sec. 1124"
+  },
+  "2126": {
+    "question": "While a forfeiture case is on appeal, the Commissioner may accept settlement by:",
+    "choices": {
+      "A": "Drawback",
+      "B": "Abandonment",
+      "C": "Installment payment of duties",
+      "D": "Redemption"
+    },
+    "correct": "D",
+    "note": "CMTA Sec. 1124"
+  },
+  "2127": {
+    "question": "In which situation is settlement by payment of fine NOT allowed?",
+    "choices": {
+      "A": "The importer is a juridical person",
+      "B": "The declared value differs by only 10%",
+      "C": "There is fraud in the importation",
+      "D": "The goods are perishable in nature"
+    },
+    "correct": "C",
+    "note": "CMTA Sec. 1124"
+  },
+  "2128": {
+    "question": "In settlement by redemption, the redeemed value offered is equivalent to what percentage of the landed cost?",
+    "choices": {
+      "A": "50%",
+      "B": "30%",
+      "C": "100%",
+      "D": "150%"
+    },
+    "correct": "C",
+    "note": "CMTA Sec. 1124"
+  },
+  "2129": {
+    "question": "Redemption of forfeited goods is not allowed when:",
+    "choices": {
+      "A": "The goods were landed at a subport of entry",
+      "B": "The owner is represented by an agent",
+      "C": "The release of the goods would be contrary to law",
+      "D": "The goods have been appraised by the Bureau"
+    },
+    "correct": "C",
+    "note": "CMTA Sec. 1124"
+  },
+  "2130": {
+    "question": "In forfeiture cases involving non-perishable goods, the District Collector shall decide within how many days from termination of the hearing?",
+    "choices": {
+      "A": "30 days",
+      "B": "15 days",
+      "C": "60 days",
+      "D": "10 days"
+    },
+    "correct": "A",
+    "note": "CMTA Sec. 1125"
+  },
+  "2131": {
+    "question": "In forfeiture cases involving perishable goods, the District Collector shall decide within how many days from termination of the hearing?",
+    "choices": {
+      "A": "10 days",
+      "B": "15 days",
+      "C": "30 days",
+      "D": "5 days"
+    },
+    "correct": "A",
+    "note": "CMTA Sec. 1125"
+  },
+  "2132": {
+    "question": "A person aggrieved by the District Collector's decision in a forfeiture case (non-perishable goods) may appeal within:",
+    "choices": {
+      "A": "5 days from receipt of the decision",
+      "B": "30 days from receipt of the decision",
+      "C": "15 days from receipt of the decision",
+      "D": "45 days from receipt of the decision"
+    },
+    "correct": "C",
+    "note": "CMTA Sec. 1126"
+  },
+  "2133": {
+    "question": "For perishable goods, the period to appeal a District Collector's forfeiture decision is:",
+    "choices": {
+      "A": "15 days",
+      "B": "5 days",
+      "C": "3 days",
+      "D": "10 days"
+    },
+    "correct": "B",
+    "note": "CMTA Sec. 1126"
+  },
+  "2134": {
+    "question": "The written notice of appeal in a forfeiture case is filed with the:",
+    "choices": {
+      "A": "Secretary of Finance, with a copy furnished to the District Collector",
+      "B": "Commissioner, with a copy furnished to the Secretary of Finance",
+      "C": "Court of Tax Appeals, with a copy furnished to the Commissioner",
+      "D": "District Collector, with a copy furnished to the Commissioner"
+    },
+    "correct": "D",
+    "note": "CMTA Sec. 1126"
+  },
+  "2135": {
+    "question": "In a forfeiture appeal on non-perishable goods, the Commissioner shall decide within how many days from receipt of the records?",
+    "choices": {
+      "A": "30 days",
+      "B": "90 days",
+      "C": "45 days",
+      "D": "15 days"
+    },
+    "correct": "A",
+    "note": "CMTA Sec. 1126"
+  },
+  "2136": {
+    "question": "If the Commissioner renders no decision within the period on a forfeiture appeal, the District Collector's decision is:",
+    "choices": {
+      "A": "Deemed affirmed",
+      "B": "Returned for rehearing",
+      "C": "Automatically void",
+      "D": "Deemed reversed"
+    },
+    "correct": "A",
+    "note": "CMTA Sec. 1126"
+  },
+  "2137": {
+    "question": "Express abandonment happens when the owner, importer or consignee signifies the intention to abandon:",
+    "choices": {
+      "A": "In writing to the District Collector",
+      "B": "In writing to the shipping line",
+      "C": "Through notice published by the carrier",
+      "D": "Verbally to the customs examiner"
+    },
+    "correct": "A",
+    "note": "CMTA Sec. 1129(a)"
+  },
+  "2138": {
+    "question": "After filing the goods declaration, goods are deemed abandoned if the assessed duties and taxes are not paid within how many days from final assessment?",
+    "choices": {
+      "A": "15 days",
+      "B": "30 days",
+      "C": "45 days",
+      "D": "10 days"
+    },
+    "correct": "A",
+    "note": "CMTA Sec. 1129(c)"
+  },
+  "2139": {
+    "question": "Having paid the duties and taxes, the importer is deemed to have abandoned the goods if, after due notice, they are not claimed within:",
+    "choices": {
+      "A": "60 days from payment",
+      "B": "45 days from payment",
+      "C": "15 days from payment",
+      "D": "30 days from payment"
+    },
+    "correct": "D",
+    "note": "CMTA Sec. 1129(d)"
+  },
+  "2140": {
+    "question": "Expressly abandoned goods are:",
+    "choices": {
+      "A": "Held for the importer until sold at auction",
+      "B": "Reclaimable by the importer within 30 days",
+      "C": "Returned to the foreign supplier",
+      "D": "Ipso facto deemed the property of the government"
+    },
+    "correct": "D",
+    "note": "CMTA Sec. 1130"
+  },
+  "2141": {
+    "question": "If not yet disposed of, impliedly abandoned goods may be reclaimed within how many days after lapse of the period to file the goods declaration, subject to legal requirements and payment?",
+    "choices": {
+      "A": "30 days",
+      "B": "90 days",
+      "C": "15 days",
+      "D": "45 days"
+    },
+    "correct": "A",
+    "note": "CMTA Sec. 1130"
+  },
+  "2142": {
+    "question": "Failure to mark imported goods within how many days after due notice constitutes an act of abandonment?",
+    "choices": {
+      "A": "30 days",
+      "B": "10 days",
+      "C": "60 days",
+      "D": "15 days"
+    },
+    "correct": "A",
+    "note": "CMTA Sec. 710(E)"
+  },
+  "2143": {
+    "question": "Unless relieved by law, liability for duties and taxes on an importation is:",
+    "choices": {
+      "A": "A liability of the customs broker who lodged the declaration",
+      "B": "A liability of the carrier until the goods are released",
+      "C": "A personal debt of the importer and a lien on the goods in customs custody",
+      "D": "A charge on the goods only, with no personal liability"
+    },
+    "correct": "C",
+    "note": "CMTA Sec. 405"
+  },
+  "2144": {
+    "question": "Unpaid duties, taxes and other charges incur legal interest at what rate per annum from the date of final assessment?",
+    "choices": {
+      "A": "12%",
+      "B": "20%",
+      "C": "6%",
+      "D": "25%"
+    },
+    "correct": "B",
+    "note": "CMTA Sec. 104"
+  },
+  "2145": {
+    "question": "Expenses incurred by the Bureau for handling or storage of goods:",
+    "choices": {
+      "A": "Are waived once the goods declaration is lodged",
+      "B": "Are shouldered by the Bureau from its own budget",
+      "C": "Are chargeable against the goods and constitute a lien on them",
+      "D": "Are collected from the customs broker as a penalty"
+    },
+    "correct": "C",
+    "note": "CMTA Sec. 422"
+  },
+  "2146": {
+    "question": "Unless otherwise provided by law, a party aggrieved by a ruling or decision of the Commissioner may appeal to the:",
+    "choices": {
+      "A": "Court of Appeals",
+      "B": "Tariff Commission",
+      "C": "Court of Tax Appeals",
+      "D": "Regional Trial Court"
+    },
+    "correct": "C",
+    "note": "CMTA Sec. 1136"
+  },
+  "2147": {
+    "question": "Which of the following is NOT a mode of disposing goods under Section 1141?",
+    "choices": {
+      "A": "Selling the goods at public auction",
+      "B": "Donating the goods to another government agency",
+      "C": "Declaring the goods for official use of the Bureau",
+      "D": "Returning the goods free of charge to the former owner"
+    },
+    "correct": "D",
+    "note": "CMTA Sec. 1141"
+  },
+  "2148": {
+    "question": "As a general rule, prohibited goods under Section 118 shall be:",
+    "choices": {
+      "A": "Sold at public auction",
+      "B": "Destroyed",
+      "C": "Reexported at government expense",
+      "D": "Donated to charitable institutions"
+    },
+    "correct": "B",
+    "note": "CMTA Sec. 1146"
+  },
+  "2149": {
+    "question": "Prohibited gold or silver goods under Section 118(d) are disposed of by:",
+    "choices": {
+      "A": "Donation to another government agency",
+      "B": "Turnover to the Bangko Sentral ng Pilipinas",
+      "C": "Sale at public auction to registered jewelers",
+      "D": "Destruction in the presence of the District Collector"
+    },
+    "correct": "B",
+    "note": "CMTA Sec. 1146"
+  },
+  "2150": {
+    "question": "A customs employee who knows of fraud against customs revenue must report all information to the:",
+    "choices": {
+      "A": "District Collector",
+      "B": "National Bureau of Investigation",
+      "C": "Commission on Audit",
+      "D": "Secretary of Finance"
+    },
+    "correct": "A",
+    "note": "CMTA Sec. 1432"
+  },
+  "2151": {
+    "question": "The imprisonment for a Bureau employee who fails to report known customs revenue fraud is:",
+    "choices": {
+      "A": "One year to five years",
+      "B": "Six years and one day to twelve years",
+      "C": "Twelve years and one day to twenty years",
+      "D": "Six months and one day to six years"
+    },
+    "correct": "B",
+    "note": "CMTA Sec. 1432"
+  },
+  "2152": {
+    "question": "The fine for a Bureau employee who fails to report known customs revenue fraud ranges from:",
+    "choices": {
+      "A": "P500,000 to P1,000,000",
+      "B": "P50,000 to P500,000",
+      "C": "P100,000 to P250,000",
+      "D": "P1,000,000 to P5,000,000"
+    },
+    "correct": "A",
+    "note": "CMTA Sec. 1432"
+  },
+  "2153": {
+    "question": "Which additional penalty applies to a Bureau employee guilty of failing to report fraud?",
+    "choices": {
+      "A": "Perpetual disqualification to hold public office, vote and participate in any election",
+      "B": "Demotion in rank with a corresponding salary deduction",
+      "C": "Disqualification from holding public office for six years only",
+      "D": "Temporary suspension from government service for one year only"
+    },
+    "correct": "A",
+    "note": "CMTA Sec. 1432"
+  },
+  "2154": {
+    "question": "A customs officer who fails to perform the duties in examining imported goods is penalized under:",
+    "choices": {
+      "A": "Section 1113",
+      "B": "Section 1431",
+      "C": "Section 1501",
+      "D": "Section 1106"
+    },
+    "correct": "B",
+    "note": "CMTA Sec. 421"
+  },
+  "2201": {
+    "question": "The practice of the customs brokers profession is regulated by:",
+    "choices": {
+      "A": "Republic Act No. 8981",
+      "B": "Republic Act No. 9280",
+      "C": "Republic Act No. 8792",
+      "D": "Republic Act No. 10912"
+    },
+    "correct": "B",
+    "note": "RA 9280"
+  },
+  "2202": {
+    "question": "Which of the following is NOT part of the lawful scope of practice of a customs broker?",
+    "choices": {
+      "A": "Representing importers in valuation and classification cases",
+      "B": "Preparing customs requisite documents for imports and exports",
+      "C": "Advancing the payment of duties and taxes for client-importers",
+      "D": "Filing, lodging and processing import and export entries"
+    },
+    "correct": "C",
+    "note": "RA 9280 Secs. 6 and 30"
+  },
+  "2203": {
+    "question": "Under RA 9280, a licensed customs broker who does which of the following is also deemed in the practice of the profession?",
+    "choices": {
+      "A": "Sells insurance for imported vehicles",
+      "B": "Owns shares in a shipping line without working there",
+      "C": "Manages the human resources of a trading firm",
+      "D": "Teaches customs and tariff administration subjects in a recognized school"
+    },
+    "correct": "D",
+    "note": "RA 9280 Sec. 6"
+  },
+  "2204": {
+    "question": "The Professional Regulatory Board for Customs Brokers is composed of:",
+    "choices": {
+      "A": "Three members without a chairman",
+      "B": "A chairman and six members",
+      "C": "A chairman and four members",
+      "D": "A chairman and two members"
+    },
+    "correct": "D",
+    "note": "RA 9280 Sec. 5"
+  },
+  "2205": {
+    "question": "The chairman and members of the Board are appointed by the:",
+    "choices": {
+      "A": "Chairperson of the PRC",
+      "B": "Commissioner of Customs",
+      "C": "President of the Philippines",
+      "D": "Secretary of Finance"
+    },
+    "correct": "C",
+    "note": "RA 9280 Sec. 5"
+  },
+  "2206": {
+    "question": "The Board for Customs Brokers is under the supervision and administrative control of the:",
+    "choices": {
+      "A": "Department of Finance",
+      "B": "Commission on Higher Education",
+      "C": "Bureau of Customs",
+      "D": "Professional Regulation Commission"
+    },
+    "correct": "D",
+    "note": "RA 9280 Sec. 5"
+  },
+  "2207": {
+    "question": "The term of office of a member of the Board is:",
+    "choices": {
+      "A": "Five years",
+      "B": "Three years",
+      "C": "Two years",
+      "D": "Six years"
+    },
+    "correct": "B",
+    "note": "RA 9280 Sec. 9"
+  },
+  "2208": {
+    "question": "How many years of experience as a registered customs broker must a Board member have at least, before appointment?",
+    "choices": {
+      "A": "7 years",
+      "B": "5 years",
+      "C": "10 years",
+      "D": "15 years"
+    },
+    "correct": "C",
+    "note": "RA 9280 Sec. 8"
+  },
+  "2209": {
+    "question": "Which of the following disqualifies a person from being a Board member?",
+    "choices": {
+      "A": "Holding a master's degree in Customs Administration",
+      "B": "Being an incumbent officer of the accredited national organization",
+      "C": "Being a member in good standing of the accredited organization",
+      "D": "Having ten years of experience as a customs broker"
+    },
+    "correct": "B",
+    "note": "RA 9280 Sec. 8"
+  },
+  "2210": {
+    "question": "A Board member may be suspended or removed for cause by the:",
+    "choices": {
+      "A": "President, upon recommendation of the PRC",
+      "B": "Secretary of Finance, upon recommendation of the PRC",
+      "C": "Commissioner, upon recommendation of the Board",
+      "D": "PRC, upon recommendation of the accredited organization"
+    },
+    "correct": "A",
+    "note": "RA 9280 Sec. 11"
+  },
+  "2211": {
+    "question": "The Board's annual report is submitted to the:",
+    "choices": {
+      "A": "Secretary of Finance",
+      "B": "Commissioner of Customs",
+      "C": "Professional Regulation Commission",
+      "D": "Congress of the Philippines"
+    },
+    "correct": "C",
+    "note": "RA 9280 Sec. 13"
+  },
+  "2212": {
+    "question": "The licensure examination for customs brokers shall be given at least:",
+    "choices": {
+      "A": "Once every year",
+      "B": "Twice every year",
+      "C": "Once every two years",
+      "D": "Once every three years"
+    },
+    "correct": "A",
+    "note": "RA 9280 Sec. 14"
+  },
+  "2213": {
+    "question": "To pass the licensure examination, a candidate must obtain an average of at least:",
+    "choices": {
+      "A": "80% in all subjects, with no rating below 65%",
+      "B": "75% in all subjects, with no rating below 60%",
+      "C": "70% in all subjects, with no rating below 60%",
+      "D": "75% in all subjects, with no rating below 50%"
+    },
+    "correct": "B",
+    "note": "RA 9280 Sec. 17"
+  },
+  "2214": {
+    "question": "Which degree is required of an examinee under RA 9280?",
+    "choices": {
+      "A": "Bachelor of Laws",
+      "B": "Bachelor's degree in Customs Administration",
+      "C": "Bachelor's degree in any business course",
+      "D": "Bachelor's degree in Public Administration"
+    },
+    "correct": "B",
+    "note": "RA 9280 Sec. 16"
+  },
+  "2215": {
+    "question": "The Professional Identification Card of a customs broker is renewed every:",
+    "choices": {
+      "A": "Five years",
+      "B": "Two years",
+      "C": "One year",
+      "D": "Three years"
+    },
+    "correct": "D",
+    "note": "RA 9280 Sec. 19"
+  },
+  "2216": {
+    "question": "Regarding practice in different collection districts, a registered customs broker:",
+    "choices": {
+      "A": "May practice only in the district of residence",
+      "B": "Needs no other license from the Bureau of Customs",
+      "C": "Needs a permit from each District Collector yearly",
+      "D": "Must get a separate license for each collection district"
+    },
+    "correct": "B",
+    "note": "RA 9280 Sec. 19"
+  },
+  "2217": {
+    "question": "The Board shall not register a successful examinee who has been:",
+    "choices": {
+      "A": "Convicted of a criminal offense involving moral turpitude",
+      "B": "A repeat taker of the licensure examination",
+      "C": "Previously employed by a government agency",
+      "D": "Unemployed for more than one year after the examination"
+    },
+    "correct": "A",
+    "note": "RA 9280 Sec. 20"
+  },
+  "2218": {
+    "question": "Before revoking a customs broker's Certificate of Registration, the Board must give the party:",
+    "choices": {
+      "A": "Proper notice of hearing",
+      "B": "A court judgment of conviction",
+      "C": "A second licensure examination",
+      "D": "A written endorsement from the Bureau of Customs"
+    },
+    "correct": "A",
+    "note": "RA 9280 Sec. 21"
+  },
+  "2219": {
+    "question": "A revoked Certificate of Registration may be reinstated by the Board after how long from the date of revocation?",
+    "choices": {
+      "A": "1 year",
+      "B": "2 years",
+      "C": "5 years",
+      "D": "3 years"
+    },
+    "correct": "B",
+    "note": "RA 9280 Sec. 22"
+  },
+  "2220": {
+    "question": "Special or temporary permits to foreign customs brokers may be issued when:",
+    "choices": {
+      "A": "They have imported goods into the Philippines at least three times",
+      "B": "They offer lower professional fees than local customs brokers",
+      "C": "Their services are urgently needed and local professionals are lacking or inadequate",
+      "D": "They are employed by a foreign shipping line calling at Philippine ports"
+    },
+    "correct": "C",
+    "note": "RA 9280 Sec. 24"
+  },
+  "2221": {
+    "question": "Successful examinees must take their professional oath:",
+    "choices": {
+      "A": "Before filing the application for the examination",
+      "B": "Only upon first renewal of the identification card",
+      "C": "Before entering into the practice of the profession",
+      "D": "Within one year after beginning practice"
+    },
+    "correct": "C",
+    "note": "RA 9280 Sec. 26"
+  },
+  "2222": {
+    "question": "A person without a license who advertises that he is qualified to act as a customs broker violates the prohibition on:",
+    "choices": {
+      "A": "Trespass of customs premises",
+      "B": "Financing activities by customs brokers",
+      "C": "Technical smuggling",
+      "D": "Unauthorized practice of the profession"
+    },
+    "correct": "D",
+    "note": "RA 9280 Sec. 28"
+  },
+  "2223": {
+    "question": "Which charge may a customs broker NOT advance or finance for a client-importer?",
+    "choices": {
+      "A": "The broker's own professional dues",
+      "B": "Salaries of the broker's own staff",
+      "C": "The broker's own office rent",
+      "D": "Arrastre charges"
+    },
+    "correct": "D",
+    "note": "RA 9280 Sec. 30"
+  },
+  "2224": {
+    "question": "A customs broker duly registered with the Board becomes a member of the accredited professional organization:",
+    "choices": {
+      "A": "Automatically",
+      "B": "Only after three years of practice",
+      "C": "Only upon approval of the Commissioner of Customs",
+      "D": "Only upon written application"
+    },
+    "correct": "A",
+    "note": "RA 9280 Sec. 31"
+  },
+  "2225": {
+    "question": "Under RA 9280, the Code of Ethics and Code of Technical Standards are prescribed and issued by the accredited professional organization and adopted and promulgated by the:",
+    "choices": {
+      "A": "Department of Finance",
+      "B": "Board",
+      "C": "Commission on Higher Education",
+      "D": "Bureau of Customs"
+    },
+    "correct": "B",
+    "note": "RA 9280 Sec. 32"
+  },
+  "2226": {
+    "question": "The fine for violating RA 9280 is:",
+    "choices": {
+      "A": "P50,000 to P500,000",
+      "B": "P100,000 to P1,000,000",
+      "C": "P5,000 to P50,000",
+      "D": "P500,000 to P1,000,000"
+    },
+    "correct": "A",
+    "note": "RA 9280 Sec. 34"
+  },
+  "2227": {
+    "question": "Under RA 9280, the minimum imprisonment that the court may impose for a violation is:",
+    "choices": {
+      "A": "Twelve years",
+      "B": "Six months",
+      "C": "Six years",
+      "D": "One year"
+    },
+    "correct": "C",
+    "note": "RA 9280 Sec. 34"
+  },
+  "2228": {
+    "question": "Which is a power of the Board under RA 9280?",
+    "choices": {
+      "A": "Investigate violations of the Act and the Code of Ethics",
+      "B": "Issue alert orders against erring importers",
+      "C": "Assess duties and taxes on imported goods",
+      "D": "Accredit importers with the Bureau of Customs"
+    },
+    "correct": "A",
+    "note": "RA 9280 Sec. 7"
+  },
+  "2229": {
+    "question": "Board decisions in administrative cases that are not interlocutory are reviewed by the Commission:",
+    "choices": {
+      "A": "Only after review by a trial court",
+      "B": "Automatically in all cases",
+      "C": "Only upon request of the Bureau of Customs",
+      "D": "Only on appeal"
+    },
+    "correct": "D",
+    "note": "RA 9280 Sec. 7"
+  },
+  "2230": {
+    "question": "In coordination with which agency does the Board examine facilities of schools seeking to offer customs administration programs?",
+    "choices": {
+      "A": "Commission on Higher Education",
+      "B": "Technical Education and Skills Development Authority",
+      "C": "Department of Education",
+      "D": "Civil Service Commission"
+    },
+    "correct": "A",
+    "note": "RA 9280 Sec. 7(h)"
+  },
+  "2301": {
+    "question": "An application for an advance ruling on the TARIFF CLASSIFICATION of goods is filed with the:",
+    "choices": {
+      "A": "Secretary of Finance",
+      "B": "Tariff Commission",
+      "C": "District Collector",
+      "D": "Commissioner of Customs"
+    },
+    "correct": "B",
+    "note": "CMTA Sec. 1100"
+  },
+  "2302": {
+    "question": "The Tariff Commission shall render a classification ruling within how many days from receipt of a properly documented application?",
+    "choices": {
+      "A": "30 days",
+      "B": "90 days",
+      "C": "45 days",
+      "D": "15 days"
+    },
+    "correct": "A",
+    "note": "CMTA Sec. 1100"
+  },
+  "2303": {
+    "question": "A declared tariff classification, not subject of a pending advance ruling application, is in dispute. The matter is submitted to the:",
+    "choices": {
+      "A": "Department of Trade and Industry",
+      "B": "Post Clearance Audit Group",
+      "C": "Tariff Commission",
+      "D": "Court of Tax Appeals"
+    },
+    "correct": "C",
+    "note": "CMTA Sec. 1100"
+  },
+  "2304": {
+    "question": "Tariff Commission rulings on commodity classification are binding upon the Bureau unless who rules otherwise?",
+    "choices": {
+      "A": "Commissioner of Customs",
+      "B": "District Collector",
+      "C": "Deputy Commissioner",
+      "D": "Secretary of Finance"
+    },
+    "correct": "D",
+    "note": "CMTA Sec. 1100"
+  },
+  "2305": {
+    "question": "An application for an advance VALUATION ruling is filed with the:",
+    "choices": {
+      "A": "Secretary of Finance",
+      "B": "Commissioner",
+      "C": "Tariff Commission",
+      "D": "District Collector"
+    },
+    "correct": "B",
+    "note": "CMTA Sec. 1101"
+  },
+  "2306": {
+    "question": "An advance valuation ruling shall be issued within how many days from submission of the application form and supporting documents?",
+    "choices": {
+      "A": "60 days",
+      "B": "30 days",
+      "C": "90 days",
+      "D": "10 days"
+    },
+    "correct": "B",
+    "note": "CMTA Sec. 1101"
+  },
+  "2307": {
+    "question": "An advance ruling on origin determines whether goods qualify as originating under the rules of origin of the:",
+    "choices": {
+      "A": "Most-favored-nation tariff schedule",
+      "B": "Applicable preferential trade agreement",
+      "C": "Country of the last port of loading",
+      "D": "Exporter's national customs code"
+    },
+    "correct": "B",
+    "note": "CMTA Sec. 1102"
+  },
+  "2308": {
+    "question": "The origin of goods not covered by a request for advance ruling is in dispute. The matter is resolved through:",
+    "choices": {
+      "A": "Protest under Section 1106",
+      "B": "A warrant of seizure and detention",
+      "C": "Compromise under Section 1131",
+      "D": "Compulsory acquisition"
+    },
+    "correct": "A",
+    "note": "CMTA Sec. 1102"
+  },
+  "2309": {
+    "question": "An application for an advance ruling shall cover only:",
+    "choices": {
+      "A": "One product or item",
+      "B": "Five products of the same heading",
+      "C": "One shipment with any number of items",
+      "D": "One chapter of the AHTN"
+    },
+    "correct": "A",
+    "note": "CMTA Sec. 1103"
+  },
+  "2310": {
+    "question": "An application for advance ruling shall be filed at least how many days before the importation or exportation?",
+    "choices": {
+      "A": "120 days",
+      "B": "30 days",
+      "C": "45 days",
+      "D": "90 days"
+    },
+    "correct": "D",
+    "note": "CMTA Sec. 1103"
+  },
+  "2311": {
+    "question": "A party aggrieved by an adverse advance ruling may appeal to the Court of Tax Appeals within:",
+    "choices": {
+      "A": "45 days from receipt",
+      "B": "15 days from receipt",
+      "C": "30 days from receipt",
+      "D": "60 days from receipt"
+    },
+    "correct": "C",
+    "note": "CMTA Sec. 1104"
+  },
+  "2312": {
+    "question": "The rules implementing the advance ruling provisions are promulgated by the:",
+    "choices": {
+      "A": "Commissioner, upon approval of the Tariff Commission",
+      "B": "Tariff Commission, upon approval of the President",
+      "C": "Secretary of Trade and Industry, upon recommendation of the Bureau",
+      "D": "Secretary of Finance, upon recommendation of the Bureau and the Commission"
+    },
+    "correct": "D",
+    "note": "CMTA Sec. 1105"
+  },
+  "2313": {
+    "question": "In a protestable case, if the interested party does not file a protest, the action of the District Collector shall be:",
+    "choices": {
+      "A": "Suspended until post clearance audit",
+      "B": "Automatically reviewed by the CTA",
+      "C": "Final and conclusive",
+      "D": "Deemed reversed after 30 days"
+    },
+    "correct": "C",
+    "note": "CMTA Sec. 1107"
+  },
+  "2314": {
+    "question": "Which statement on the scope of a protest is correct?",
+    "choices": {
+      "A": "It may cover several goods declarations but only one issue",
+      "B": "It may cover all importations of the protestant for the year",
+      "C": "It is limited to one issue and one item of goods",
+      "D": "It is limited to the goods in one goods declaration but may raise any number of issues"
+    },
+    "correct": "D",
+    "note": "CMTA Sec. 1108"
+  },
+  "2315": {
+    "question": "In a protest involving questions of fact, the importer must upon demand present to the Commissioner:",
+    "choices": {
+      "A": "A certificate of good standing",
+      "B": "The original contract of carriage",
+      "C": "Samples of the goods, if their nature permits",
+      "D": "A surety bond equal to the landed cost"
+    },
+    "correct": "C",
+    "note": "CMTA Sec. 1109"
+  },
+  "2316": {
+    "question": "If a protest is sustained in whole or in part, what follows?",
+    "choices": {
+      "A": "The goods are forfeited in favor of the government",
+      "B": "The appropriate order is made and the entry reassessed if necessary",
+      "C": "The importer is paid twice the disputed amount",
+      "D": "The case is automatically elevated to the Supreme Court"
+    },
+    "correct": "B",
+    "note": "CMTA Sec. 1110"
+  },
+  "2317": {
+    "question": "After an alert order, physical or nonintrusive inspection of the goods shall be conducted within how many hours from issuance?",
+    "choices": {
+      "A": "96 hours",
+      "B": "48 hours",
+      "C": "72 hours",
+      "D": "24 hours"
+    },
+    "correct": "B",
+    "note": "CMTA Sec. 1111"
+  },
+  "2318": {
+    "question": "For perishable goods under alert, the alerting officer shall make a recommendation within how many hours from inspection?",
+    "choices": {
+      "A": "24 hours",
+      "B": "48 hours",
+      "C": "12 hours",
+      "D": "72 hours"
+    },
+    "correct": "A",
+    "note": "CMTA Sec. 1111"
+  },
+  "2319": {
+    "question": "Which is NOT considered derogatory information for an alert order?",
+    "choices": {
+      "A": "A report citing the specific law violated",
+      "B": "An allegation of misclassification giving the proper heading and duty",
+      "C": "A report naming the suspected actual contents",
+      "D": "A general allegation of undervaluation"
+    },
+    "correct": "D",
+    "note": "CMTA Sec. 1111"
+  },
+  "2320": {
+    "question": "An alert order on the ground of undervaluation is allowed only when the undervaluation is caused by:",
+    "choices": {
+      "A": "The importer being a first-time importer",
+      "B": "A related-party relationship between buyer and seller",
+      "C": "Submission of forged or spurious invoices or commercial documents",
+      "D": "A difference from the price of similar goods in the database"
+    },
+    "correct": "C",
+    "note": "CMTA Sec. 1111"
+  },
+  "2321": {
+    "question": "The cost of physical inspection under an alert order is initially borne by the:",
+    "choices": {
+      "A": "Customs broker",
+      "B": "Alerting officer",
+      "C": "Bureau",
+      "D": "Arrastre operator"
+    },
+    "correct": "C",
+    "note": "CMTA Sec. 1111"
+  },
+  "2322": {
+    "question": "For an alert order on perishable goods, what must be attached to the recommendation?",
+    "choices": {
+      "A": "A certificate stating that the goods are perishable",
+      "B": "A warrant of seizure signed by the Commissioner",
+      "C": "An undertaking to pay a 30% fine",
+      "D": "A clearance from the Tariff Commission"
+    },
+    "correct": "A",
+    "note": "CMTA Sec. 1112"
+  },
+  "2323": {
+    "question": "Cargo is unloaded before reaching its port of destination due to stress of weather. It shall not be forfeited if the unloading is:",
+    "choices": {
+      "A": "Reported to the Secretary of Finance within a year",
+      "B": "Acknowledged by the arrastre operator",
+      "C": "Covered by a marine insurance policy",
+      "D": "Subsequently approved by the District Collector"
+    },
+    "correct": "D",
+    "note": "CMTA Sec. 1113(d)"
+  },
+  "2324": {
+    "question": "A package is found to contain goods not specified in the invoice or goods declaration. What else may be seized?",
+    "choices": {
+      "A": "The warehouse where the package is stored",
+      "B": "All cargo on the same carrying vessel",
+      "C": "Other similar packages declared as having the same contents",
+      "D": "All shipments of the importer for the past year"
+    },
+    "correct": "C",
+    "note": "CMTA Sec. 1113(i)"
+  },
+  "2325": {
+    "question": "Unmanifested goods found on a vessel are subject to forfeiture if:",
+    "choices": {
+      "A": "The vessel is engaged in coastwise trade only",
+      "B": "A manifest is required for them",
+      "C": "The master is a foreign national",
+      "D": "Their value exceeds P10,000,000"
+    },
+    "correct": "B",
+    "note": "CMTA Sec. 1113(g)"
+  },
+  "2326": {
+    "question": "In deciding whether to seize a vessel for the delinquency of its owner or officer, the Bureau considers the fine in relation to:",
+    "choices": {
+      "A": "The age of the vessel and the nationality of its crew",
+      "B": "The freight charges and marine insurance premium",
+      "C": "Commercial impact on international trade and the value of the vessel",
+      "D": "The number of passengers and ports of call"
+    },
+    "correct": "C",
+    "note": "CMTA Sec. 1122"
+  },
+  "2327": {
+    "question": "In forfeiture cases involving non-perishable goods, the District Collector shall issue an order for hearing within how many days from issuance of the warrant?",
+    "choices": {
+      "A": "45 days",
+      "B": "15 days",
+      "C": "30 days",
+      "D": "5 days"
+    },
+    "correct": "B",
+    "note": "CMTA Sec. 1125"
+  },
+  "2328": {
+    "question": "The fine offered in settlement of a seizure case is equivalent to what percentage of the landed cost?",
+    "choices": {
+      "A": "100%",
+      "B": "50%",
+      "C": "20%",
+      "D": "30%"
+    },
+    "correct": "D",
+    "note": "CMTA Sec. 1124"
+  },
+  "2329": {
+    "question": "A notice of appeal in a forfeiture case filed beyond the prescribed period shall be:",
+    "choices": {
+      "A": "Accepted upon payment of a surcharge",
+      "B": "Treated as a protest",
+      "C": "Elevated to the Secretary of Finance",
+      "D": "Dismissed"
+    },
+    "correct": "D",
+    "note": "CMTA Sec. 1126"
+  },
+  "2330": {
+    "question": "A District Collector's forfeiture decision is adverse to the government. What happens?",
+    "choices": {
+      "A": "The Commissioner automatically reviews it",
+      "B": "It is reviewed only if the claimant appeals",
+      "C": "It becomes final after 15 days",
+      "D": "It goes directly to the Court of Tax Appeals"
+    },
+    "correct": "A",
+    "note": "CMTA Sec. 1127"
+  },
+  "2331": {
+    "question": "In automatic review of forfeiture cases, the entire records shall be elevated within how many days from promulgation of the decision?",
+    "choices": {
+      "A": "10 days",
+      "B": "30 days",
+      "C": "5 days",
+      "D": "15 days"
+    },
+    "correct": "C",
+    "note": "CMTA Sec. 1127"
+  },
+  "2332": {
+    "question": "A Commissioner's forfeiture decision adverse to the government is automatically elevated to the Secretary of Finance if the FOB or FCA value of the goods is at least:",
+    "choices": {
+      "A": "P50,000,000",
+      "B": "P10,000,000",
+      "C": "P5,000,000",
+      "D": "P1,000,000"
+    },
+    "correct": "B",
+    "note": "CMTA Sec. 1127"
+  },
+  "2333": {
+    "question": "Automatic review by the Commissioner of adverse District Collector decisions in cases NOT involving protest or forfeiture is found in:",
+    "choices": {
+      "A": "Section 1128",
+      "B": "Section 1124",
+      "C": "Section 1106",
+      "D": "Section 1136"
+    },
+    "correct": "A",
+    "note": "CMTA Sec. 1128"
+  },
+  "2334": {
+    "question": "The Commissioner's compromise of administrative cases involving fines and surcharges is subject to the approval of the:",
+    "choices": {
+      "A": "Court of Tax Appeals",
+      "B": "Secretary of Finance",
+      "C": "Secretary of Justice",
+      "D": "President"
+    },
+    "correct": "B",
+    "note": "CMTA Sec. 1131"
+  },
+  "2335": {
+    "question": "Which cases shall NOT be subject to compromise?",
+    "choices": {
+      "A": "Cases involving administrative fines",
+      "B": "Cases from post clearance audit",
+      "C": "Cases involving forfeiture proceedings",
+      "D": "Cases involving surcharges"
+    },
+    "correct": "C",
+    "note": "CMTA Sec. 1131"
+  },
+  "2336": {
+    "question": "The civil remedies of distraint and levy shall NOT be allowed when the duties and taxes involved are not more than:",
+    "choices": {
+      "A": "P10,000",
+      "B": "P100,000",
+      "C": "P50,000",
+      "D": "P5,000"
+    },
+    "correct": "A",
+    "note": "CMTA Sec. 1132"
+  },
+  "2337": {
+    "question": "Who advances the amounts needed to defray the costs of collection by civil or criminal action?",
+    "choices": {
+      "A": "The customs broker",
+      "B": "The Bureau",
+      "C": "The delinquent importer",
+      "D": "The Department of Justice"
+    },
+    "correct": "B",
+    "note": "CMTA Sec. 1132"
+  },
+  "2338": {
+    "question": "Constructive distraint of personal property is effected by requiring the person in possession to:",
+    "choices": {
+      "A": "Deliver the property to a bonded warehouse at once",
+      "B": "Sign a receipt covering the property and preserve it",
+      "C": "Execute a deed of sale in favor of the government",
+      "D": "Post a cash bond equal to twice its value"
+    },
+    "correct": "B",
+    "note": "CMTA Sec. 1133"
+  },
+  "2339": {
+    "question": "If the person refuses to sign the receipt for constructive distraint, the officer prepares a list of the property in the presence of:",
+    "choices": {
+      "A": "Two witnesses",
+      "B": "Three customs examiners",
+      "C": "One notary public",
+      "D": "The District Collector"
+    },
+    "correct": "A",
+    "note": "CMTA Sec. 1133"
+  },
+  "2340": {
+    "question": "A report on the distraint of personal property shall be submitted within how many days from receipt of the warrant?",
+    "choices": {
+      "A": "30 days",
+      "B": "5 days",
+      "C": "10 days",
+      "D": "15 days"
+    },
+    "correct": "C",
+    "note": "CMTA Sec. 1134"
+  },
+  "2341": {
+    "question": "Civil and criminal actions on behalf of the government under the CMTA are prosecuted and handled by the:",
+    "choices": {
+      "A": "Tariff Commission, with the assistance of the DOF",
+      "B": "Office of the Solicitor General, with the assistance of the NBI",
+      "C": "Bureau, with the assistance of the DOJ",
+      "D": "District Collector, with the assistance of the PNP"
+    },
+    "correct": "C",
+    "note": "CMTA Sec. 1135"
+  },
+  "2342": {
+    "question": "The determination of probable cause and filing of cases in court against CMTA violators belongs exclusively to the:",
+    "choices": {
+      "A": "Department of Finance",
+      "B": "Commissioner of Customs",
+      "C": "Department of Justice",
+      "D": "District Collector"
+    },
+    "correct": "C",
+    "note": "CMTA Sec. 1135"
+  },
+  "2343": {
+    "question": "No civil or criminal action for recovery of duties or enforcement of any fine or forfeiture shall be filed in court without the approval of the:",
+    "choices": {
+      "A": "Commissioner",
+      "B": "District Collector",
+      "C": "Tariff Commission",
+      "D": "Secretary of Finance"
+    },
+    "correct": "A",
+    "note": "CMTA Sec. 1135"
+  },
+  "2344": {
+    "question": "Except for which court may no court issue any order or decision until all remedies for administrative appeal have been exhausted?",
+    "choices": {
+      "A": "Regional Trial Court",
+      "B": "Court of Tax Appeals",
+      "C": "Metropolitan Trial Court",
+      "D": "Sandiganbayan"
+    },
+    "correct": "B",
+    "note": "CMTA Sec. 1137"
+  },
+  "2345": {
+    "question": "In case of inquest, a smuggling case may be instituted by the:",
+    "choices": {
+      "A": "Chairman of the Tariff Commission",
+      "B": "Licensed customs broker",
+      "C": "Apprehending customs officer",
+      "D": "Arrastre operator"
+    },
+    "correct": "C",
+    "note": "CMTA Sec. 1138"
+  },
+  "2346": {
+    "question": "Which goods in customs custody are subject to disposition?",
+    "choices": {
+      "A": "Goods lawfully admitted into a free zone",
+      "B": "Goods in transit still within the allowed period",
+      "C": "Goods under tentative assessment released upon security",
+      "D": "Goods under warehousing entry whose duties were not paid within the prescribed period"
+    },
+    "correct": "D",
+    "note": "CMTA Sec. 1139"
+  },
+  "2347": {
+    "question": "Upon order of the District Collector, goods are sold or disposed of at the port where located, unless who directs their transfer?",
+    "choices": {
+      "A": "Tariff Commission",
+      "B": "Warehouse operator",
+      "C": "Secretary of Finance",
+      "D": "Commissioner"
+    },
+    "correct": "D",
+    "note": "CMTA Sec. 1140"
+  },
+  "2348": {
+    "question": "Public auction of goods subject to disposition is held within 30 days after:",
+    "choices": {
+      "A": "A thirty-day notice",
+      "B": "A five-day notice",
+      "C": "A fifteen-day notice",
+      "D": "A ten-day notice"
+    },
+    "correct": "D",
+    "note": "CMTA Sec. 1141"
+  },
+  "2349": {
+    "question": "Goods subject to disposition may be donated or declared for official use of the Bureau after approval of the:",
+    "choices": {
+      "A": "Secretary of Finance",
+      "B": "Commission on Audit",
+      "C": "President",
+      "D": "District Collector"
+    },
+    "correct": "A",
+    "note": "CMTA Sec. 1141"
+  },
+  "2350": {
+    "question": "In the order of payment from auction proceeds of goods that were not forfeited, which comes first?",
+    "choices": {
+      "A": "Customs duties",
+      "B": "Government storage charges",
+      "C": "Advertisement and sale expenses",
+      "D": "Arrastre charges"
+    },
+    "correct": "A",
+    "note": "CMTA Sec. 1143"
+  },
+  "2351": {
+    "question": "Customs duties are NOT paid from the proceeds of the sale in the case of:",
+    "choices": {
+      "A": "Warehoused goods",
+      "B": "Perishable goods",
+      "C": "Impliedly abandoned goods",
+      "D": "Forfeited goods"
+    },
+    "correct": "D",
+    "note": "CMTA Sec. 1143(a)"
+  },
+  "2352": {
+    "question": "Forfeited dynamite, ammunitions and firearms shall be turned over to the:",
+    "choices": {
+      "A": "Dangerous Drugs Board",
+      "B": "Philippine Coast Guard",
+      "C": "National Bureau of Investigation",
+      "D": "Armed Forces of the Philippines"
+    },
+    "correct": "D",
+    "note": "CMTA Sec. 1147"
+  },
+  "2353": {
+    "question": "Seized narcotics and synthetic drugs shall be turned over to the:",
+    "choices": {
+      "A": "Department of Health",
+      "B": "Armed Forces of the Philippines",
+      "C": "Food and Drug Administration",
+      "D": "Dangerous Drugs Board"
+    },
+    "correct": "D",
+    "note": "CMTA Sec. 1147"
+  },
+  "2354": {
+    "question": "Regulated goods shall be disposed of in the manner determined by the:",
+    "choices": {
+      "A": "Appropriate regulatory agency",
+      "B": "Customs broker of record",
+      "C": "Arrastre operator",
+      "D": "Court of Tax Appeals"
+    },
+    "correct": "A",
+    "note": "CMTA Sec. 1148"
+  },
+  "2355": {
+    "question": "Smuggled goods, when forfeited, shall be disposed of as provided in:",
+    "choices": {
+      "A": "Section 1148",
+      "B": "Section 1124",
+      "C": "Section 1129",
+      "D": "Section 1106"
+    },
+    "correct": "A",
+    "note": "CMTA Sec. 1150"
+  },
+  "2356": {
+    "question": "Proceeds of public auction sales, after deducting the charges under Section 1143, are deposited in the:",
+    "choices": {
+      "A": "Forfeiture Fund",
+      "B": "Customs Development Fund",
+      "C": "Trust account of the importer's bank",
+      "D": "Special Education Fund"
+    },
+    "correct": "A",
+    "note": "CMTA Sec. 1151"
+  },
+  "2357": {
+    "question": "Fines and penalties imposed on Bureau employees under Title XIV, Chapter 2 are:",
+    "choices": {
+      "A": "In lieu of all administrative sanctions",
+      "B": "Without prejudice to penalties under Chapter 1 and special laws",
+      "C": "A bar to any further prosecution under special laws",
+      "D": "Applicable only if no other law covers the act"
+    },
+    "correct": "B",
+    "note": "CMTA Sec. 1433"
+  },
+  "2401": {
+    "question": "Republic Act No. 10912 is known as the:",
+    "choices": {
+      "A": "Customs Modernization and Tariff Act",
+      "B": "Customs Brokers Act of 2004",
+      "C": "Continuing Professional Development Act of 2016",
+      "D": "PRC Modernization Act of 2000"
+    },
+    "correct": "C",
+    "note": "RA 10912 Sec. 1"
+  },
+  "2402": {
+    "question": "Under RA 10912, CPD is a mandatory requirement in the:",
+    "choices": {
+      "A": "Application for the licensure examination",
+      "B": "Appointment of members of the Board",
+      "C": "Renewal of the Professional Identification Card",
+      "D": "Registration of a goods declaration"
+    },
+    "correct": "C",
+    "note": "RA 10912 Sec. 10"
+  },
+  "2403": {
+    "question": "Every CPD Council is composed of:",
+    "choices": {
+      "A": "Five members elected by the APO",
+      "B": "A chairperson and four members",
+      "C": "Three deans of customs schools",
+      "D": "A chairperson and two members"
+    },
+    "correct": "D",
+    "note": "RA 10912 Sec. 7"
+  },
+  "2404": {
+    "question": "The CPD Council is under the supervision of the:",
+    "choices": {
+      "A": "Civil Service Commission",
+      "B": "Concerned Professional Regulatory Board",
+      "C": "Commission on Higher Education",
+      "D": "Accredited Professional Organization"
+    },
+    "correct": "B",
+    "note": "RA 10912 Sec. 7"
+  },
+  "2405": {
+    "question": "The chairperson of the CPD Council is:",
+    "choices": {
+      "A": "The PRB member chosen by the Board",
+      "B": "The Chairperson of the PRC",
+      "C": "The president of the APO",
+      "D": "A dean chosen by the CHED"
+    },
+    "correct": "A",
+    "note": "RA 10912 Sec. 7"
+  },
+  "2406": {
+    "question": "The first member of a CPD Council is the president or authorized officer of the:",
+    "choices": {
+      "A": "Commission on Higher Education",
+      "B": "National organization of deans",
+      "C": "Accredited Professional Organization",
+      "D": "Bureau of Customs"
+    },
+    "correct": "C",
+    "note": "RA 10912 Sec. 7"
+  },
+  "2407": {
+    "question": "The second member of a CPD Council comes from the:",
+    "choices": {
+      "A": "Accredited Professional Organization",
+      "B": "National organization of deans or department chairpersons",
+      "C": "Department of Labor and Employment",
+      "D": "Professional Regulatory Board"
+    },
+    "correct": "B",
+    "note": "RA 10912 Sec. 7"
+  },
+  "2408": {
+    "question": "The first and second members of a CPD Council serve a term of:",
+    "choices": {
+      "A": "Three years",
+      "B": "Five years",
+      "C": "One year",
+      "D": "Two years"
+    },
+    "correct": "D",
+    "note": "RA 10912 Sec. 7"
+  },
+  "2409": {
+    "question": "Which is a function of the CPD Council?",
+    "choices": {
+      "A": "Evaluate applications for accreditation of CPD Providers",
+      "B": "Revoke certificates of registration of professionals",
+      "C": "Fix the professional fees of practitioners",
+      "D": "Administer the licensure examination"
+    },
+    "correct": "A",
+    "note": "RA 10912 Sec. 8"
+  },
+  "2410": {
+    "question": "The CPD Council Secretariat is headed by an Executive Director appointed by the:",
+    "choices": {
+      "A": "PRC",
+      "B": "CHED",
+      "C": "President",
+      "D": "APO"
+    },
+    "correct": "A",
+    "note": "RA 10912 Sec. 9"
+  },
+  "2411": {
+    "question": "Under RA 10912, CPD credit units are accumulated and transferred in accordance with the pathways and equivalencies of the:",
+    "choices": {
+      "A": "National Internal Revenue Code",
+      "B": "Philippine Qualifications Framework",
+      "C": "ASEAN Harmonized Tariff Nomenclature",
+      "D": "Revised Kyoto Convention"
+    },
+    "correct": "B",
+    "note": "RA 10912 Sec. 11"
+  },
+  "2412": {
+    "question": "The IRR of RA 10912 was to be promulgated within how long from its effectivity?",
+    "choices": {
+      "A": "Six months",
+      "B": "One year",
+      "C": "Two years",
+      "D": "Three months"
+    },
+    "correct": "A",
+    "note": "RA 10912 Sec. 15"
+  },
+  "2413": {
+    "question": "A professional adjudged guilty of a fraudulent act relating to CPD may additionally be penalized with:",
+    "choices": {
+      "A": "Automatic removal from any private employment",
+      "B": "Suspension or revocation of the Certificate of Registration",
+      "C": "Forfeiture of imported goods",
+      "D": "Perpetual disqualification to vote"
+    },
+    "correct": "B",
+    "note": "RA 10912 Sec. 16"
+  },
+  "2414": {
+    "question": "Under PRC Resolution No. 2286, s. 2026, what happens to CPD undertakings starting January 1, 2027?",
+    "choices": {
+      "A": "They are no longer accepted for PIC renewal",
+      "B": "They become the only mode of compliance",
+      "C": "They are accepted for one more renewal cycle",
+      "D": "They are accepted only from customs brokers"
+    },
+    "correct": "A",
+    "note": "PRC Res. 2286 s. 2026 (signed Dec. 23, 2026)"
+  },
+  "2415": {
+    "question": "Under PRC Resolution No. 2286, how many CPD credit units must generally be presented for PIC renewal in 2027?",
+    "choices": {
+      "A": "60",
+      "B": "45",
+      "C": "15",
+      "D": "30"
+    },
+    "correct": "C",
+    "note": "PRC Res. 2286 s. 2026; a profession's own law may prescribe otherwise"
+  },
+  "2416": {
+    "question": "Under PRC Resolution No. 2286, excess CPD credit units earned in a compliance period, as a rule:",
+    "choices": {
+      "A": "Are carried over in full to the next period",
+      "B": "Cannot be carried over to the next period",
+      "C": "May be transferred to another professional",
+      "D": "Are carried over up to one half only"
+    },
+    "correct": "B",
+    "note": "PRC Res. 2286 s. 2026; formal learning and specialization are excepted"
+  },
+  "2417": {
+    "question": "Under PRC Resolution No. 2286, a newly registered professional is exempt from CPD units at first renewal if renewal is made:",
+    "choices": {
+      "A": "Within the first three years from registration",
+      "B": "Before the professional gets any employment",
+      "C": "Only after working abroad for one year",
+      "D": "Within the first five years from registration"
+    },
+    "correct": "A",
+    "note": "PRC Res. 2286 s. 2026"
+  },
+  "2418": {
+    "question": "The Code of Ethics and Code of Technical Standards for Customs Brokers was adopted under PRBCB Resolution No. 5, series of:",
+    "choices": {
+      "A": "2004",
+      "B": "2009",
+      "C": "2019",
+      "D": "2015"
+    },
+    "correct": "D",
+    "note": "PRBCB Res. 5 s. 2015"
+  },
+  "2419": {
+    "question": "Because the customs broker profession is imbued with public service, the Code of Ethics states that financial rewards are:",
+    "choices": {
+      "A": "The primary consideration",
+      "B": "Prohibited altogether",
+      "C": "Subordinate considerations",
+      "D": "Fixed by the importer"
+    },
+    "correct": "C",
+    "note": "Code of Ethics Sec. 1"
+  },
+  "2420": {
+    "question": "A customs broker's relationship with clients and fellow brokers is based mainly on:",
+    "choices": {
+      "A": "Efficiency, ambition, discretion, tact and growth",
+      "B": "Competence, respect, integrity, justice and fairness",
+      "C": "Loyalty, profit, speed, secrecy and seniority",
+      "D": "Honesty, courtesy, thrift, obedience and zeal"
+    },
+    "correct": "B",
+    "note": "Code of Ethics Sec. 3"
+  },
+  "2421": {
+    "question": "A customs broker who learns of violations or infractions of the law is:",
+    "choices": {
+      "A": "Allowed to settle them privately",
+      "B": "Required to keep them secret in all cases",
+      "C": "Morally obligated to report them",
+      "D": "Free to ignore them if no client is involved"
+    },
+    "correct": "C",
+    "note": "Code of Ethics Sec. 4.1"
+  },
+  "2422": {
+    "question": "A broker lets an unregistered company use his name to transact with customs. This violates the rule against:",
+    "choices": {
+      "A": "Withdrawing services",
+      "B": "Joining other organizations",
+      "C": "Delegating lodgement",
+      "D": "Being used as a dummy"
+    },
+    "correct": "D",
+    "note": "Code of Ethics, Art. III"
+  },
+  "2423": {
+    "question": "Soliciting the clients of other customs brokers through which practice is prohibited?",
+    "choices": {
+      "A": "Membership in the APO",
+      "B": "Written service contracts",
+      "C": "Attending trade seminars",
+      "D": "Predatory professional fees"
+    },
+    "correct": "D",
+    "note": "Code of Ethics, Art. III"
+  },
+  "2424": {
+    "question": "Despite mandatory membership in the APO, a customs broker:",
+    "choices": {
+      "A": "May not join any other organization",
+      "B": "Needs BOC approval to attend APO activities",
+      "C": "May resign from the APO at any time and keep practicing",
+      "D": "May still join other organizations for customs brokers"
+    },
+    "correct": "D",
+    "note": "Code of Ethics, Art. III"
+  },
+  "2425": {
+    "question": "A client commits an act detrimental to the interest of the government. The broker has the obligation to:",
+    "choices": {
+      "A": "Keep it confidential as a trade secret",
+      "B": "Inform the government of the act",
+      "C": "Withdraw without informing anyone",
+      "D": "Continue processing and say nothing"
+    },
+    "correct": "B",
+    "note": "Code of Ethics, Art. IV"
+  },
+  "2426": {
+    "question": "In dealings with clients, a customs broker is guided by the principle that their interest is subordinate to:",
+    "choices": {
+      "A": "The government's interest",
+      "B": "The port operator's interest",
+      "C": "The broker's financial interest",
+      "D": "The foreign supplier's interest"
+    },
+    "correct": "A",
+    "note": "Code of Ethics Sec. 8"
+  },
+  "2427": {
+    "question": "In dealing with walk-in clients, a customs broker shall:",
+    "choices": {
+      "A": "Exercise prudence and utmost caution",
+      "B": "Refuse to serve them in all cases",
+      "C": "Waive the written authority requirement",
+      "D": "Require full payment of duties from the broker's own funds"
+    },
+    "correct": "A",
+    "note": "Code of Ethics, Art. V"
+  },
+  "2428": {
+    "question": "A customs broker may withdraw services from a client:",
+    "choices": {
+      "A": "Only with approval of the District Collector",
+      "B": "Only for justifiable cause",
+      "C": "Never, under any circumstance",
+      "D": "At any time without reason"
+    },
+    "correct": "B",
+    "note": "Code of Ethics, Art. V"
+  },
+  "2429": {
+    "question": "Unless the contract of engagement provides otherwise, a customs broker's opinion or advice should preferably be:",
+    "choices": {
+      "A": "In writing, with citations of authorities",
+      "B": "Given verbally to protect confidentiality",
+      "C": "Notarized and filed with the PRC",
+      "D": "Approved first by the Commissioner"
+    },
+    "correct": "A",
+    "note": "Code of Technical Standards Sec. 1"
+  },
+  "2430": {
+    "question": "A broker delegates the preparation of documents to a representative. The broker's responsibility for that representative's acts is:",
+    "choices": {
+      "A": "None once delegated in writing",
+      "B": "Limited to the professional fee",
+      "C": "Personal and solidary",
+      "D": "Subsidiary only"
+    },
+    "correct": "C",
+    "note": "Code of Technical Standards Sec. 3"
+  },
+  "2431": {
+    "question": "In preparing import and export documents, a customs broker shall strictly rely on:",
+    "choices": {
+      "A": "Documents submitted by the client",
+      "B": "The broker's own estimate of value",
+      "C": "Verbal instructions of the supplier",
+      "D": "Documents of a similar past shipment"
+    },
+    "correct": "A",
+    "note": "Code of Technical Standards Sec. 4"
+  },
+  "2432": {
+    "question": "Errors in documents may be corrected by the broker only with:",
+    "choices": {
+      "A": "A court order from the CTA",
+      "B": "A resolution of the APO",
+      "C": "Approval of the arrastre operator",
+      "D": "Prior consent and approval of the client"
+    },
+    "correct": "D",
+    "note": "Code of Technical Standards Sec. 4"
+  },
+  "2433": {
+    "question": "Passwords or PINs used to access the Bureau of Customs computer system are:",
+    "choices": {
+      "A": "Shared with all authorized representatives",
+      "B": "Held by the importer for safekeeping",
+      "C": "Given to intermediaries for faster lodging",
+      "D": "Strictly personal to the customs broker"
+    },
+    "correct": "D",
+    "note": "Code of Technical Standards Sec. 8"
+  },
+  "2434": {
+    "question": "A customs broker's client records are confidential and are disclosed only upon:",
+    "choices": {
+      "A": "Subpoena duces tecum from a duly authorized body",
+      "B": "Request of the carrier's agent",
+      "C": "Verbal request of any customs employee",
+      "D": "Request of a competing customs broker"
+    },
+    "correct": "A",
+    "note": "Code of Technical Standards Sec. 14"
+  },
+  "2435": {
+    "question": "Advances received by a customs broker from a client must be:",
+    "choices": {
+      "A": "Converted into a loan to the client",
+      "B": "Retained as an additional professional fee",
+      "C": "Liquidated within a reasonable period",
+      "D": "Remitted to the APO as dues"
+    },
+    "correct": "C",
+    "note": "Code of Technical Standards Sec. 16"
+  },
+  "2436": {
+    "question": "A customs broker may subcontract professional services to a client only if:",
+    "choices": {
+      "A": "The fee is lower than usual",
+      "B": "The client authorizes it",
+      "C": "The broker informs the PRC afterwards",
+      "D": "The shipment is perishable"
+    },
+    "correct": "B",
+    "note": "Code of Technical Standards Sec. 17"
+  },
+  "2437": {
+    "question": "Under the Code of Technical Standards, receipt of shipping documents is:",
+    "choices": {
+      "A": "Proof of ownership of the goods by the broker",
+      "B": "Proof that duties have been paid",
+      "C": "An implied indication of a contract of service",
+      "D": "A waiver of the professional fee"
+    },
+    "correct": "C",
+    "note": "Code of Technical Standards Sec. 18"
+  },
+  "2438": {
+    "question": "RA 9853 amended which section of RA 9280?",
+    "choices": {
+      "A": "Section 9, on the Board's term of office",
+      "B": "Section 34, on penalties",
+      "C": "Section 27, on acts constituting the practice",
+      "D": "Section 17, on the passing rating"
+    },
+    "correct": "C",
+    "note": "RA 9853"
+  },
+  "2439": {
+    "question": "Under Section 27 of RA 9280 as amended by RA 9853, the export declaration shall be signed by the:",
+    "choices": {
+      "A": "Customs broker only, with no delegation",
+      "B": "District Collector and the exporter",
+      "C": "Consignee abroad and the shipping line",
+      "D": "Exporter, who may delegate it to a designated broker or representative"
+    },
+    "correct": "D",
+    "note": "RA 9853"
+  },
+  "2440": {
+    "question": "In CCBI v. Commissioner of Customs (G.R. No. 256907), the Supreme Court:",
+    "choices": {
+      "A": "Upheld the constitutionality of Section 106(d) of the CMTA",
+      "B": "Struck down Section 106(d) of the CMTA as unconstitutional",
+      "C": "Restored the exclusive signing authority of customs brokers",
+      "D": "Declared RA 9280 entirely repealed"
+    },
+    "correct": "A",
+    "note": "SC decision dated Feb. 20, 2023"
+  },
+  "2441": {
+    "question": "Following the CMTA and the CCBI ruling, the signing of goods declarations is:",
+    "choices": {
+      "A": "Allowed only to the District Collector",
+      "B": "Exclusive to customs brokers",
+      "C": "Limited to members of the APO",
+      "D": "No longer exclusive to customs brokers"
+    },
+    "correct": "D",
+    "note": "CMTA Secs. 106-107; G.R. No. 256907"
+  },
+  "2442": {
+    "question": "Which Bureau of Customs issuance governs the registration of customs brokers transacting with the Bureau?",
+    "choices": {
+      "A": "DOF Department Order No. 3-2016",
+      "B": "CAO No. 05-2019",
+      "C": "CAO No. 17-2019",
+      "D": "PRBCB Resolution No. 5"
+    },
+    "correct": "B",
+    "note": "CAO 05-2019"
+  },
+  "2443": {
+    "question": "The Certificate of Registration of a customs broker with the Bureau of Customs is valid for:",
+    "choices": {
+      "A": "Five years",
+      "B": "Two years",
+      "C": "One year",
+      "D": "Three years"
+    },
+    "correct": "D",
+    "note": "CAO 05-2019; BOC memorandum of May 13, 2026"
+  },
+  "2444": {
+    "question": "Customs brokers register with the Bureau of Customs through the:",
+    "choices": {
+      "A": "Electronic Filing and Payment System",
+      "B": "Philippine Business Registry",
+      "C": "Client Profile Registration System",
+      "D": "National Single Window for tariff rulings"
+    },
+    "correct": "C",
+    "note": "CAO 05-2019"
+  },
+  "2445": {
+    "question": "Which BOC office processes and monitors customs broker registrations?",
+    "choices": {
+      "A": "Accounts Management Office",
+      "B": "Port Operations Service",
+      "C": "Legal Service",
+      "D": "Tariff Commission"
+    },
+    "correct": "A",
+    "note": "BOC memorandum of May 13, 2026"
+  },
+  "2446": {
+    "question": "Under CMO No. 10-2026, the Accounts Management Office was placed under the:",
+    "choices": {
+      "A": "Enforcement Group",
+      "B": "Revenue Collection Monitoring Group",
+      "C": "Intelligence Group",
+      "D": "Post Clearance Audit Group"
+    },
+    "correct": "D",
+    "note": "CMO 10-2026"
+  },
+  "2447": {
+    "question": "An application filed after a broker's BOC registration has expired is treated as:",
+    "choices": {
+      "A": "A simple renewal",
+      "B": "A new application",
+      "C": "A request for reinstatement without requirements",
+      "D": "An appeal"
+    },
+    "correct": "B",
+    "note": "CAO 05-2019"
+  },
+  "2448": {
+    "question": "Under CAO 05-2019, the first grave offense of a registered customs broker may be penalized with:",
+    "choices": {
+      "A": "A P10,000 fine or written reprimand",
+      "B": "A P100,000 fine or six-month suspension",
+      "C": "A P500,000 fine or six-year imprisonment",
+      "D": "Immediate and permanent blacklisting only"
+    },
+    "correct": "B",
+    "note": "CAO 05-2019"
+  },
+  "2449": {
+    "question": "Under CAO 05-2019, the third grave offense may result in:",
+    "choices": {
+      "A": "A P100,000 fine or one-month suspension",
+      "B": "A written warning only",
+      "C": "A P300,000 fine or revocation of registration",
+      "D": "A P50,000 fine and retraining"
+    },
+    "correct": "C",
+    "note": "CAO 05-2019"
+  }
 }```
 
 ## File: ./frontend/src/data/defaultQuizzes/tl.json
 ```
 {
   "1": {
-    "question": "Who shall promulgate the rules and regulations necessary to carry out the provision of CMTA Section 1608 'Flexible Clause'?",
+    "question": "A vessel carrying an importer's machinery entered Philippine territory on 3 March intending to unload there. The goods declaration was lodged on 5 March, duties were paid on 10 March, and the goods were withdrawn on 11 March. When did importation begin?",
     "choices": {
-      "A": "NEDA",
-      "B": "Tariff Commission",
-      "C": "Secretary of Finance",
-      "D": "Bureau of Customs"
+      "A": "11 March, when the goods were withdrawn",
+      "B": "3 March, when the vessel entered Philippine territory",
+      "C": "5 March, when the goods declaration was lodged",
+      "D": "10 March, when the duties and taxes were paid"
     },
-    "correct": "A",
-    "reason": "CMTA Section 1608 (Flexible Clause) expressly states that 'the NEDA shall promulgate rules and regulations necessary to carry out the provisions of this section,' not the Tariff Commission."
+    "correct": "B",
+    "reason": "CMTA Sec. 103: importation begins when the carrying vessel or aircraft enters Philippine territory with the intention to unload there. Payment and release relate to when importation is deemed terminated."
   },
   "2": {
-    "question": "Who shall promulgate such reasonable procedures, rules and regulations as may deem necessary to execute their respective functions under CMTA Section 1609 'Promotion of Foreign Trade'?",
+    "question": "Goods were entered into a customs bonded warehouse on 1 June. Their tariff rate changed on 1 July, and they were withdrawn for consumption on 15 August. Which rate applies?",
     "choices": {
-      "A": "Tariff Commission and BOC",
-      "B": "NEDA and Secretary of Finance",
-      "C": "NEDA and Tariff Commission",
-      "D": "BOC and Secretary of Finance"
+      "A": "The rate in force upon warehousing on 1 June",
+      "B": "The rate in force upon withdrawal on 15 August",
+      "C": "The average of the old and new rates",
+      "D": "Whichever of the two rates is lower"
     },
-    "correct": "C",
-    "reason": "CMTA Section 1609 (Promotion of Foreign Trade) states that 'the NEDA and the Commission [Tariff Commission] shall promulgate such reasonable procedures, rules and regulations as they may deem necessary to execute their respective functions under this section.'"
+    "correct": "B",
+    "reason": "CMTA Sec. 105: warehoused goods bear the rate effective upon withdrawal from the warehouse for consumption."
   },
   "3": {
-    "question": "Which of the following scenarios does NOT constitute a proper exercise of the President's power under Flexible Clause?",
+    "question": "Which of the following is a function of the Bureau of Customs rather than of the Tariff Commission?",
     "choices": {
-      "A": "The President increased the tariff rate of a commodity at 10% ad valorem",
-      "B": "The President established an import quota on a given commodity",
-      "C": "The President reduced the tariff rate of a commodity from 15% to 10%.",
-      "D": "The President imposed additional duty on all import at 100% ad valorem"
+      "A": "Administering the tariff schedules and nomenclature",
+      "B": "Studying how tariff policy affects competitiveness",
+      "C": "Issuing advance rulings on tariff classification",
+      "D": "Assessing and collecting duties on imported goods"
     },
     "correct": "D",
-    "reason": "Under CMTA Section 1608, the President MAY establish import quotas, so option B is a valid exercise of the Flexible Clause. The improper scenario is D: imposing an additional duty of 100% ad valorem, because the maximum additional duty allowed under the Flexible Clause is only 10% ad valorem."
+    "reason": "CMTA Sec. 202 makes assessment and collection a BOC function. The other three are Tariff Commission functions under Sec. 1603."
   },
   "4": {
-    "question": "Which of the following choices appropriately describes the function of the Tariff Commission with respect to the investigation of trade remedy cases?",
+    "question": "Before its first shipment, an importer of a new multi-purpose kitchen device wants a binding ruling on its correct AHTN code. What should it request?",
     "choices": {
-      "A": "Formal Investigation",
-      "B": "Executive Function",
-      "C": "Quasi-Judicial Function",
-      "D": "Investigatory Function"
+      "A": "A valuation ruling from the Commissioner of Customs",
+      "B": "A classification ruling from the Tariff Commission",
+      "C": "A certificate of origin from the exporting country",
+      "D": "An origin ruling from the Bureau of Customs"
     },
-    "correct": "C",
-    "reason": "The Tariff Commission exercises quasi-judicial functions when it conducts investigations, hears evidence, and renders decisions in trade remedy cases."
+    "correct": "B",
+    "reason": "Under CMTA Secs. 1100 and 1603, the Tariff Commission issues advance rulings on tariff classification."
   },
   "5": {
-    "question": "The provision of CMTA Sec. 1609 was utilized in which one among the following situations?",
+    "question": "A Filipino who stayed in Canada for 12 years, and has never used the privilege, returns with used household effects with an FCA value of PHP 420,000, not in commercial quantity and not for sale or hire. How much may be admitted free of duty and tax?",
     "choices": {
-      "A": "The issuance of an E.O. modifying the MFN rates of duty of bicycles as petitioned by local assemblers.",
-      "B": "The imposition of a safeguard measure on float glass from China.",
-      "C": "The issuance by the Tariff Commission of a Tariff Commodity Classification Ruling on steel containers.",
-      "D": "Establishment of the ASEAN-Japan Comprehensive Economic Partnership Agreement"
+      "A": "PHP 250,000, with the excess taxable",
+      "B": "PHP 420,000, as they are used effects",
+      "C": "PHP 150,000, with the excess taxable",
+      "D": "PHP 350,000, with the excess taxable"
     },
     "correct": "D",
-    "reason": "CMTA Sec. 1609 (Promotion of Foreign Trade) empowers the President to enter into trade agreements with foreign governments and to modify import duties/restrictions to carry them out. Establishing the ASEAN-Japan Comprehensive Economic Partnership Agreement is an example. Modifying MFN rates on a local industry's petition falls under the Flexible Clause (Sec. 1608); a safeguard measure falls under RA 8800; a tariff classification ruling falls under Sec. 1100."
+    "reason": "CMTA Sec. 800(f): the ceiling is PHP 350,000 after at least 10 years abroad, PHP 250,000 after 5 to 10 years, and PHP 150,000 after less than 5 years."
   },
   "6": {
-    "question": "A local producer of billiard balls petitioned the Tariff Commission to have a specific tariff line under Section 1611 of the CMTA for billiard balls since it is alleged that there is misclassification being done by certain importers of billiard balls sourced from China resulting in a lower tariff rate and therefore eroding its competitive stature. The petition does not include amendment of tariff rates. Which Section of the CMTA mandates such action?",
+    "question": "A foreign-owned ship engine is brought into the Philippines for reconditioning and will be re-exported afterwards. To be conditionally exempt under CMTA Sec. 800, what security is required?",
     "choices": {
-      "A": "Section 1100. Classification Ruling",
-      "B": "Section 1610. General Rules for the Interpretation of the HS",
-      "C": "Section 1609. Promotion of Foreign Trade",
-      "D": "Section 1608. Flexible Clause"
+      "A": "100% of the dutiable value of the engine",
+      "B": "150% of the duties, taxes and other charges",
+      "C": "50% of the duties, taxes and other charges",
+      "D": "100% of the duties, taxes and other charges"
     },
-    "correct": "A",
-    "reason": "The petition involves a dispute over tariff classification, which falls under Section 1100 (Classification Ruling) of the CMTA."
+    "correct": "D",
+    "reason": "CMTA Sec. 800(d) requires security equal to 100% of the duties, taxes and other charges, conditioned on re-exportation or payment."
   },
   "7": {
-    "question": "Pursuant to CMTA Sec. 1605, the Tariff Commission is empowered to do which among the following during an ongoing anti-dumping investigation?",
+    "question": "A security supplier holds the authority required by law to import firearm parts. How is this importation classified under the CMTA?",
     "choices": {
-      "A": "Power to summon, take testimony and swear in witnesses.",
-      "B": "Issue subpoena duces tecum requiring the production of books, papers, or documents relating to the matter under investigation.",
-      "C": "The Commission may also request the views of other government offices or agencies to cooperate fully with the Commission.",
-      "D": "All of the choices"
+      "A": "Free importation",
+      "B": "Prohibited importation",
+      "C": "Restricted importation",
+      "D": "Relief consignment"
     },
-    "correct": "D",
-    "reason": "Section 1605 grants the Tariff Commission full investigatory powers including summoning witnesses, issuing subpoenas, and requesting cooperation from other agencies."
+    "correct": "C",
+    "reason": "CMTA Sec. 119: firearms, weapons of war and their parts are restricted goods, importable only when authorized by law or regulation."
   },
   "8": {
-    "question": "Which among the following is NOT within the powers delegated to the President under CMTA Sec. 1608? (1) To impose an additional duty of 10% ad valorem on all imports. (2) To establish an import quota on sugar. (3) To increase the rate of duty on a commodity to 120% ad valorem. (4) To reduce MFN rates to zero on IT products. (5) To ban the importation of a commodity when necessary. (6) To impose an additional duty of 20% ad valorem on all imports.",
+    "question": "A shipment of gold jewelry arrives bearing a stamp that does not indicate the actual fineness of the metal. How should it be treated?",
     "choices": {
-      "A": "Items (1) and (3)",
-      "B": "Items (3) and (6)",
-      "C": "Items (2) and (5)",
-      "D": "Items (4) and (6)"
+      "A": "As a regulated importation",
+      "B": "As a prohibited importation",
+      "C": "As a free importation",
+      "D": "As a restricted importation"
     },
     "correct": "B",
-    "reason": "Under Sec. 1608(a), the President may increase, reduce or remove duties (increases capped at 100% ad valorem), establish import quotas or ban imports as necessary, and impose an additional duty on all imports not exceeding 10% ad valorem. Items (3) (120%) and (6) (20% additional duty) exceed those limits."
+    "reason": "CMTA Sec. 118(d) prohibits precious-metal goods whose stamp or mark does not indicate their actual fineness."
   },
   "9": {
-    "question": "The Tariff Commission, in accordance with CMTA Section 1606, is authorized to require any manufacturer to file with the Commission a statement, under oath, which one among the following choices?",
+    "question": "The Tariff Commission has just ended public hearings on a proposed rate increase under the flexible clause. Within what period must it submit its findings and recommendations to NEDA (now DEPDev)?",
     "choices": {
-      "A": "Production cost data",
-      "B": "Plant capacity and detailed manufacturing process",
-      "C": "Sources and volume and value of imports",
-      "D": "Its local selling prices of goods manufactured in the Philippines"
+      "A": "Within 15 days",
+      "B": "Within 30 days",
+      "C": "Within 60 days",
+      "D": "Within 45 days"
     },
-    "correct": "D",
-    "reason": "CMTA Section 1606 (Sworn and Verified Statements) authorizes the Commission to require any importer, grower, producer, manufacturer, or seller to file a sworn statement giving the local selling prices of goods manufactured or sold in the Philippines - not production cost data, plant capacity, or import volume/value."
+    "correct": "B",
+    "reason": "CMTA Sec. 1608(b): the Commission submits its findings and recommendations within 30 days after the public hearings end."
   },
   "10": {
-    "question": "The Tariff Commission is an attached agency to which of the following?",
+    "question": "While Congress is not in session and after the required investigation, the President issues an order converting a specific duty into an ad valorem duty within the statutory limit. Is the conversion allowed?",
     "choices": {
-      "A": "The Office of the President",
-      "B": "The Bureau of Customs",
-      "C": "Department of Economy, Planning, and Development",
-      "D": "Department of Finance"
+      "A": "Yes, but only for goods covered by a trade agreement",
+      "B": "No, only Congress may change the form of a duty",
+      "C": "Yes, the power includes modifying the form of duty",
+      "D": "No, the President may change the rate but not its form"
     },
     "correct": "C",
-    "reason": "The Tariff Commission is an attached agency of the Department of Economy, Planning, and Development (DEPDev), formerly the National Economic and Development Authority (NEDA), which was renamed via RA 12145 in April 2025."
+    "reason": "CMTA Sec. 1608(c): the power to increase or decrease rates includes authority to modify the form of duty."
   },
   "11": {
-    "question": "Which of the following government agencies has the mandate to implement the provisions of Section 1608 of the CMTA?",
+    "question": "Which part of the Revised Kyoto Convention binds every Contracting Party and admits no reservations to its standards?",
     "choices": {
-      "A": "Department of Finance",
-      "B": "Bureau of Import Services",
-      "C": "Bureau of Customs",
-      "D": "Tariff Commission"
+      "A": "The General Annex",
+      "B": "The Specific Annexes",
+      "C": "The Implementation Guidelines",
+      "D": "The Recommended Practices"
     },
-    "correct": "C",
-    "reason": "While the Tariff Commission recommends tariff changes, the Bureau of Customs implements and enforces the actual tariff rates and collection of duties."
+    "correct": "A",
+    "reason": "All Contracting Parties are bound by the General Annex, and no reservations may be entered against it. Acceptance of Specific Annexes is optional."
   },
   "12": {
-    "question": "It was brought to the attention of pertinent government authorities that African monkeys from South Africa were found to pose a health problem not only to animals but humans as well. Which among the CMTA Sections below can the President impose banning of entry of these monkeys?",
+    "question": "A Contracting Party to the HS Convention wants to delete a six-digit subheading it never uses and renumber those that follow. Is this allowed?",
     "choices": {
-      "A": "Section 117, Regulated Importation and Exportation",
-      "B": "Section 118, Prohibited Importation and Exportation",
-      "C": "Section 119, Restricted Importation, and Exportation",
-      "D": "Section 1608, Flexible Clause"
+      "A": "Yes, if only its export tariff is affected",
+      "B": "Yes, if there was no trade for five years",
+      "C": "Yes, if it first notifies the WCO Secretariat",
+      "D": "No, it must keep the HS codes unchanged"
     },
     "correct": "D",
-    "reason": "Sec. 1608(a)(2) expressly empowers the President, upon NEDA recommendation, to establish import quotas or ban imports of any commodity as may be necessary. Sec. 118 enumerates goods already prohibited by law and does not itself authorize the President to add new items."
+    "reason": "HS Convention Art. 3 requires Contracting Parties to use the HS headings and subheadings without addition or modification, with their numerical codes and sequence."
   },
   "13": {
-    "question": "Pursuant to CMTA Section 1601, all employees of the Tariff Commission shall be appointed by the Chairperson in accordance with the Civ Service Law, except one of the following:",
+    "question": "When did the Philippines become a Member of the World Trade Organization?",
     "choices": {
-      "A": "Private Secretary to one of the Commissioners",
-      "B": "Tariff Specialists",
-      "C": "Clerks",
-      "D": "Drivers"
+      "A": "15 April 1994",
+      "B": "1 January 1988",
+      "C": "1 January 1995",
+      "D": "27 December 1979"
     },
-    "correct": "A",
-    "reason": "CMTA Sec. 1601: all Commission employees are appointed by the Chairperson in accordance with the Civil Service Law, except the private secretaries to the offices of the Chairperson, Commissioners and Executive Director."
+    "correct": "C",
+    "reason": "The Philippines has been a Member since the WTO began on 1 January 1995. It had joined GATT in 1979."
   },
   "14": {
-    "question": "Which government agency analyze the nature and composition, and the classification of goods according to tariff commodity classification and heading number for customs and other related purposes?",
+    "question": "In what year was UNCTAD established as a permanent intergovernmental body of the United Nations?",
     "choices": {
-      "A": "Tariff Commission",
-      "B": "NEDA",
-      "C": "BOC",
-      "D": "DOF"
+      "A": "1947",
+      "B": "1989",
+      "C": "1967",
+      "D": "1964"
     },
-    "correct": "A",
-    "reason": "The Tariff Commission is responsible for analyzing goods for tariff classification under the Philippine Tariff Nomenclature."
+    "correct": "D",
+    "reason": "UNCTAD was established in 1964. GATT dates to 1947, ASEAN to 1967 and APEC to 1989."
   },
   "15": {
-    "question": "Which one among the following government agencies maintains and updates the Philippine Tariff Nomenclature to the latest HS and AHTN amendments, import duty rates, and domestic tariff legislations?",
+    "question": "Which document, adopted in 2020, succeeded the Bogor Goals as APEC's long-term vision?",
     "choices": {
-      "A": "NEDA",
-      "B": "DTI/BIS",
-      "C": "Bureau of Customs",
-      "D": "Tariff Commission"
+      "A": "APEC Putrajaya Vision 2040",
+      "B": "APEC Busan Roadmap",
+      "C": "Seoul APEC Declaration",
+      "D": "APEC Osaka Action Agenda"
     },
-    "correct": "D",
-    "reason": "The Tariff Commission maintains and updates the Philippine Tariff Nomenclature, including HS and AHTN amendments and duty rates."
+    "correct": "A",
+    "reason": "APEC Leaders adopted the Putrajaya Vision 2040 in 2020 to guide the forum after the Bogor Goals."
   },
   "16": {
-    "question": "Which of the following is NOT appropriate to the function of the Tariff Commission on administration of Philippine tariff schedules and nomenclature?",
+    "question": "A developing country wants to automate customs clearance using the ASYCUDA system. Which organization developed and supports it?",
     "choices": {
-      "A": "Implement the HS and AHTN",
-      "B": "Ensure uniform interpretation",
-      "C": "Published and disseminate tariff information",
-      "D": "Advice on tariff concessions"
+      "A": "WTO",
+      "B": "UNCTAD",
+      "C": "WCO",
+      "D": "ASEAN"
     },
-    "correct": "D",
-    "reason": "Implementing the HS and AHTN, ensuring uniform interpretation, and publishing/disseminating tariff information all form part of administering the tariff schedules and nomenclature (Sec. 1603). Advising on tariff concessions is a separate policy/advisory function (e.g., reviewing trade agreements), not part of administering the schedules."
+    "correct": "B",
+    "reason": "ASYCUDA, the Automated System for Customs Data, is UNCTAD's customs management programme."
   },
   "17": {
-    "question": "Which of the following is appropriate to the function of the Tariff Commission on in petitions for review for trade remedy measures?",
+    "question": "Which organization receives private-sector advice through ABAC and works through non-binding, consensus-based commitments?",
     "choices": {
-      "A": "Conduct formal investigation",
-      "B": "Published rulings for guidance",
-      "C": "Implement the HS and AHTN",
-      "D": "Ensure uniform interpretation"
+      "A": "WCO",
+      "B": "WTO",
+      "C": "APEC",
+      "D": "UNCTAD"
     },
-    "correct": "A",
-    "reason": "In trade remedy cases, the Tariff Commission conducts formal investigations to determine whether to impose measures."
+    "correct": "C",
+    "reason": "The APEC Business Advisory Council (ABAC) advises APEC, whose commitments are voluntary and reached by consensus."
   },
   "18": {
-    "question": "Section 1602 of the CMTA mandates the Tariff Commission to?",
+    "question": "A customs administration is designing an Authorized Economic Operator program. Which instrument is its main international reference?",
     "choices": {
-      "A": "Adjudicate cases on the application of trade remedy measures",
-      "B": "Issue Advance Classification Rulings",
-      "C": "Adopt an official seal",
-      "D": "Administer the Philippine tariff schedules"
+      "A": "Harmonized System Convention",
+      "B": "Agreement on Safeguards",
+      "C": "Import Licensing Agreement",
+      "D": "SAFE Framework of Standards"
     },
-    "correct": "C",
-    "reason": "Section 1602 grants the Tariff Commission the power to adopt an official seal and to promulgate its own rules, among others."
+    "correct": "D",
+    "reason": "The AEO concept comes from the WCO SAFE Framework of Standards to Secure and Facilitate Global Trade."
   },
   "19": {
-    "question": "What does the Philippine Tariff Finder (PTF) provide?",
+    "question": "Country A does not comply with an adopted trade ruling, and Country B wants multilateral authority to suspend concessions against it. Which body can grant this?",
     "choices": {
-      "A": "Rules of Origin for Free Trade Areas",
-      "B": "Reciprocity arrangements under FTAs",
-      "C": "Comparative analysis of tariff rates",
-      "D": "All of the above"
+      "A": "WCO Harmonized System Committee",
+      "B": "WTO Dispute Settlement Body",
+      "C": "APEC Committee on Trade and Investment",
+      "D": "UNCTAD Trade and Development Board"
     },
-    "correct": "D",
-    "reason": "The PTF provides comprehensive tariff information including Rules of Origin, reciprocity arrangements, and comparative analysis of rates."
+    "correct": "B",
+    "reason": "Under the WTO Dispute Settlement Understanding, the Dispute Settlement Body may authorize suspension of concessions when a ruling is not implemented."
   },
   "20": {
-    "question": "It states that, 'Tariff Commission is the principal and independent authority on tariff and trade remedies, and a key adviser on non-tariff measures and international trade issues'",
+    "question": "Which pairing of an organization and its primary role is CORRECT?",
     "choices": {
-      "A": "Tariff Commission's Vision",
-      "B": "Tariff Commission's Mission",
-      "C": "Tariff Commission's Motto",
-      "D": "Tariff Commission's Advice"
+      "A": "WCO: customs standards such as the HS and the RKC",
+      "B": "APEC: deciding binding trade disputes of members",
+      "C": "UNCTAD: collecting duties for developing states",
+      "D": "WTO: maintaining the HS and its Explanatory Notes"
     },
-    "correct": "B",
-    "reason": "Per the Tariff Commission's official Vision and Mission statement, this exact wording ('the principal and independent authority on tariff and trade remedies, and a key adviser on non-tariff measures and international trade issues') is the Commission's Mission. Its Vision is the separate, shorter statement: 'A competitive Philippines through a balanced international trade policy.'"
+    "correct": "A",
+    "reason": "The WCO maintains customs instruments. The WTO handles trade rules and disputes, APEC is non-binding, and UNCTAD supports development."
   },
   "21": {
-    "question": "Except in the imposition of an additional duty on all imports not exceeding 10% ad valorem, what is the effectivity date of an Executive Order signed by the President pursuant to the provisions of CMTA Sec. 1608?",
+    "question": "A country charges a 10% internal tax on local liquor but 30% on like imported liquor that has already paid duty. Which principle is violated?",
     "choices": {
-      "A": "15 days after its publication in 2 newspapers of general circulation",
-      "B": "30 days after promulgation",
-      "C": "Effective immediately after signing by the President",
-      "D": "15 days after its publication in the Official Gazette"
+      "A": "Most-favoured-nation treatment",
+      "B": "Transparency of trade measures",
+      "C": "National treatment",
+      "D": "Special and differential treatment"
     },
-    "correct": "B",
-    "reason": "Under Sec. 1608, EOs modifying tariff rates generally take effect 30 days after promulgation, except for additional duties not exceeding 10% which take effect immediately."
+    "correct": "C",
+    "reason": "GATT Art. III requires imported goods, once in the market, to be treated no less favourably than like domestic goods."
   },
   "22": {
-    "question": "Under which of the following CMTA provisions wherein the President may suspend the tariff preference granted under the ATIGA in a manner conforming to national interest and in the protection of consumers and the domestic industry?",
+    "question": "A WTO Member lowers its duty on coffee for only one other Member, with no free trade agreement, preference scheme or waiver. Which principle does this breach?",
     "choices": {
-      "A": "Section 1609. Promotion of Foreign Trade",
-      "B": "Section 800. Conditionally Tax and/or Duty-Exempt Importation",
-      "C": "Section 900. Basis of Duty Drawback",
-      "D": "Section 1608. Flexible Clause"
+      "A": "Reciprocity",
+      "B": "Binding of tariffs",
+      "C": "Most-favoured-nation treatment",
+      "D": "National treatment"
     },
-    "correct": "A",
-    "reason": "Section 1609 (Promotion of Foreign Trade) allows the President to suspend tariff preferences under trade agreements like ATIGA to protect national interest."
+    "correct": "C",
+    "reason": "GATT Art. I requires an advantage given to one Member's product to be extended immediately and unconditionally to like products of all Members."
   },
   "23": {
-    "question": "The power delegated to the President as provided for in CMTA Sec. 1608 shall only be exercised under which one among the following instances?",
+    "question": "Which GATT provision permits free trade areas and customs unions as an exception to MFN treatment?",
     "choices": {
-      "A": "During Emergency given by Congress to the President",
-      "B": "When Congress says so",
-      "C": "Can be exercised at any period of time",
-      "D": "When Congress is not in session"
+      "A": "Article XX",
+      "B": "Article XXIV",
+      "C": "Article VI",
+      "D": "Article XIX"
     },
-    "correct": "D",
-    "reason": "The President's delegated power under the Flexible Clause can only be exercised when Congress is not in session, as a temporary measure."
+    "correct": "B",
+    "reason": "Art. XXIV covers FTAs and customs unions. Art. VI covers anti-dumping and countervailing, XIX safeguards, and XX general exceptions."
   },
   "24": {
-    "question": "To protect the domestic industry, the President may suspend the tariff concessions granted under the ATIGA. Under which one among the following choices is this power of the President stipulated?",
+    "question": "A Member's bound duty on a product is 40% and its applied MFN rate is 10%. It raises the applied rate to 35%. What is the effect under its tariff binding?",
     "choices": {
-      "A": "CMTA Section 1609. Promotion of Foreign Trade",
-      "B": "CMTA 1608. Flexible Clause",
-      "C": "CMTA Section 117. Regulated Importation",
-      "D": "CMTA Section 119. Restricted Importation"
+      "A": "It is a breach, as applied rates cannot rise",
+      "B": "It is a breach unless all Members consent",
+      "C": "It is consistent, being within the bound rate",
+      "D": "It is valid only after a safeguard inquiry"
     },
-    "correct": "A",
-    "reason": "Suspension of tariff concessions under ATIGA is specifically provided under Section 1609 (Promotion of Foreign Trade)."
+    "correct": "C",
+    "reason": "GATT Art. II caps duties at the bound rate. The applied rate may move up to that ceiling."
   },
   "25": {
-    "question": "The following Flexible Clause Power of the President will take effect 30 days after promulgation. Except?",
+    "question": "Subject to exceptions, which type of measure does GATT Article XI generally prohibit?",
     "choices": {
-      "A": "Imposition of additional duty not exceeding 10% ad valorem",
-      "B": "Reduce tariff rates",
-      "C": "Increase tariff rate but not higher than 100% ad valorem",
-      "D": "Ban importation of any commodity"
+      "A": "Quantitative restrictions such as quotas and bans",
+      "B": "Ordinary customs duties within the bound rate",
+      "C": "Anti-dumping duties imposed after investigation",
+      "D": "Internal taxes applied equally to all goods"
     },
     "correct": "A",
-    "reason": "Imposition of additional duty not exceeding 10% ad valorem takes effect immediately, unlike other modifications which take effect after 30 days."
+    "reason": "GATT Art. XI provides for the general elimination of quantitative restrictions."
   },
   "26": {
-    "question": "The Tariff Commission is mandated to serve as key adviser on tariff and related matters to what branches of government?",
+    "question": "A Member sets a maximum pesticide residue level for imported mangoes to protect consumers. Which WTO agreement mainly governs this measure?",
     "choices": {
-      "A": "Judicial and Executive Branch",
-      "B": "Legislative and Judicial Branch",
-      "C": "Executive and Legislative Branch",
-      "D": "All Branches of the Government"
+      "A": "Agreement on Trade-Related Investment Measures",
+      "B": "Agreement on Technical Barriers to Trade",
+      "C": "Agreement on Sanitary and Phytosanitary Measures",
+      "D": "Agreement on Import Licensing Procedures"
     },
     "correct": "C",
-    "reason": "The Tariff Commission advises the Executive and Legislative branches on tariff and trade matters."
+    "reason": "Food safety, animal health and plant health measures fall under the SPS Agreement."
   },
   "27": {
-    "question": "The annual report of the Tariff Commission is submitted in which of the following dates?",
+    "question": "A Member requires imported television sets to carry an energy-efficiency label. Which WTO agreement mainly governs this requirement?",
     "choices": {
-      "A": "On or before March 31",
-      "B": "Every first Monday of December each year",
-      "C": "Every first Monday of March each year",
-      "D": "On or before December 31"
+      "A": "Agreement on Preshipment Inspection",
+      "B": "Agreement on Subsidies and Countervailing Measures",
+      "C": "Agreement on Technical Barriers to Trade",
+      "D": "Agreement on Sanitary and Phytosanitary Measures"
     },
-    "correct": "B",
-    "reason": "Under CMTA Section 1604, the Tariff Commission submits its annual report to the President and Congress on the first Monday of December each year."
+    "correct": "C",
+    "reason": "Technical regulations and labelling not related to food safety or animal and plant health fall under the TBT Agreement."
   },
   "28": {
-    "question": "Which of the following is NOT a function of the Tariff Commission?",
+    "question": "Under the WTO Trade Facilitation Agreement, what are a developing country's Category B commitments?",
     "choices": {
-      "A": "Adjudicate cases on trade remedy cases",
-      "B": "Administer the Philippine tariff schedules and nomenclatures",
-      "C": "Conduct public consultations and public hearings pursuant to its functions",
-      "D": "Implement the dumping, countervailing and safeguard duties"
+      "A": "Those permanently excluded by the Member",
+      "B": "Those needing both more time and capacity aid",
+      "C": "Those implemented after a transition period",
+      "D": "Those implemented upon entry into force"
     },
-    "correct": "D",
-    "reason": "Implementation of trade remedy duties is the function of the Bureau of Customs; the Tariff Commission only investigates and recommends."
+    "correct": "C",
+    "reason": "Category A applies on entry into force, B after a transition period, and C after a transition period with capacity-building support."
   },
   "29": {
-    "question": "How can the power delegated to the President under CMTA Sec. 1608 be withdrawn or terminated?",
+    "question": "The EU's new GSP Regulation applies from 1 January 2027. What does it mean for the Philippines as an existing GSP+ beneficiary?",
     "choices": {
-      "A": "Through the issuance of amending Republic Act by Congress",
-      "B": "By Congress through a joint resolution",
-      "C": "Through a NEDA Board Resolution",
-      "D": "The delegated power cannot be withdrawn nor terminated"
+      "A": "GSP+ continues in transition, but it must reapply",
+      "B": "It moves automatically to Everything But Arms",
+      "C": "GSP+ continues until 2036 with no new application",
+      "D": "GSP+ ended in 2026 with no transition at all"
     },
-    "correct": "B",
-    "reason": "Congress can withdraw the delegated power through a joint resolution."
+    "correct": "A",
+    "reason": "Regulation (EU) 2026/1395 gives existing GSP+ beneficiaries a transition until 31 December 2028, during which they must reapply to stay in GSP+."
   },
   "30": {
-    "question": "Which of the following is NOT a qualification of the Chief Officials of the Tariff Commission?",
+    "question": "APEC intends its trade liberalization to benefit non-members as well as members, without forming a preferential bloc. What is this approach called?",
     "choices": {
-      "A": "Natural-born Citizens of the Philippines",
-      "B": "Good moral character and proven integrity",
-      "C": "Possess the necessary requisites for developing expert knowledge of tariff and related matters",
-      "D": "None of the above"
+      "A": "Differential treatment",
+      "B": "Preferential bilateralism",
+      "C": "Open regionalism",
+      "D": "Closed regionalism"
     },
-    "correct": "D",
-    "reason": "All the listed qualifications are required for Chief Officials of the Tariff Commission."
+    "correct": "C",
+    "reason": "APEC follows open regionalism: voluntary, concerted liberalization that is not reserved to members by a preferential treaty."
   },
   "31": {
-    "question": "What is CMTA Section 1606?",
+    "question": "Under ATIGA, by what year were the ASEAN-6 to eliminate import duties, apart from listed exceptions?",
     "choices": {
-      "A": "Sworn and Verified Statements",
-      "B": "Implementing Rules and Regulations",
-      "C": "Reports of the Commission",
-      "D": "Functions of the Commission"
+      "A": "2010",
+      "B": "2015",
+      "C": "2018",
+      "D": "2008"
     },
     "correct": "A",
-    "reason": "Section 1606 of the CMTA pertains to the authority of the Commission to require sworn and verified statements."
+    "reason": "ATIGA set 2010 for the ASEAN-6, and 2015 with flexibility to 2018 for Cambodia, Lao PDR, Myanmar and Viet Nam."
   },
   "32": {
-    "question": "Under CMTA Section 1609, the President shall (1) enter into trade agreements with foreign governments, and (2) Modify import duties, changes in classification and other import restrictions as are required or appropriate to carry out and promote foreign trade with other countries. Which of the following is NOT a purpose?",
+    "question": "A Member State gives a non-ASEAN country a lower tariff than it gives its ASEAN partners. What right does ATIGA give the other Member States?",
     "choices": {
-      "A": "To overcome domestic unemployment.",
-      "B": "To increase the purchasing power of the Philippine peso.",
-      "C": "To establish and maintain better relations between the Philippines and other countries.",
-      "D": "None of the above"
+      "A": "To require withdrawal of the other agreement",
+      "B": "To suspend all their ATIGA concessions to it",
+      "C": "To receive the lower rate automatically",
+      "D": "To request talks for no less favourable treatment"
     },
     "correct": "D",
-    "reason": "All listed purposes are among the objectives of Section 1609; therefore, none is not a purpose."
+    "reason": "Under the ATIGA MFN provision (Art. 5), other Member States may request negotiations to obtain treatment no less favourable."
   },
   "33": {
-    "question": "When is the Tariff Commission's Foundation Day celebrated?",
+    "question": "A Member State sets an import quota on originating ASEAN steel without relying on any exception, safeguard or trade remedy. How does ATIGA treat the quota?",
     "choices": {
-      "A": "Every first Monday of December",
-      "B": "At the close of each calendar year",
-      "C": "Every 17th day of August",
-      "D": "March 31"
+      "A": "It is allowed if the ATIGA duty is zero",
+      "B": "It is allowed, as ATIGA covers only duties",
+      "C": "It is allowed for one year without notice",
+      "D": "It is inconsistent with ATIGA"
     },
-    "correct": "C",
-    "reason": "The Tariff Commission's Foundation Day is celebrated every 17th of August."
+    "correct": "D",
+    "reason": "ATIGA bars quantitative restrictions on goods of other Member States, except as allowed under WTO rules or ATIGA itself."
   },
   "34": {
-    "question": "Choose the INCORRECT statement (s). Statement I. The officials of the Tariff Commission shall consist of a Commissioner and two (2) Chairpersons to be appointed by the President of the Philippines. Statement II. All employees of the Commission shall be appointed by the Chairperson and Commissioners in accordance with the Civil Service Law.",
+    "question": "May an ASEAN Member State that belongs to the WTO apply a WTO safeguard measure to goods from another ASEAN Member?",
     "choices": {
-      "A": "Statement I only",
-      "B": "Statement II only",
-      "C": "None",
-      "D": "Both"
+      "A": "No, ATIGA removes all safeguard rights",
+      "B": "Yes, but only on rice and sugar under the MAV",
+      "C": "Yes, its GATT Article XIX rights are preserved",
+      "D": "No, only anti-dumping duties may be used"
     },
-    "correct": "D",
-    "reason": "Statement I is wrong: it should be a Chairperson and two Commissioners. Statement II is wrong: employees are appointed solely by the Chairperson, not by the Commissioners."
+    "correct": "C",
+    "reason": "ATIGA keeps each WTO Member State's rights and obligations under GATT Art. XIX and the Agreement on Safeguards."
   },
   "35": {
-    "question": "Choose the CORRECT statement (s). Statement I. The Tariff Commission developed and maintains the PHILIPPINE TARIFF FINDER (PTF). Statement II. It is an application intended to help users search for Philippine tariff rates including the tariff reciprocity arrangements under the AIFTA and AHKFTA Agreements as well as the applicable Rules of Origin.",
+    "question": "Which instrument, signed by ASEAN members in 2025, upgrades and modernizes ATIGA?",
     "choices": {
-      "A": "Statement I only",
-      "B": "Statement II only",
-      "C": "None",
-      "D": "Both"
+      "A": "ASEAN Framework Agreement on Services",
+      "B": "Protocol on Enhanced Dispute Settlement",
+      "C": "Agreement on the CEPT Scheme for AFTA",
+      "D": "Second Protocol to Amend ATIGA"
     },
     "correct": "D",
-    "reason": "Both statements are correct: the TC developed the PTF, which provides tariff rates, reciprocity arrangements, and Rules of Origin."
+    "reason": "The Second Protocol to Amend ATIGA updates matters such as rules of origin and trade facilitation. It was not yet formally in force at end-2026."
   },
   "36": {
-    "question": "Choose the CORRECT statement (s). Statement 1. The Tariff Commission may order the taking of sworn statements. Statement II. The Tariff Commission is unauthorized to compel any importer, grower, producer, manufacturer or seller to submit sworn statements, under oath, giving the selling prices in the Philippines of goods imported, grown, produced, fabricated manufactured by such person.",
+    "question": "Originating goods from Thailand arrive directly with a valid Form D, but their tariff line is excluded from the Philippines' ATIGA concessions. Which duty rate applies?",
     "choices": {
-      "A": "Statement I only",
-      "B": "Statement II only",
-      "C": "None",
-      "D": "Both"
+      "A": "Half of the MFN rate",
+      "B": "The MFN rate of duty",
+      "C": "The lowest ASEAN+1 rate",
+      "D": "The ATIGA zero rate"
     },
-    "correct": "A",
-    "reason": "Statement I is correct; Statement II is incorrect because the Commission is authorized to compel submission of such sworn statements."
+    "correct": "B",
+    "reason": "Preference requires a concession on the product as well as origin, direct consignment and proof of origin. Without a concession, the MFN rate applies."
   },
   "37": {
-    "question": "Choose the INCORRECT Statement (s). Statement I. The TC can request the views, recommendations, and assistance of any government office, agency, or instrumentality who shall be expected to refuse the Commission. Statement II. The Tariff Commission shall be denied access to any document pertinent to the subject matter under investigation, in the possession of any person or entity engaged in the production, importation, or distribution of goods under investigation.",
+    "question": "A Korean product has a Philippine MFN rate of 3% and an AKFTA rate of 5%, and no other agreement gives a lower rate. What may the importer do?",
     "choices": {
-      "A": "Statement I only",
-      "B": "Statement II only",
-      "C": "None",
-      "D": "Both"
+      "A": "Pay 5%, as the FTA displaces MFN",
+      "B": "Pay 8%, adding the two rates",
+      "C": "Declare it at the 3% MFN rate",
+      "D": "Pay 4%, averaging the two rates"
     },
-    "correct": "D",
-    "reason": "Both statements are incorrect: agencies are expected to cooperate, not refuse, and the Commission has access to relevant documents."
+    "correct": "C",
+    "reason": "Claiming preference is optional, so the importer may simply pay the lower MFN rate."
   },
   "38": {
-    "question": "Which government agency is responsible for transposing the Philippine tariff commitments as embodied under Schedule LXXV of the WTO?",
+    "question": "An importer of auto parts from Japan finds different preferential rates under PJEPA, AJCEP and RCEP. Which approach is correct?",
     "choices": {
-      "A": "Bureau of International Trade Relations",
-      "B": "Dept. of Foreign Affairs",
-      "C": "Bureau of Customs",
-      "D": "Tariff Commission"
+      "A": "Pick one agreement and meet its own origin rules",
+      "B": "Average the rates of the three agreements",
+      "C": "Take the lowest rate using any of their proofs",
+      "D": "Use PJEPA only, as bilateral pacts override"
     },
-    "correct": "D",
-    "reason": "The Tariff Commission is responsible for transposing Philippine tariff commitments under the WTO Schedule LXXV into the national tariff schedule."
+    "correct": "A",
+    "reason": "The importer may choose the most favourable agreement, but must meet that agreement's origin rules and submit its proof of origin."
   },
   "39": {
-    "question": "Choose the CORRECT Statement (s). Statement 1. TC make formal judgement or decision on cases on the application of trade remedies against imports. Statement II. TC administer the Philippine Tariff Schedules and Nomenclatures.",
+    "question": "Chinese goods covered by Form E are sent to Hong Kong, sold to a local trader there, and later shipped to Manila. Why may ACFTA preference be denied?",
     "choices": {
-      "A": "Statement I only",
-      "B": "Statement II only",
-      "C": "None",
-      "D": "Both"
+      "A": "ACFTA grants preference only to goods shipped by air",
+      "B": "They entered commerce there, breaking direct consignment",
+      "C": "Hong Kong invoices are barred under all ASEAN agreements",
+      "D": "Form E cannot be used for goods passing through any port"
     },
-    "correct": "D",
-    "reason": "Both statements are correct: the TC adjudicates trade remedy cases and administers the Philippine Tariff Schedules and Nomenclatures."
+    "correct": "B",
+    "reason": "Transit through a non-Party is allowed only if the goods do not enter trade or consumption there."
   },
   "40": {
-    "question": "Choose the CORRECT statement (s). Statement I. TC issues advance rulings on tariff classification and rulings on disputes over tariff classification. Statement II. TC Analyze the nature, composition, and classification of goods for customs and other related purposes.",
+    "question": "German-made machinery is imported into Thailand and then shipped unchanged to the Philippines. May the Philippine importer claim the ATIGA rate?",
     "choices": {
-      "A": "Statement I only",
-      "B": "Statement II only",
-      "C": "None",
-      "D": "Both"
+      "A": "Yes, as they were shipped from an ASEAN port",
+      "B": "No, the goods are not ASEAN-originating",
+      "C": "Yes, if the Thai seller issues the invoice",
+      "D": "Yes, if they stayed in Thailand for 30 days"
     },
-    "correct": "D",
-    "reason": "Both statements are correct: under Secs. 1100 and 1603 the TC issues advance rulings on tariff classification and rules on classification disputes, and it analyzes the nature, composition and classification of goods."
+    "correct": "B",
+    "reason": "ATIGA preference depends on originating status, not on the port of shipment."
   },
   "41": {
-    "question": "CMTA Sec. 1603 (c) mandates the Tariff Commission to administer the Philippine tariff schedules and tariff nomenclature. Which among the following were amendments administered by the Commission but are not included under the TAP-AHTN?",
+    "question": "Under RCEP, how long does a proof of origin remain valid?",
     "choices": {
-      "A": "AHTN Amendments",
-      "B": "AKFTA rate modification",
-      "C": "MFN rate modification",
-      "D": "HS Amendments"
+      "A": "Two years from its issuance or completion",
+      "B": "Six months from the date of shipment",
+      "C": "Four months from the date of importation",
+      "D": "One year from its issuance or completion"
     },
-    "correct": "B",
-    "reason": "TAP-AHTN includes AHTN, MFN, and HS amendments; AKFTA rate modifications are separate bilateral trade agreement adjustments not part of the general TAP-AHTN."
+    "correct": "D",
+    "reason": "RCEP Art. 3.16: a proof of origin remains valid for one year from the date it is issued or completed."
   },
   "42": {
-    "question": "When a declared classification of goods, not subject of a pending advance ruling under the provisions of CMTA Sec. 1100, is in dispute, where would a concerned party refer the dispute for settlement?",
+    "question": "What is the proof of origin under the PH-EFTA FTA?",
     "choices": {
-      "A": "The Tariff Commission",
-      "B": "The Department of Finance",
-      "C": "The Court of Tax Appeals",
-      "D": "The Bureau of Customs"
+      "A": "A Form A issued by a chamber of commerce",
+      "B": "An origin declaration made by the exporter",
+      "C": "A certificate issued by the EFTA Secretariat",
+      "D": "A Form D issued by the Bureau of Customs"
     },
-    "correct": "A",
-    "reason": "Classification disputes are referred to the Tariff Commission for settlement."
+    "correct": "B",
+    "reason": "PH-EFTA relies on self-certification: the exporter makes out an origin declaration on a commercial document."
   },
   "43": {
-    "question": "What is the ISO currency code for South Korea as used in international trade?",
+    "question": "Under ATIGA, a Certificate of Origin is waived for a consignment whose FOB value does not exceed which amount?",
     "choices": {
-      "A": "KRW",
-      "B": "KPW",
-      "C": "SKW",
-      "D": "SKD"
+      "A": "US$200",
+      "B": "US$600",
+      "C": "US$500",
+      "D": "US$1,000"
     },
     "correct": "A",
-    "reason": "KRW is the ISO 4217 currency code for the South Korean Won."
+    "reason": "The ATIGA Operational Certification Procedures waive the CO for consignments not exceeding US$200 FOB."
   },
   "44": {
-    "question": "What is the ISO country code for Lao PDR as used in international trade?",
+    "question": "Through an honest error, an ATIGA Form D was not issued at the time of shipment. What is the latest it may be issued retroactively?",
     "choices": {
-      "A": "LP",
-      "B": "LA",
-      "C": "PD",
-      "D": "LO"
+      "A": "One year from the date of shipment",
+      "B": "Three months from the date of shipment",
+      "C": "Six months from the date of shipment",
+      "D": "Two years from the date of shipment"
     },
-    "correct": "B",
-    "reason": "LA is the ISO 3166 country code for Lao PDR."
+    "correct": "A",
+    "reason": "The ATIGA OCP allows retroactive issuance up to one year from shipment, marked 'Issued Retroactively'."
   },
   "45": {
-    "question": "Regarding the Tariff Reform Program (TRP) updates to the Philippine tariff system to align with trade trends and new technologies, what specific import duty category is reviewed or modified?",
+    "question": "When did the Philippines-Korea FTA enter into force?",
     "choices": {
-      "A": "ATIGA duty rate",
-      "B": "MFN duty rate",
-      "C": "Rates under non-ATIGA Preferential Trade Agreements",
-      "D": "Special law duty rates such as the Jewelry Industry Development Act of 1998"
+      "A": "7 September 2023",
+      "B": "1 January 2025",
+      "C": "31 December 2024",
+      "D": "2 June 2023"
     },
-    "correct": "B",
-    "reason": "The Tariff Reform Program primarily reviews and modifies the MFN (Most Favoured Nation) duty rates to align with trade trends and technologies."
+    "correct": "C",
+    "reason": "It was signed on 7 September 2023 and entered into force on 31 December 2024. RCEP took effect for the Philippines on 2 June 2023."
   },
   "46": {
-    "question": "What is the primary differentiator between the two primary categories of Incoterms rules?",
+    "question": "A good has an FOB value of US$10,000 and non-originating materials worth US$6,500. Using the build-down formula, what is its RVC, and does it meet the ATIGA 40% threshold?",
     "choices": {
-      "A": "Inclusion versus exclusion of insurance requirements",
-      "B": "Mandates for export clearance versus import clearance",
-      "C": "Sea/inland waterway transport versus any mode of transport",
-      "D": "Bulk commodities versus packaged goods"
+      "A": "40%, so it just meets the threshold",
+      "B": "35%, so it does not meet the threshold",
+      "C": "65%, so it does meet the threshold",
+      "D": "53.8%, so it does meet the threshold"
     },
-    "correct": "C",
-    "reason": "Incoterms 2020 rules are primarily differentiated by transport mode: sea/inland waterway transport (FAS, FOB, CFR, CIF) versus any mode of transport (EXW, FCA, CPT, CIP, DAP, DPU, DDP)."
+    "correct": "B",
+    "reason": "(10,000 - 6,500) / 10,000 x 100 = 35%, which is below 40%. It could still qualify under an applicable tariff shift or product-specific rule."
   },
   "47": {
-    "question": "Which administrative body oversees the Minimum Access Volume (MAV) for agricultural goods, chaired by the Secretary of Agriculture?",
+    "question": "A good has originating material cost of US$2,000, direct labor US$1,000, direct overhead US$700, other costs US$100, profit US$400 and an FOB value of US$8,000. What is its RVC by the direct method?",
     "choices": {
-      "A": "MAV Council",
-      "B": "MAV Board",
-      "C": "MAV Management Committee",
-      "D": "MAV Secretariat"
+      "A": "37.5%",
+      "B": "47.5%",
+      "C": "52.5%",
+      "D": "25.0%"
     },
     "correct": "C",
-    "reason": "The MAV is managed by the MAV Management Committee (MMC), a Cabinet-level committee chaired by the Secretary of Agriculture (DA AO No. 9, s. 1996, implementing RA 8178). The MAV Advisory Council only advises it."
+    "reason": "Direct RVC = (2,000 + 1,000 + 700 + 100 + 400) / 8,000 x 100 = 52.5%."
   },
   "48": {
-    "question": "Under Section 1102 of the CMTA, importers and exporters can seek an Advance Ruling on Origin to verify if goods qualify for preferential tariff treatment. Which agency holds legal authority to issue this?",
+    "question": "A good must undergo a change in tariff heading. Non-originating materials that did not make the change are worth US$900, and the good's FOB value is US$10,000. What is the result under ATIGA?",
     "choices": {
-      "A": "Tariff Commission",
-      "B": "Department of Finance",
-      "C": "Bureau of Export Trade Promotion",
-      "D": "Bureau of Customs"
+      "A": "It fails, as the de minimis cap is 7%",
+      "B": "It may qualify, as 9% is within de minimis",
+      "C": "It qualifies only with 40% RVC as well",
+      "D": "It fails, as every material must shift"
     },
-    "correct": "D",
-    "reason": "Under CMTA Section 1102, the Bureau of Customs is the agency authorized to issue Advance Rulings on Origin."
+    "correct": "B",
+    "reason": "ATIGA de minimis: the good still qualifies if the materials that did not shift are not more than 10% of its FOB value."
   },
   "49": {
-    "question": "Following the ratification of the Free Trade Agreement between the Philippines and EFTA (PH-EFTA) deposited with the DFA on March 22, 2018, which entity serves as the Agreement's Depositary?",
+    "question": "A Philippine exporter uses an Indonesian component that qualifies under ATIGA with a 45% RVC. For cumulation, how is the component treated in the finished good?",
     "choices": {
-      "A": "World Trade Organization",
-      "B": "Government of Norway",
-      "C": "Government of the Philippines",
-      "D": "Swiss Confederation"
+      "A": "As 100% originating material",
+      "B": "As 45% originating material",
+      "C": "As 40% originating material",
+      "D": "As non-originating material"
     },
-    "correct": "B",
-    "reason": "The Government of Norway serves as the Depositary for the PH-EFTA Free Trade Agreement, per the Agreement's final provisions."
+    "correct": "A",
+    "reason": "A material that meets the origin requirement counts as originating in full. Proportional counting applies only to RVC of 20% to less than 40%."
   },
   "50": {
-    "question": "Under CMTA Section 1606, what sworn statement is the Tariff Commission authorized to require from manufacturers?",
+    "question": "A Malaysian material worth US$1,000 has an ASEAN content of only 30%. Under ATIGA partial cumulation, how much of it counts as ASEAN value in the finished good?",
     "choices": {
-      "A": "Production cost data",
-      "B": "Plant capacity and detailed manufacturing procedures",
-      "C": "Sources, volumes, and values of imports",
-      "D": "Local selling prices of goods manufactured within the Philippines"
+      "A": "US$1,000",
+      "B": "US$400",
+      "C": "US$300",
+      "D": "Nothing"
     },
-    "correct": "D",
-    "reason": "CMTA Section 1606 authorizes the Commission to require sworn statements on local selling prices of goods manufactured or sold in the Philippines - not production cost data."
+    "correct": "C",
+    "reason": "For content of at least 20% but below 40%, cumulation is in proportion to actual content: 30% of US$1,000."
   },
   "51": {
-    "question": "Since the Philippines and Thailand are HS Convention members, up to what subheading level do they share identical product classification?",
+    "question": "Vietnamese goods pass through Hong Kong for transport reasons, stay under customs control, and are only unloaded and reloaded. Is ATIGA preference still possible?",
     "choices": {
-      "A": "6-digit Subheading level only",
-      "B": "11-digit Subheading level only",
-      "C": "4-digit Heading level only",
-      "D": "8-digit Subheading level only"
+      "A": "Only if Hong Kong issues a new Form D",
+      "B": "Only at the AHKFTA rate, not ATIGA",
+      "C": "Yes, direct consignment is still met",
+      "D": "No, any non-member transit disqualifies"
     },
-    "correct": "A",
-    "reason": "HS Convention members share identical product classification up to the 6-digit Subheading level only."
+    "correct": "C",
+    "reason": "Transit through a non-Member is allowed if justified, with no entry into commerce and no operation beyond handling needed to move or preserve the goods."
   },
   "52": {
-    "question": "Which document was signed at the 21st AFTA Council Meeting on August 23, 2007, permitting an ASEAN Member State to request a waiver from CEPT Agreement obligations concerning rice and sugar under exceptional circumstances?",
+    "question": "Goods wholly made in a non-ASEAN country are only repacked and labelled in Thailand. Do they acquire ATIGA origin?",
     "choices": {
-      "A": "Protocol to Provide Special Consideration for Rice and Sugar",
-      "B": "Agreement on Rice and Sugar",
-      "C": "Agreement on Agriculture",
-      "D": "Protocol on the Derogation of Obligation for Rice and Sugar"
+      "A": "Yes, once Thailand issues Form D",
+      "B": "Yes, packing adds regional value",
+      "C": "Yes, relabelling transforms them",
+      "D": "No, these are minimal operations"
     },
-    "correct": "A",
-    "reason": "The Protocol to Provide Special Consideration for Rice and Sugar was signed at the 21st AFTA Council Meeting on August 23, 2007."
+    "correct": "D",
+    "reason": "Simple packing, labelling and similar minimal operations do not confer originating status."
   },
   "53": {
-    "question": "Within the WTO, which body holds the highest decision-making authority to steer activities, provide political guidance, and set future agendas?",
+    "question": "An Indonesian shipment covered by Form D is held at a Singapore hub, then split and sent on to the Philippines. What may Singapore issue for the onward shipments?",
     "choices": {
-      "A": "Ministerial Conference",
-      "B": "Summit",
-      "C": "General Council",
-      "D": "Quadrennial Conference"
+      "A": "A non-preferential certificate only",
+      "B": "A certified true copy for each portion",
+      "C": "A new Form D showing Singapore origin",
+      "D": "A back-to-back proof of origin"
     },
-    "correct": "A",
-    "reason": "The WTO Ministerial Conference is the highest decision-making body, meeting at least every two years."
+    "correct": "D",
+    "reason": "An intermediate Member State may issue a back-to-back proof of origin based on the original, subject to the OCP conditions."
   },
   "54": {
-    "question": "Regarding ASEAN membership criteria, which of the following is NOT a valid requirement?",
+    "question": "Which of these goods is NOT wholly obtained in the Philippines?",
     "choices": {
-      "A": "Geographic location of the applicant must be in East Asia",
-      "B": "Recognition by all ASEAN Member States",
-      "C": "Capability and willingness to fulfill membership obligations",
-      "D": "Agreement to abide by the Charter"
+      "A": "Tuna canned locally from a foreign vessel's high-seas catch",
+      "B": "Nickel ore extracted from an open-pit mine in Surigao del Norte",
+      "C": "Hogs born and raised on a commercial farm in Bulacan province",
+      "D": "Mangoes harvested from a family-owned orchard in Guimaras"
     },
     "correct": "A",
-    "reason": "ASEAN membership requires geographic location in Southeast Asia, not East Asia."
+    "reason": "Plants harvested, minerals extracted and animals born and raised in the country are wholly obtained. A non-ASEAN vessel's high-seas catch is not originating."
   },
   "55": {
-    "question": "Under the HS Code framework, plastic hair brushes are categorized under which Chapter?",
+    "question": "Non-originating materials of heading 72.08 are made into a product of heading 73.08. Which change in tariff classification rules are satisfied?",
     "choices": {
-      "A": "Chapter 39 (Plastics and articles thereof)",
-      "B": "Chapter 96 (Miscellaneous manufactured articles)",
-      "C": "Chapter 97 (Works of art, collectors' pieces, and antiques)",
-      "D": "Chapter 65 (Headgear and parts thereof)"
+      "A": "CTSH only",
+      "B": "CTH only",
+      "C": "CTH and CTSH only",
+      "D": "CC, CTH and CTSH"
     },
-    "correct": "B",
-    "reason": "Under the HS, hairbrushes and combs are classified under Chapter 96 (Miscellaneous manufactured articles), specifically Heading 9603, regardless of their material of construction. Chapter 39 covers plastics as raw materials, not finished brushes."
+    "correct": "D",
+    "reason": "Moving from Chapter 72 to Chapter 73 is a change of chapter, which also changes the heading and subheading."
   },
   "56": {
-    "question": "Which WTO trade agreement, effective February 22, 2017, focuses on accelerating movement, release, and clearance of goods in transit?",
+    "question": "How does the CMTA define transaction value under Method One?",
     "choices": {
-      "A": "Revised Kyoto Convention",
-      "B": "Trade Facilitation Agreement",
-      "C": "Agreement on Agriculture",
-      "D": "Information Technology Agreement"
+      "A": "Resale price of identical goods in the Philippines to unrelated buyers, as adjusted",
+      "B": "Price paid or payable for goods sold for export to the Philippines, as adjusted",
+      "C": "Cost of production in the exporting country plus profit and general expenses",
+      "D": "Domestic market price of the goods in the exporting country, as adjusted"
     },
     "correct": "B",
-    "reason": "The WTO Trade Facilitation Agreement entered into force on February 22, 2017, aimed at expediting the movement, release, and clearance of goods in transit."
+    "reason": "CMTA Sec. 701: the price actually paid or payable when sold for export to the Philippines, adjusted as that section provides."
   },
   "57": {
-    "question": "Under the ASEAN Industrial Cooperation (AICO) Scheme, what certificate is issued by the ASEAN Secretariat within 45 days of approval to allow companies to claim preferential tariffs and non-tariff incentives?",
+    "question": "An invoice is in US dollars. Whose published exchange rate is used to convert the value into pesos for assessing import duty?",
     "choices": {
-      "A": "Certificate of Origin",
-      "B": "AICO Form",
-      "C": "Certificate of Eligibility",
-      "D": "AICO Certificate"
+      "A": "Bankers Association of the Philippines",
+      "B": "Department of Finance",
+      "C": "Bureau of Internal Revenue",
+      "D": "Bangko Sentral ng Pilipinas"
     },
-    "correct": "C",
-    "reason": "Under the AICO Scheme, the ASEAN Secretariat issues a 'Certificate of Eligibility' (COE); preferential tariff rates take effect within 45 days from the date of its issuance, per the Basic Agreement on the AICO Scheme and implementing Executive Orders."
+    "correct": "D",
+    "reason": "CMTA Sec. 708: foreign values are converted at the current rate published by the Bangko Sentral ng Pilipinas."
   },
   "58": {
-    "question": "When the President applies an additional 10% ad valorem duty on all imports under the Flexible Clause to stabilize foreign exchange, which procedural rule applies?",
+    "question": "Which of these, by itself, makes a buyer and a seller related persons under CMTA Sec. 701?",
     "choices": {
-      "A": "The Tariff Commission must conduct public hearings beforehand.",
-      "B": "The additional duty takes effect 30 days post-promulgation.",
-      "C": "The President may impose it without prior investigation, taking effect at their discretion.",
-      "D": "The President must secure congressional approval via joint resolution."
+      "A": "They belong to the same industry and trade association",
+      "B": "One person holds 5% or more of both firms' voting stock",
+      "C": "They have traded with each other for more than five years",
+      "D": "The buyer is the seller's largest customer in all of Asia"
     },
-    "correct": "C",
-    "reason": "Under the Flexible Clause, an additional duty not exceeding 10% may be imposed without prior investigation and takes effect immediately at the President's discretion."
+    "correct": "B",
+    "reason": "Sec. 701 treats them as related if any person owns, controls or holds 5% or more of the voting stock of both, among other listed cases."
   },
   "59": {
-    "question": "What category of cases does the Tariff Commission independently adjudicate?",
+    "question": "Goods are sold FOB at US$20,000. The buyer separately pays a selling commission of US$600, a buying commission of US$400, packing of US$300, freight to Manila of US$1,500 and insurance of US$100. What is the dutiable value?",
     "choices": {
-      "A": "Tariff modification cases",
-      "B": "Trade remedy cases",
-      "C": "Advance rulings on classification",
-      "D": "All of the above"
+      "A": "US$21,600",
+      "B": "US$22,900",
+      "C": "US$20,900",
+      "D": "US$22,500"
     },
-    "correct": "B",
-    "reason": "The Tariff Commission independently adjudicates trade remedy cases (anti-dumping, countervailing, and safeguard measures)."
+    "correct": "D",
+    "reason": "Selling commission, packing, freight and insurance are added, but buying commission is not: 20,000 + 600 + 300 + 1,500 + 100 = 22,500."
   },
   "60": {
-    "question": "Under the ASEAN Trade in Goods Agreement (ATIGA), which category of products was exempted by the Philippines from tariff cuts or elimination?",
+    "question": "A Manila buyer supplies a mould free of charge to its foreign manufacturer to produce the imported goods. Its value is not in the invoice price. How is it treated?",
     "choices": {
-      "A": "Goods under Chapter 93 except Heading 93.07",
-      "B": "None, all goods are included under ATIGA",
-      "C": "Radioactive waste materials under Chapter 28",
-      "D": "All types of waste and scrap"
+      "A": "It is valued only as a separate importation",
+      "B": "Its apportioned value is added to the price",
+      "C": "It is ignored as no money passes to the seller",
+      "D": "It is deducted from the price as a discount"
     },
-    "correct": "A",
-    "reason": "The Philippines excluded arms and ammunition under Chapter 93 (except Heading 93.07) from tariff cuts/elimination under ATIGA (General Exceptions)."
+    "correct": "B",
+    "reason": "Tools, dies and moulds supplied by the buyer free or at reduced cost are assists, added as appropriately apportioned (Sec. 701)."
   },
   "61": {
-    "question": "For trade between China and Australia, which Preferential Trade Agreement applies?",
+    "question": "A CIF Manila invoice is US$50,000. As a condition of sale, the buyer also pays the seller a US$5,000 royalty on the goods. A separately billed US$2,000 covers installation after importation. What is the dutiable value?",
     "choices": {
-      "A": "ACFTA",
-      "B": "AANZFTA",
-      "C": "RCEP",
-      "D": "None of the choices apply"
+      "A": "US$55,000",
+      "B": "US$52,000",
+      "C": "US$50,000",
+      "D": "US$57,000"
     },
-    "correct": "C",
-    "reason": "The Regional Comprehensive Economic Partnership (RCEP) applies to trade between China and Australia as both are members."
+    "correct": "A",
+    "reason": "A royalty paid as a condition of sale is added. Separately identified post-importation installation is not part of customs value: 50,000 + 5,000."
   },
   "62": {
-    "question": "Which Preferential Trade Agreement features an Early Harvest Program expediting tariff reductions for HS Chapters 1 to 8 agricultural products?",
+    "question": "Method One cannot be used. Two acceptable transaction values of identical goods exported at about the same time are found: US$10.00 and US$9.00 per unit. Which is used?",
     "choices": {
-      "A": "AKFTA Agreement",
-      "B": "ACFTA Agreement",
-      "C": "RCEP Agreement",
-      "D": "AIFTA Agreement"
+      "A": "US$9.50, the average value",
+      "B": "US$10.00, the higher value",
+      "C": "Neither; use Method Three",
+      "D": "US$9.00, the lower value"
     },
-    "correct": "B",
-    "reason": "The ASEAN-China Free Trade Agreement (ACFTA) features an Early Harvest Program for HS Chapters 1 to 8 agricultural products."
+    "correct": "D",
+    "reason": "CMTA Sec. 702: if more than one transaction value of identical goods is found, the lowest is used."
   },
   "63": {
-    "question": "Which Uruguay Round WTO Agreement governs agricultural product trade (HS Chapters 1-24, excluding fish/fish products and select others) to foster fair and market-oriented agricultural trade?",
+    "question": "Under the deductive method, no relevant sales occurred at or about the time of importation. A later unit price may be used if the sale is made within what period after importation?",
     "choices": {
-      "A": "Non-Agricultural Market Access Agreement",
-      "B": "Agricultural Trading System Agreement",
-      "C": "Agricultural Products Trade Facilitation Agreement",
-      "D": "WTO Agreement on Agriculture"
+      "A": "180 days",
+      "B": "30 days",
+      "C": "45 days",
+      "D": "90 days"
     },
     "correct": "D",
-    "reason": "The WTO Agreement on Agriculture, negotiated during the Uruguay Round, governs agricultural product trade to promote fair and market-oriented trade."
+    "reason": "CMTA Sec. 704 allows the price at the earliest date after importation, but before 90 days expire."
   },
   "64": {
-    "question": "Which TAP-AHTN 2022 code features a different dash count than the others?",
+    "question": "Which of the following is a PROHIBITED basis of value under Method Six (Fallback)?",
     "choices": {
-      "A": "2109.90.11",
-      "B": "8412.90.90",
-      "C": "3401.19.10",
-      "D": "9402.10.30.100"
+      "A": "Computed value previously determined for identical or similar goods",
+      "B": "Deductive value, flexibly applying the 90-day period after importation",
+      "C": "Transaction value of identical goods, flexibly applying the time element",
+      "D": "Philippine selling price of goods produced in the Philippines"
     },
     "correct": "D",
-    "reason": "AHTN codes have 8 digits in three dot-separated groups. 9402.10.30.100 carries an additional 3-digit Philippine national subheading (11 digits, four groups), so it differs in structural level from the others."
+    "reason": "CMTA Sec. 706 bars the Philippine selling price of locally produced goods. Flexible use of the earlier methods is a reasonable means under Method Six."
   },
   "65": {
-    "question": "A Cebu exporter sold lumber via FOB Cebu Port. During loading, a crane failure caused bundles to fall into the water, and the buyer refused payment, arguing the cargo wasn't safely on board. Who bears the risk?",
+    "question": "An importer wants customs to try computed value before deductive value. What is the rule?",
     "choices": {
-      "A": "Buyer, because risk transfers upon entering the loading zone",
-      "B": "Seller, since risk shifts only when loaded onto the vessel",
-      "C": "Carrier, due to loading negligence",
-      "D": "Both parties, due to overlapping responsibilities during loading"
+      "A": "Computed value is already applied first by default",
+      "B": "The order is fixed and can never be reversed",
+      "C": "The order may be reversed at the importer's request",
+      "D": "Only the District Collector may choose to reverse it"
     },
-    "correct": "B",
-    "reason": "Under FOB, risk transfers when goods are loaded on board the vessel. Since the crane failure occurred during loading, the seller still bears the risk."
+    "correct": "C",
+    "reason": "CMTA Sec. 700 lets the importer request that Methods Four and Five be reversed. If computed value then fails, deductive value is used."
   },
   "66": {
-    "question": "Which ASEAN arrangement, established in 1992 through the CEPT Scheme, promotes freer trade by removing tariffs, import limits, and non-tariff barriers?",
+    "question": "In the AHTN code 1006.30.99, what do the first six digits, 1006.30, represent?",
     "choices": {
-      "A": "ASEAN Community",
-      "B": "ASEAN Free Trade Area",
-      "C": "ASEAN Trade in Goods Agreement",
-      "D": "ASEAN Charter"
+      "A": "The HS subheading used internationally",
+      "B": "The Philippine statistical line of the BOC",
+      "C": "The ASEAN subheading used only under AHTN",
+      "D": "The HS section and chapter of the product"
     },
-    "correct": "B",
-    "reason": "The ASEAN Free Trade Area (AFTA) promotes freer trade by removing tariffs, import limits, and non-tariff barriers."
+    "correct": "A",
+    "reason": "The first six digits are the international HS code. AHTN adds the seventh and eighth digits for ASEAN."
   },
   "67": {
-    "question": "How frequently are General Reviews of PJEPA conducted?",
+    "question": "What is the status of Chapter 77 in the Harmonized System?",
     "choices": {
-      "A": "Every 2 years",
-      "B": "Every 10 years",
-      "C": "Every 5 years",
-      "D": "Only once"
+      "A": "Reserved for possible future use",
+      "B": "Used for goods not provided elsewhere",
+      "C": "Reserved for each country's own use",
+      "D": "Used for works of art and antiques"
     },
-    "correct": "C",
-    "reason": "General Reviews of the Philippines-Japan Economic Partnership Agreement (PJEPA) are conducted every five (5) years."
+    "correct": "A",
+    "reason": "Chapter 77 is reserved for possible future use. Chapters 98 and 99 are left for national use."
   },
   "68": {
-    "question": "Which treaty, active since May 5, 1992, aims to curb transboundary movements and disposal of hazardous wastes?",
+    "question": "On what date does the next edition of the Harmonized System after HS 2022 take effect?",
     "choices": {
-      "A": "Paris Convention",
-      "B": "Vienna Convention",
-      "C": "Basel Convention",
-      "D": "Environment Awareness and Protection Convention"
+      "A": "1 January 2029",
+      "B": "1 January 2027",
+      "C": "1 January 2028",
+      "D": "1 January 2030"
     },
     "correct": "C",
-    "reason": "The Basel Convention, active since May 5, 1992, aims to control transboundary movements and disposal of hazardous wastes."
+    "reason": "The HS 2028 amendments enter into force on 1 January 2028."
   },
   "69": {
-    "question": "Under PJEPA, which two products are excluded from tariff elimination?",
+    "question": "A retail set is classifiable under headings 39.24 and 69.12. Neither is more specific, and essential character cannot be determined. Which heading applies?",
     "choices": {
-      "A": "Rice and Sugar",
-      "B": "Rice and Corn",
-      "C": "Rice and Salt",
-      "D": "Iron and Steel"
+      "A": "The one carrying the higher duty rate",
+      "B": "The one the importer chooses to declare",
+      "C": "69.12, the last in numerical order",
+      "D": "39.24, the first in numerical order"
     },
-    "correct": "A",
-    "reason": "Under PJEPA, rice and sugar are excluded from tariff elimination."
+    "correct": "C",
+    "reason": "GIR 3(c): when 3(a) and 3(b) fail, classify under the heading occurring last in numerical order among those equally meriting consideration."
   },
   "70": {
-    "question": "Which Incoterm designation was renamed in 2020 to better reflect operational delivery conditions?",
+    "question": "A newly invented product cannot be classified using GIRs 1 to 3. How should it be classified?",
     "choices": {
-      "A": "FCA - FCB",
-      "B": "CIF - CIP",
-      "C": "EXW - EXD",
-      "D": "DAT - DPU"
+      "A": "With the goods to which it is most akin",
+      "B": "In the last heading of the whole nomenclature",
+      "C": "In the possible heading with the highest duty",
+      "D": "In the heading shown on the supplier's invoice"
     },
-    "correct": "D",
-    "reason": "In Incoterms 2020, DAT (Delivered at Terminal) was renamed to DPU (Delivered at Place Unloaded) to better reflect operational delivery conditions."
+    "correct": "A",
+    "reason": "GIR 4 places such goods in the heading appropriate to the goods to which they are most akin."
   },
   "71": {
-    "question": "How does UNCTAD support the 2030 Agenda for Sustainable Development?",
+    "question": "Imported goods have a dutiable value of PHP 500,000 and an ad valorem rate of 7%. How much is the customs duty?",
     "choices": {
-      "A": "Implementing trade and development programs",
-      "B": "Advocating for peace and justice",
-      "C": "Focusing on climate change adaptation",
-      "D": "Supporting space exploration"
+      "A": "PHP 35,000",
+      "B": "PHP 39,200",
+      "C": "PHP 70,000",
+      "D": "PHP 3,500"
     },
     "correct": "A",
-    "reason": "UNCTAD supports the 2030 Agenda by implementing trade and development programs that promote sustainable and inclusive growth."
+    "reason": "Customs duty = dutiable value x rate = PHP 500,000 x 7%."
   },
   "72": {
-    "question": "SkyNet Global imported 1,000 refurbished laptops from the USA under AHTN 8471.30.20, individually bubble-wrapped and boxed. What tariff rate applies?",
+    "question": "A tariff line carries a duty of 10% ad valorem plus PHP 5 per kilogram. A shipment has a dutiable value of PHP 200,000 and weighs 2,000 kg. How much is the duty?",
     "choices": {
-      "A": "0 MFN",
-      "B": "0 ATIGA",
-      "C": "0 GSP rate of duty",
-      "D": "1% MFN"
+      "A": "PHP 30,000",
+      "B": "PHP 20,000",
+      "C": "PHP 25,000",
+      "D": "PHP 10,000"
     },
     "correct": "A",
-    "reason": "Laptops under AHTN 8471.30.20 enjoy 0% MFN duty rate under the Information Technology Agreement (ITA)."
+    "reason": "This compound duty adds both parts: (10% x 200,000) + (5 x 2,000) = 30,000."
   },
   "73": {
-    "question": "KatlynKay 'KK' Trading imported electronics under DDP Manila terms, but customs assessed an extra import duty upon arrival. KK refused to pay, arguing DDP requires the seller to shoulder all costs. Under Incoterms rules, which statement is true?",
+    "question": "A farm product has an in-quota rate of 30% under the MAV and an out-quota rate of 40%. An importer with no MAV allocation imports goods with a dutiable value of PHP 1,000,000. How much duty is due?",
     "choices": {
-      "A": "Buyer pays taxes imposed after customs clearance.",
-      "B": "Seller covers all duties and taxes until delivery at the named place.",
-      "C": "Additional duties are shared between buyer and seller.",
-      "D": "Buyer bears all costs following arrival in the importing country."
+      "A": "PHP 400,000",
+      "B": "PHP 700,000",
+      "C": "PHP 300,000",
+      "D": "PHP 350,000"
     },
-    "correct": "B",
-    "reason": "Under DDP (Delivered Duty Paid), the seller is responsible for all costs, including duties and taxes, until delivery at the named place."
+    "correct": "A",
+    "reason": "Without an MAV allocation, the out-quota rate applies: PHP 1,000,000 x 40%."
   },
   "74": {
-    "question": "The Tariff Commission Chairperson wishes to appoint her qualified cousin who passed civil service exams as a research analyst. Which rule applies?",
+    "question": "Under CMTA Sec. 1611, which body periodically investigates the rates of duty fixed under Secs. 1608 and 1609?",
     "choices": {
-      "A": "Invalid because the President must appoint all commission personnel.",
-      "B": "Valid if appointed by the Chairperson per Civil Service Law.",
-      "C": "Requires Department of Finance approval.",
-      "D": "Invalid due to potential conflicts of interest."
-    },
-    "correct": "B",
-    "reason": "Under CMTA Section 1601, the Chairperson appoints commission personnel in accordance with Civil Service Law, provided the cousin meets qualifications and no conflict of interest exists."
-  },
-  "75": {
-    "question": "Under Article 31 of the ASEAN Charter, the Chairmanship rotates annually in the English alphabetical order of Member States. Malaysia chaired in 2025 and Myanmar was next in line, but Myanmar relinquished its turn. Which Member State assumed the Chairmanship in 2026?",
-    "choices": {
-      "A": "Philippines",
-      "B": "Lao PDR",
-      "C": "Myanmar",
-      "D": "Brunei"
-    },
-    "correct": "A",
-    "reason": "Myanmar followed Malaysia alphabetically but yielded its turn, so the Philippines assumed the ASEAN Chairmanship for 2026."
-  },
-  "76": {
-    "question": "In ASEAN, what is the highest decision-making level meeting for Heads of State or Government?",
-    "choices": {
-      "A": "ASEAN Council",
-      "B": "ASEAN Economic Leaders' Meeting",
-      "C": "ASEAN Coordinating Council",
-      "D": "ASEAN Summit"
-    },
-    "correct": "D",
-    "reason": "The ASEAN Summit is the highest decision-making level meeting for ASEAN Heads of State or Government."
-  },
-  "77": {
-    "question": "Which law from March 5, 2019, is titled 'An Act Liberalizing the Importation, Exportation and Trading of Rice...' amending RA 8178?",
-    "choices": {
-      "A": "Anti-Quantitative Restriction Act of 2019",
-      "B": "Rice Quantitative Restrictions Act",
-      "C": "Rice Tarification Law",
-      "D": "Agricultural Tarification Law"
-    },
-    "correct": "C",
-    "reason": "Republic Act No. 11203, also known as the Rice Tarification Law, was enacted on March 5, 2019, liberalizing rice importation and trading."
-  },
-  "78": {
-    "question": "Which convention targets banned/controlled substances concerning persistent organic pollutants (POPs)?",
-    "choices": {
-      "A": "Stockholm Convention",
-      "B": "CITES",
-      "C": "Rotterdam Convention",
-      "D": "Basel Convention"
-    },
-    "correct": "A",
-    "reason": "The Stockholm Convention targets the elimination and restriction of persistent organic pollutants (POPs)."
-  },
-  "79": {
-    "question": "Under DAP (Delivered at Place), who covers unloading costs at the destination?",
-    "choices": {
-      "A": "Seller",
-      "B": "Buyer",
-      "C": "Shared equally",
-      "D": "Determined by carrier"
-    },
-    "correct": "B",
-    "reason": "Under DAP (Delivered at Place), the buyer is responsible for unloading costs at the destination."
-  },
-  "80": {
-    "question": "Suppose an ASEAN Member State lists propellant powders (HS 36.01) in its ATIGA Schedule H (General Exceptions). If these goods are exported to the Philippines with an e-Form D, can they receive preferential ATIGA rates?",
-    "choices": {
-      "A": "Yes, since goods are ASEAN-originating",
-      "B": "Yes, covered by e-Form D",
-      "C": "No, ATIGA Schedule H goods do not receive ATIGA rates",
-      "D": "No, because Vietnam is a CLMV country"
-    },
-    "correct": "C",
-    "reason": "Products listed in Schedule H (General Exceptions) are not subject to tariff reduction/elimination under ATIGA, so a valid e-Form D does not entitle them to ATIGA rates; the MFN rate applies."
-  },
-  "81": {
-    "question": "When the Tariff Commission requested NABU-AB Corporation's financial statements for a steel dumping probe, the firm refused citing confidentiality. Which statement is most accurate?",
-    "choices": {
-      "A": "Refusal is valid as business records are private.",
-      "B": "The Commission may only request, not compel.",
-      "C": "The Commission may issue a subpoena duces tecum for document production.",
-      "D": "A court order is required first."
-    },
-    "correct": "C",
-    "reason": "The Tariff Commission may issue a subpoena duces tecum to compel production of documents relevant to an investigation under CMTA Section 1605."
-  },
-  "82": {
-    "question": "Do APEC economies have a legal obligation to implement APEC trade and investment goals?",
-    "choices": {
-      "A": "Yes, mandated to adopt all forum decisions.",
-      "B": "Yes, only when voting in favor.",
-      "C": "No, it is a voluntary commitment based on good faith and best endeavor.",
-      "D": "No, if they voted against it."
-    },
-    "correct": "C",
-    "reason": "APEC operates on a voluntary, non-binding basis. Members commit based on good faith and best endeavor without legal obligations."
-  },
-  "83": {
-    "question": "Which Philippine provinces or regions are officially part of BIMP-EAGA?",
-    "choices": {
-      "A": "Mindoro and Zamboanga",
-      "B": "Scarborough Shoal and Spratly Islands",
-      "C": "Mindanao and Palawan",
-      "D": "General Santos and Zamboanga"
-    },
-    "correct": "C",
-    "reason": "The Philippines' BIMP-EAGA coverage includes the entire island of Mindanao and the province of Palawan."
-  },
-  "84": {
-    "question": "How does the WTO define 'Tariffication'?",
-    "choices": {
-      "A": "Converting import tariffs into quantitative restrictions (In-Quota/Out-Quota tariffs).",
-      "B": "Systematic elimination or reduction of high agricultural tariffs.",
-      "C": "Removing non-tariff barriers on industrial goods and converting them to equivalent tariff values.",
-      "D": "Procedures converting all non-tariff measures into tariffs under agricultural market-access rules."
-    },
-    "correct": "D",
-    "reason": "Tariffication is the process of converting non-tariff barriers into equivalent tariff values, particularly under WTO agricultural market-access rules."
-  },
-  "85": {
-    "question": "Surigao Mining exported 10 metric tons of iron ore to Xiamen under EXW value, excluding inland hauling to the port and pier operations. If the buyer paid local LCL charges and ocean freight, which Incoterm 2020 applies?",
-    "choices": {
-      "A": "EXW, Surigao",
-      "B": "FOB, Surigao",
-      "C": "FAS, Surigao",
-      "D": "CFR, Xiamen"
-    },
-    "correct": "A",
-    "reason": "Since the seller only provides the goods at their premises (EXW), the buyer arranges and pays for all subsequent transport, including LCL charges and ocean freight."
-  },
-  "86": {
-    "question": "What is the initial step for handling disputes under the 'Understanding on the Criteria for Classification in the AHTN'?",
-    "choices": {
-      "A": "Refer to ASEAN Directors-General of Customs.",
-      "B": "Settle amicably between involved Member States.",
-      "C": "Forward to ASEAN Finance Ministers Meeting.",
-      "D": "Submit to the ASEAN Summit for final decision."
-    },
-    "correct": "B",
-    "reason": "Disputes under the AHTN Understanding should first be settled amicably between the involved Member States."
-  },
-  "87": {
-    "question": "Before HS/AHTN 2022, how did the Philippines apply its national subheadings not listed in the official AHTN?",
-    "choices": {
-      "A": "11-digit Subheadings",
-      "B": "8-digit Subheadings",
-      "C": "Alphanumeric Subheadings",
-      "D": "Annex to TAP-AHTN"
-    },
-    "correct": "A",
-    "reason": "The Philippines applied 11-digit national subheadings for items not listed in the official AHTN before the 2022 update."
-  },
-  "88": {
-    "question": "Which agreement requires Contracting Parties to base tariff schedules on the HS Nomenclature and General Rules for Interpretation?",
-    "choices": {
-      "A": "General Agreement on Tariffs and Trade",
-      "B": "AHTN Protocol",
-      "C": "Harmonized System Convention",
-      "D": "ASEAN plus FTAs"
-    },
-    "correct": "C",
-    "reason": "The Harmonized System Convention requires Contracting Parties to base their tariff schedules on the HS Nomenclature and General Rules for Interpretation."
-  },
-  "89": {
-    "question": "What is Iceland's ISO currency code in international trade?",
-    "choices": {
-      "A": "ISK",
-      "B": "ICK",
-      "C": "ICD",
-      "D": "ISP"
-    },
-    "correct": "A",
-    "reason": "ISK is the ISO 4217 currency code for the Icelandic Króna."
-  },
-  "90": {
-    "question": "Which product group was excluded by the Philippines from tariff reductions under the AJCEP Agreement?",
-    "choices": {
-      "A": "Crude/refined palm oil, coffee, black tea, pepper",
-      "B": "Live animals, meat, vegetables, tuna, tilapia",
-      "C": "Arms, ammunitions, clinical/municipal wastes, specialized medicines for cancer, AIDS, and other dreaded diseases",
-      "D": "Rice, salt, specific chemical products, iron/steel articles, and motor vehicles of Heading 87.03"
-    },
-    "correct": "D",
-    "reason": "Under AJCEP, the Philippines excluded rice, salt, specific chemical products, iron/steel articles, and motor vehicles of Heading 87.03 from tariff reductions."
-  },
-  "91": {
-    "question": "Which is NOT a requirement for products to enjoy lower tariffs under ATIGA?",
-    "choices": {
-      "A": "Product must be in the Inclusion List of both Parties.",
-      "B": "Product must be originating under ATIGA Rules of Origin.",
-      "C": "Product must be classified under Schedule H of the exporting AMS.",
-      "D": "Product must be covered by a duly issued preferential Proof of Origin."
-    },
-    "correct": "C",
-    "reason": "Products under Schedule H are excluded from tariff preferences; being in Schedule H is NOT a requirement for lower tariffs."
-  },
-  "92": {
-    "question": "Under ATIGA, which online platform connects National Trade Repositories (NTRs) to provide transparent trade and customs rules?",
-    "choices": {
-      "A": "ASEAN Charter",
-      "B": "ASEAN Single Window",
-      "C": "ASEAN Trade Database",
-      "D": "ASEAN Trade Repository"
-    },
-    "correct": "D",
-    "reason": "The ASEAN Trade Repository (ATR) connects National Trade Repositories (NTRs) to provide transparent trade and customs rules."
-  },
-  "93": {
-    "question": "What does the ASEAN Charter codify?",
-    "choices": {
-      "A": "ASEAN norms, rules, and values",
-      "B": "ASEAN's military capabilities",
-      "C": "ASEAN's trade agreements",
-      "D": "ASEAN's environmental policies"
-    },
-    "correct": "A",
-    "reason": "The ASEAN Charter codifies ASEAN norms, rules, and values as a legally binding document establishing the ASEAN Community."
-  },
-  "94": {
-    "question": "To protect local farmers, the President, upon DEPDev recommendation, raised foreign rice import duty to 50% ad valorem. Which body must have first conducted public hearings and submitted findings?",
-    "choices": {
-      "A": "DA",
-      "B": "TC",
-      "C": "BOC",
-      "D": "DTI"
-    },
-    "correct": "B",
-    "reason": "The Tariff Commission must conduct public hearings and submit findings before the President can modify tariff rates."
-  },
-  "95": {
-    "question": "Tariff Commissioner Andrian Alvarez accepted paid consultancy work for a logistics company importing furniture, receiving monthly advice fees. How does this affect his status?",
-    "choices": {
-      "A": "Allowed if compensation does not affect duties.",
-      "B": "Permissible as it is outside tariff matters.",
-      "C": "Allowed, but only if he discloses the income to the Department of Finance.",
-      "D": "Violates rules prohibiting Commissioners from working in affected professions/enterprises."
-    },
-    "correct": "D",
-    "reason": "CMTA Sec. 1600 bars the Chairperson and Commissioners from engaging in the practice of any profession, or intervening in the management or control of any private enterprise, that may be affected by the functions of their office. Paid consultancy for an importing logistics company violates this."
-  },
-  "96": {
-    "question": "Which government entity approves amendments and updates to the HS Code used in the tariff system?",
-    "choices": {
-      "A": "Tariff Commission",
-      "B": "Department of Finance",
-      "C": "NEDA Board",
-      "D": "Bureau of Customs"
-    },
-    "correct": "A",
-    "reason": "The Tariff Commission approves amendments and updates to the HS Code used in the Philippine tariff system."
-  },
-  "97": {
-    "question": "Which international agreement protects wild fauna and flora by regulating international trade?",
-    "choices": {
-      "A": "Stockholm Convention",
-      "B": "CITES",
-      "C": "Rotterdam Convention",
-      "D": "Basel Convention"
-    },
-    "correct": "B",
-    "reason": "CITES (Convention on International Trade in Endangered Species) protects wild fauna and flora by regulating international trade."
-  },
-  "98": {
-    "question": "Which non-reciprocal preferential tariff scheme grants tariff concessions to Philippine-produced goods exported to participating developed countries?",
-    "choices": {
-      "A": "Information Technology Agreement",
-      "B": "Generalized System of Preferences (GSP)",
-      "C": "Philippine-European Free Trade Association (PH-EFTA) Agreement",
-      "D": "Favoured Nation Treatment"
-    },
-    "correct": "B",
-    "reason": "The Generalized System of Preferences (GSP) is a non-reciprocal scheme granting tariff concessions to developing country exports to developed countries."
-  },
-  "99": {
-    "question": "What are the two major non-discriminatory principles of the WTO? (1) National treatment, (2) Waiver, (3) MFN treatment, (4) Regional trading arrangement.",
-    "choices": {
-      "A": "Items (1) and (2)",
-      "B": "Items (2) and (4)",
-      "C": "Items (3) and (4)",
-      "D": "Items (1) and (3)"
-    },
-    "correct": "D",
-    "reason": "The two major non-discriminatory principles of the WTO are National Treatment (1) and Most Favoured Nation (MFN) Treatment (3)."
-  },
-  "100": {
-    "question": "Which certifying authority issues GSP Certificates of Origin for traded goods?",
-    "choices": {
-      "A": "Certifying Authority of Preference-Giving Countries",
-      "B": "Depends on the nature of the goods",
-      "C": "Certifying Authority Division of UNCTAD Secretariat",
-      "D": "Certifying Authority of Beneficiary Countries"
-    },
-    "correct": "D",
-    "reason": "GSP Certificates of Origin are issued by the Certifying Authority of the Beneficiary (exporting) Country."
-  },
-  "101": {
-    "question": "Evaluating the impact of higher rice import tariffs on consumer prices and competitiveness falls under which Tariff Commission function?",
-    "choices": {
-      "A": "Administering tariff schedules and nomenclatures",
-      "B": "Providing technical support to President and Congress",
-      "C": "Studying tariff policy impacts on competitiveness and consumer welfare",
-      "D": "Conducting public hearings on tariff matters"
-    },
-    "correct": "C",
-    "reason": "The TC studies tariff policy impacts on competitiveness and consumer welfare as part of its advisory function."
-  },
-  "102": {
-    "question": "Which countries comprise BIMP-EAGA?",
-    "choices": {
-      "A": "Brunei, Indonesia, Myanmar, Philippines",
-      "B": "Brunei, India, Malaysia, Pakistan",
-      "C": "Brunei, Indonesia, Malaysia, Philippines",
-      "D": "Bangladesh, India, Myanmar, Philippines"
-    },
-    "correct": "C",
-    "reason": "BIMP-EAGA comprises Brunei, Indonesia, Malaysia, and the Philippines."
-  },
-  "103": {
-    "question": "Philip Itura imported machinery parts from Germany and inquired which tariff schedule applies to imports regardless of trade agreements. Which one should he check?",
-    "choices": {
-      "A": "ASEAN Preferential Tariff Schedule",
-      "B": "Generalized System of Preferences Schedule",
-      "C": "Most Favoured Nation (MFN) Tariff Schedule",
-      "D": "Common Effective Preferential Tariff (CEPT) Schedule"
-    },
-    "correct": "C",
-    "reason": "The MFN (Most Favoured Nation) tariff schedule applies to imports regardless of special trade agreements."
-  },
-  "104": {
-    "question": "In BIMP-EAGA, which organization is considered the 'fifth country' and serves as the main coordinating body for private sector participation?",
-    "choices": {
-      "A": "BIMP-EAGA Summit",
-      "B": "EAGA SOMM",
-      "C": "BIMP-EAGA Facilitation Center",
-      "D": "BIMP-EAGA Business Council"
-    },
-    "correct": "D",
-    "reason": "The BIMP-EAGA Business Council is considered the 'fifth country' and coordinates private sector participation."
-  },
-  "105": {
-    "question": "Which trade agreement provides concession rates for imports from Viet Nam into the Philippines?",
-    "choices": {
-      "A": "GSP",
-      "B": "AJCEP",
-      "C": "ACFTA",
-      "D": "ATIGA"
-    },
-    "correct": "D",
-    "reason": "Both countries are ASEAN members, so ATIGA (and RCEP) apply. GSP is a non-reciprocal scheme given by developed donors, while AJCEP and ACFTA cover trade between ASEAN and Japan/China, not intra-ASEAN trade."
-  },
-  "106": {
-    "question": "AKFTA TIG Agreement Annex 2 excludes reciprocal tariff rate treatment for which tariff lines?",
-    "choices": {
-      "A": "Group A - 50% rate-capping",
-      "B": "Group B - 20% tariff reduction",
-      "C": "Group D - Tariff rate quotas",
-      "D": "Group E - Tariffs exempted from concession"
-    },
-    "correct": "D",
-    "reason": "AKFTA Annex 2 Group E covers tariff lines exempted from tariff concessions."
-  },
-  "107": {
-    "question": "Ranold Logistics imported bulk fertilizer via CFR Cebu Port without marine insurance and suffered storm losses. They filed a claim against the supplier. Which applies?",
-    "choices": {
-      "A": "Supplier must compensate because insurance was absent.",
-      "B": "Risk remains with supplier until unloading at Cebu Port.",
-      "C": "Supplier had no obligation to provide insurance; risk passed upon loading.",
-      "D": "Carrier is automatically responsible for transit damage under CFR."
-    },
-    "correct": "C",
-    "reason": "Under CFR, the seller is not obligated to provide insurance; risk transfers to the buyer once goods are loaded on board."
-  },
-  "108": {
-    "question": "A manufacturer of chicken-feather sofa beds in San Pablo City wants to sell to a relative in London but wants no involvement beyond production. Which Incoterm 2020 should be suggested?",
-    "choices": {
-      "A": "FCA, San Pablo City",
-      "B": "EXW, London",
-      "C": "EXW, San Pablo City",
-      "D": "FCA, London"
-    },
-    "correct": "C",
-    "reason": "EXW (Ex Works) San Pablo City requires the seller only to make goods available at their premises with minimal involvement beyond production."
-  },
-  "109": {
-    "question": "Diana Dapiana, a Cebu importer under DPU terms, faced port storage fees due to pickup delays, but refused to pay, claiming delivery is the seller's obligation. What is correct?",
-    "choices": {
-      "A": "Seller must shoulder storage fees.",
-      "B": "Carrier should pay since they unloaded.",
-      "C": "Buyer must bear storage costs post-unloading as risk transfers upon unloading.",
-      "D": "Both parties split costs equally."
-    },
-    "correct": "C",
-    "reason": "Under DPU (now DPU - Delivered at Place Unloaded), risk transfers when goods are unloaded, so the buyer bears storage costs post-unloading."
-  },
-  "110": {
-    "question": "Which category covers India's crude/refined palm oil, coffee, black tea, and pepper?",
-    "choices": {
-      "A": "Sensitive List",
-      "B": "Special Products",
-      "C": "Highly Sensitive",
-      "D": "General Products"
-    },
-    "correct": "B",
-    "reason": "AIFTA TIG Annex 1 defines 'Special Products' as India's crude and refined palm oil, coffee, black tea and pepper; MFN rates on these are reduced to agreed end rates and dates."
-  },
-  "111": {
-    "question": "Under BIMP-EAGA Vision 2025, which is NOT a strategic pillar?",
-    "choices": {
-      "A": "Tourism Pillar",
-      "B": "Infrastructure Pillar",
-      "C": "Connectivity Pillar",
-      "D": "Food Basket Pillar"
-    },
-    "correct": "B",
-    "reason": "BIMP-EAGA Vision 2025 has four pillars: Connectivity, Food Basket, Tourism, and Environment. Infrastructure is not a separate pillar."
-  },
-  "112": {
-    "question": "President Bialolong ordered a tariff increase on imported sugar to 120% ad valorem upon DEPDev recommendation. Which describes the legality?",
-    "choices": {
-      "A": "Valid because the President can adjust rates as needed for public welfare.",
-      "B": "Invalid because the maximum allowable rate is 100% ad valorem.",
-      "C": "Valid if recommended by the Tariff Commission.",
-      "D": "Invalid because only Congress can increase tariffs beyond 10%."
-    },
-    "correct": "B",
-    "reason": "Under the Flexible Clause, the President may increase tariff rates but not higher than 100% ad valorem. 120% exceeds this limit."
-  },
-  "113": {
-    "question": "Which is NOT among the three pillars or key areas of APEC?",
-    "choices": {
-      "A": "Trade Policy Integration",
-      "B": "Business Facilitation",
-      "C": "Economic and Technical Cooperation",
-      "D": "Trade and Investment Liberalization"
-    },
-    "correct": "A",
-    "reason": "APEC's three pillars are Trade and Investment Liberalization, Business Facilitation, and Economic and Technical Cooperation."
-  },
-  "114": {
-    "question": "Under AANZFTA, all products under HS Chapters 1 to 97 are covered in TIG except:",
-    "choices": {
-      "A": "Crude/refined palm oil, coffee, black tea, pepper",
-      "B": "Rice, sugar, and selected iron/steel articles",
-      "C": "Rice and salt",
-      "D": "Live animals, meat, vegetables, tuna, tilapia"
-    },
-    "correct": "B",
-    "reason": "Under AANZFTA, rice, sugar, and selected iron/steel articles are excluded from tariff coverage."
-  },
-  "115": {
-    "question": "The Philippines belongs to WCO and WTO. Which statement best contrasts them?",
-    "choices": {
-      "A": "WCO holds summits; WTO holds quadrennial conferences.",
-      "B": "WCO Secretary-General is Kao Kim Hourn; WTO Secretary-General is Ian Saunders.",
-      "C": "WCO handles technical aspects of customs valuation/origin; WTO covers comprehensive goods, services, and IP agreements.",
-      "D": "WCO expanded to 21 Pacific Rim economies; WTO has 186 members."
-    },
-    "correct": "C",
-    "reason": "WCO focuses on technical customs matters (valuation, origin, classification); WTO covers comprehensive trade in goods, services, and intellectual property."
-  },
-  "116": {
-    "question": "Which item is NOT considered a non-tariff measure (NTM)?",
-    "choices": {
-      "A": "Increasing MFN duty rates on locally produced goods.",
-      "B": "Imposing Sanitary and Phytosanitary (SPS) measures to ensure food safety and disease control.",
-      "C": "Imposing trade remedy measures.",
-      "D": "Measures affecting competition by granting exclusive preferences to specific economic operators."
-    },
-    "correct": "A",
-    "reason": "Increasing MFN duty rates is a tariff measure, not a non-tariff measure (NTM)."
-  },
-  "117": {
-    "question": "Comparing WCO and ASEAN, which statement is most accurate?",
-    "choices": {
-      "A": "WCO covers comprehensive agreements on goods/services/IP; ASEAN is a cooperative forum without legally binding commitments.",
-      "B": "WCO's highest body is quadrennial conference; ASEAN's supreme body is Council.",
-      "C": "WCO is the sole intergovernmental body focused exclusively on customs; ASEAN Charter is a legally binding agreement among 11 members.",
-      "D": "WCO was formed via Bangkok Declaration; ASEAN negotiated during the Uruguay Round."
-    },
-    "correct": "C",
-    "reason": "WCO is the sole intergovernmental organization focused exclusively on customs; ASEAN Charter is a legally binding agreement among 11 member states."
-  },
-  "118": {
-    "question": "To address national security, the President established an import quota on electronic surveillance components. What characterizes this power?",
-    "choices": {
-      "A": "Emergency power under the Constitution",
-      "B": "Authorized act under the Flexible Clause for quotas/bans when necessary",
-      "C": "Delegated authority from DND",
-      "D": "Temporary measure requiring Supreme Court approval"
-    },
-    "correct": "B",
-    "reason": "The Flexible Clause allows the President to impose quantitative restrictions (quotas) or bans when necessary for national security."
-  },
-  "119": {
-    "question": "To which GSP Donors is the Philippines a GSP Beneficiary?",
-    "choices": {
-      "A": "Kuwait",
-      "B": "Uzbekistan",
-      "C": "Turkey",
-      "D": "India"
-    },
-    "correct": "C",
-    "reason": "Turkey is a GSP donor country to which the Philippines is a GSP beneficiary."
-  },
-  "120": {
-    "question": "Under which agreement was the creation of the AHTN first introduced to promote consistent tariff classification across ASEAN?",
-    "choices": {
-      "A": "AHTN Protocol",
-      "B": "ASEAN Charter",
-      "C": "ASEAN Agreement on Customs",
-      "D": "ASEAN Trade In Goods Agreement"
-    },
-    "correct": "A",
-    "reason": "The AHTN Protocol first introduced the ASEAN Harmonized Tariff Nomenclature (AHTN) to promote consistent classification across ASEAN."
-  },
-  "121": {
-    "question": "Under AJCEPA, which of the following is NOT a requirement for a product to receive preferential rates?",
-    "choices": {
-      "A": "Covered by CO Form 'AJ'",
-      "B": "Listed in the NT list of importing party and ST list of exporting party with ST rate <= 10%",
-      "C": "Included in the AJCEPA inclusion list of both parties",
-      "D": "Originating in the exporting party under prevailing ROO"
-    },
-    "correct": "B",
-    "reason": "AJCEPA requires inclusion in both parties' lists, CO Form 'AJ', and originating status, but not the NT/ST list condition."
-  },
-  "122": {
-    "question": "Article 24 of ATIGA provides special consideration for two highly sensitive products:",
-    "choices": {
-      "A": "Rice and Corn",
-      "B": "Coconut and Corn",
-      "C": "Rice and Sugar",
-      "D": "Bananas and Coconuts"
-    },
-    "correct": "C",
-    "reason": "Article 24 of ATIGA provides special consideration for rice and sugar as highly sensitive products."
-  },
-  "123": {
-    "question": "Comparing APEC and UNCTAD, which is correct?",
-    "choices": {
-      "A": "APEC has legally binding dispute settlement; UNCTAD is voluntary.",
-      "B": "APEC created RCEP; UNCTAD created ATIGA.",
-      "C": "APEC's highest body is Leaders' Summit; UNCTAD's is ministerial conference.",
-      "D": "APEC operates as a voluntary cooperative forum; UNCTAD focuses on development-centered trade and equitable integration."
-    },
-    "correct": "D",
-    "reason": "APEC is a voluntary cooperative forum without binding commitments; UNCTAD focuses on development-centered trade and equitable integration."
-  },
-  "124": {
-    "question": "Comparing BIMP-EAGA and ASEAN, which differentiates them?",
-    "choices": {
-      "A": "BIMP-EAGA's top body is Leaders' Summit; ASEAN's is ASEAN Summit.",
-      "B": "BIMP-EAGA is a voluntary cooperative forum without binding commitments; ASEAN has binding rules on international trade.",
-      "C": "BIMP-EAGA maintains HS; ASEAN administers WTO valuation/origin rules.",
-      "D": "BIMP-EAGA is UN's principal trade/investment organ; ASEAN is an international legal framework."
-    },
-    "correct": "B",
-    "reason": "BIMP-EAGA is a voluntary cooperative forum without binding commitments, while ASEAN has binding rules on international trade."
-  },
-  "125": {
-    "question": "What is the only requirement to use the online Philippine Tariff Finder (PTF)?",
-    "choices": {
-      "A": "Registered government account",
-      "B": "ASEAN Trade Portal access",
-      "C": "An internet connection",
-      "D": "Nominal access fee payment"
-    },
-    "correct": "C",
-    "reason": "The Philippine Tariff Finder (PTF) is freely accessible online with only an internet connection required."
-  },
-  "126": {
-    "question": "Which document signed by all 10 ASEAN members on November 20, 2007, forms the legal foundation for the ASEAN Community?",
-    "choices": {
-      "A": "ASEAN Trade Facilitation Framework",
-      "B": "ASEAN Charter",
-      "C": "ASEAN Concord",
-      "D": "ASEAN Economic Community Blueprint 2025"
-    },
-    "correct": "B",
-    "reason": "The ASEAN Charter, signed on November 20, 2007, forms the legal foundation for the ASEAN Community."
-  },
-  "127": {
-    "question": "Which item falls under the General Exceptions List of the Philippines in ATIGA?",
-    "choices": {
-      "A": "Contraceptive Sheath",
-      "B": "Expired pharmaceuticals",
-      "C": "38 caliber guns",
-      "D": "Fresh bananas"
-    },
-    "correct": "C",
-    "reason": "38 caliber guns fall under the General Exceptions List, which covers goods prohibited for importation on grounds of public security or morality."
-  },
-  "128": {
-    "question": "What distinguishes GSP from MFN?",
-    "choices": {
-      "A": "GSP provides preferential tariff reductions.",
-      "B": "GSP applies equally to all countries.",
-      "C": "MFN targets developing nations specifically.",
-      "D": "MFN eliminates all tariffs entirely."
-    },
-    "correct": "A",
-    "reason": "GSP provides preferential tariff reductions to developing countries, while MFN applies equally to all WTO members without discrimination."
-  },
-  "129": {
-    "question": "During congressional recess, the President reduced renewable energy equipment import duty to 5% ad valorem upon DEPDev recommendation. Which holds true?",
-    "choices": {
-      "A": "Order takes effect immediately upon issuance.",
-      "B": "Order takes effect 30 days post-promulgation.",
-      "C": "Order is invalid because Congress must be in session.",
-      "D": "Order requires Tariff Commission ratification."
-    },
-    "correct": "B",
-    "reason": "Tariff modifications under the Flexible Clause take effect 30 days after promulgation, except for additional duties not exceeding 10%."
-  },
-  "130": {
-    "question": "Under BIMP-EAGA structures, what ensures coordination across the organization?",
-    "choices": {
-      "A": "BIMP-EAGA Facilitation Center",
-      "B": "BIMP-EAGA Business Council",
-      "C": "National Secretariats",
-      "D": "National Ministerials"
-    },
-    "correct": "C",
-    "reason": "National Secretariats ensure coordination across the BIMP-EAGA organization."
-  },
-  "131": {
-    "question": "On December 1, 2025, the Tariff Commission Chairperson omitted the annual report summarizing yearly investigations. This violates which requirement?",
-    "choices": {
-      "A": "Publishing findings to the public",
-      "B": "Submitting a yearly report to President and Congress",
-      "C": "Reporting monthly to the Secretary of Finance",
-      "D": "Transmitting quarterly updates to DEPDev"
-    },
-    "correct": "B",
-    "reason": "The Tariff Commission is required to submit a yearly report to the President and Congress summarizing its investigations."
-  },
-  "132": {
-    "question": "Commissioner Collen Grace demanded sworn statements from electronic importers regarding local selling prices. How is this directive characterized?",
-    "choices": {
-      "A": "Exceeds power by imposing a financial audit.",
-      "B": "Optional and requires importer consent.",
-      "C": "Valid because the Commission can require verified statements under oath at any investigation stage.",
-      "D": "Invalid without Presidential approval."
-    },
-    "correct": "C",
-    "reason": "Under CMTA Section 1606, the Tariff Commission may require verified sworn statements under oath at any stage of an investigation."
-  },
-  "133": {
-    "question": "By what year is the PH-KR FTA expected to reach full implementation?",
-    "choices": {
-      "A": "2035",
-      "B": "2028",
-      "C": "2038",
-      "D": "2030"
-    },
-    "correct": "C",
-    "reason": "The Tariff Commission's Philippine Tariff Finder lists 2038 as the date of full implementation of the PH-KR FTA."
-  },
-  "134": {
-    "question": "When the Tariff Commission needed Bureau of Customs import data for a classification study, what was the Bureau's obligation?",
-    "choices": {
-      "A": "May decline if confidential.",
-      "B": "May assist only upon presidential directive.",
-      "C": "Expected to fully cooperate when requested by the Commission.",
-      "D": "May charge a fee before sharing information."
-    },
-    "correct": "C",
-    "reason": "Government agencies are expected to fully cooperate and provide assistance when requested by the Tariff Commission under CMTA."
-  },
-  "135": {
-    "question": "Comparing WTO and APEC, which statement differentiates them?",
-    "choices": {
-      "A": "WTO uses 'Member Economies'; APEC uses 'Member States'.",
-      "B": "WTO created GSP; APEC created ATIGA.",
-      "C": "WTO's top body is summit; APEC's is ministerial conference.",
-      "D": "WTO has binding rules for goods, services, and IP; APEC is voluntary cooperation with no binding obligations."
-    },
-    "correct": "D",
-    "reason": "WTO has legally binding rules covering goods, services, and IP; APEC operates on voluntary cooperation without binding obligations."
-  },
-  "136": {
-    "question": "The Harmonized System Committee updates the HS Convention for new technologies and trade changes. Under which organization does it operate?",
-    "choices": {
-      "A": "World Trade Organization",
-      "B": "World Customs Organization",
-      "C": "Asia Pacific Economic Cooperation",
-      "D": "UNCTAD"
-    },
-    "correct": "B",
-    "reason": "The Harmonized System Committee operates under the World Customs Organization (WCO)."
-  },
-  "137": {
-    "question": "Under which legal provision may domestic manufacturers petition to reduce import duties on certain electronic components to boost local production?",
-    "choices": {
-      "A": "Section 1609 of the CMTA",
-      "B": "Section 1611 of the CMTA",
-      "C": "Section 1608 of the CMTA",
-      "D": "Section 1100 of the CMTA"
-    },
-    "correct": "C",
-    "reason": "A domestic petition to reduce import duties for general welfare/local-production reasons (without a foreign trade agreement involved) falls under Section 1608's general Flexible Clause power to reduce existing duty rates, not Section 1609, which specifically concerns duty modifications tied to foreign trade agreements."
-  },
-  "138": {
-    "question": "Under Philippine Civil Service regulations and ethics laws, can the Chairperson of the Tariff Commission appoint a close relative within the prohibited degree of consanguinity/affinity as a research analyst, even if the candidate passed the required Civil Service Examination?",
-    "choices": {
-      "A": "The appointment is invalid because all Commission employees must be appointed directly by the President.",
-      "B": "The appointment is valid because the applicant passed the qualifying examination and meets all statutory requirements.",
-      "C": "The appointment is subject to mandatory prior approval from the Department of Finance.",
-      "D": "The appointment is invalid because it violates statutory restrictions against nepotism."
-    },
-    "correct": "D",
-    "reason": "Nepotism rules under Civil Service law apply to appointments within the 3rd degree of consanguinity/affinity made by the appointing authority."
-  },
-  "139": {
-    "question": "Which international multilateral treaty, enforced in February 2017 under the WTO framework, focuses on expediting the movement, release, and clearance of goods in transit?",
-    "choices": {
-      "A": "Revised Kyoto Convention",
-      "B": "Trade Facilitation Agreement",
-      "C": "Agreement on Agriculture",
-      "D": "Information Technology Agreement"
-    },
-    "correct": "B",
-    "reason": "The WTO Trade Facilitation Agreement (TFA) entered into force on Feb 22, 2017."
-  },
-  "140": {
-    "question": "In the ASEAN Harmonized Tariff Nomenclature (AHTN) 2022 edition, which of the following code representations indicates a different structural level (number of dashes) in the tariff hierarchy compared to the others?",
-    "choices": {
-      "A": "2106.90.11",
-      "B": "8412.90.90",
-      "C": "3401.19.10",
-      "D": "9402.10.30.100"
-    },
-    "correct": "D",
-    "reason": "AHTN codes have 8 digits in three dot-separated groups. 9402.10.30.100 carries an additional 3-digit Philippine national subheading (11 digits, four groups), so it differs in structural level from the others."
-  },
-  "141": {
-    "question": "Under the Philippines' Tariff Reform Program (TRP), which specific tariff rate mechanism is regularly evaluated and adjusted to keep pace with emerging global trade trends?",
-    "choices": {
-      "A": "ATIGA rate of duty",
-      "B": "Most Favoured Nation (MFN) rate of duty",
-      "C": "Rates under preferential agreements other than ATIGA",
-      "D": "Special rates under the Jewelry Industry Development Act"
-    },
-    "correct": "B",
-    "reason": "The Tariff Reform Program routinely reviews and modifies Most-Favoured-Nation (MFN) tariff rates."
-  },
-  "142": {
-    "question": "Which foundational document, signed on November 20, 2007, by all ten ASEAN Member States, established the legal personality and institutional framework of ASEAN?",
-    "choices": {
-      "A": "ASEAN Trade Facilitation Framework",
-      "B": "ASEAN Charter",
-      "C": "ASEAN Concord II",
-      "D": "ASEAN Economic Community Blueprint 2025"
-    },
-    "correct": "B",
-    "reason": "The ASEAN Charter provided ASEAN with a legal personality and structural rules."
-  },
-  "143": {
-    "question": "What specific category of trade disputes falls under the independent adjudicative jurisdiction of the Tariff Commission?",
-    "choices": {
-      "A": "Tariff classification dispute appeals",
-      "B": "Trade remedy cases (Anti-Dumping, Safeguards, Countervailing)",
-      "C": "Advance rulings on rules of origin",
-      "D": "Customs valuation disputes"
-    },
-    "correct": "B",
-    "reason": "The Tariff Commission acts as an independent adjudicative body for trade remedies (anti-dumping, countervailing, safeguards)."
-  },
-  "144": {
-    "question": "Which instrument adopted during the 21st AFTA Council Meeting in 2007 allows ASEAN Member States to request a temporary waiver regarding tariff commitments on rice and sugar?",
-    "choices": {
-      "A": "Protocol to Provide Special Consideration for Rice and Sugar",
-      "B": "Agreement on Rice and Sugar Trade",
-      "C": "Agreement on Agricultural Safeguards",
-      "D": "Protocol on Derogation of Obligations for Rice and Sugar"
-    },
-    "correct": "A",
-    "reason": "The Protocol to Provide Special Consideration for Rice and Sugar allowed temporary waivers under CEPT/ATIGA."
-  },
-  "145": {
-    "question": "Which comprehensive ASEAN agreement, signed in 2009 and in force since 2010, eliminated intra-regional tariffs and non-tariff barriers to achieve the seamless flow of goods across member nations?",
-    "choices": {
-      "A": "ASEAN Community Act",
-      "B": "ASEAN Free Trade Area Agreement",
-      "C": "ASEAN Trade in Goods Agreement (ATIGA)",
-      "D": "ASEAN Charter"
-    },
-    "correct": "C",
-    "reason": "ATIGA is the comprehensive agreement establishing duty-free trade and non-tariff barrier elimination across ASEAN."
-  },
-  "146": {
-    "question": "What is the supreme policy-making organ in ASEAN, consisting of the Heads of State or Government of member nations?",
-    "choices": {
-      "A": "ASEAN Council",
-      "B": "ASEAN Economic Leaders Meeting",
-      "C": "ASEAN Coordinating Council",
-      "D": "ASEAN Summit"
-    },
-    "correct": "D",
-    "reason": "The ASEAN Summit (Heads of State/Government) is the supreme decision-making body."
-  },
-  "147": {
-    "question": "Which international environmental treaty regulates trade in endangered species of wild fauna and flora to prevent commercial overexploitation?",
-    "choices": {
-      "A": "Stockholm Convention",
-      "B": "CITES",
-      "C": "Rotterdam Convention",
-      "D": "Basel Convention"
-    },
-    "correct": "B",
-    "reason": "CITES regulates international commercial trade in endangered species."
-  },
-  "148": {
-    "question": "Under which preferential trade agreement can goods produced in China and imported into Australia enjoy preferential tariff treatment?",
-    "choices": {
-      "A": "ACFTA",
-      "B": "AANZFTA",
-      "C": "RCEP",
-      "D": "Both B and C"
-    },
-    "correct": "C",
-    "reason": "AANZFTA is limited to ASEAN, Australia, and New Zealand - China is not a party to it. Among the choices, only RCEP (which includes both China and Australia) provides a shared preferential framework for China-Australia trade."
-  },
-  "149": {
-    "question": "What is the highest decision-making assembly of the World Trade Organization (WTO), responsible for directing political guidance and structural policy?",
-    "choices": {
-      "A": "Ministerial Conference",
-      "B": "General Council",
-      "C": "Summit of Member States",
-      "D": "Quadrennial Conference"
-    },
-    "correct": "A",
-    "reason": "The Ministerial Conference is the top decision-making organ of the WTO."
-  },
-  "150": {
-    "question": "Concluded during the Uruguay Round, which WTO agreement established multilateral rules for market access, domestic support, and export subsidies for agricultural commodities (HS Chapters 1–24)?",
-    "choices": {
-      "A": "Non-Agricultural Market Access Agreement",
-      "B": "Agricultural Trading System Agreement",
-      "C": "Agricultural Products Trade Facilitation Agreement",
-      "D": "Agreement on Agriculture"
-    },
-    "correct": "D",
-    "reason": "The WTO Agreement on Agriculture (AoA) covers HS 1–24 (excluding fish)."
-  },
-  "151": {
-    "question": "In the Harmonized System nomenclature, under which Chapter are plastic hairbrushes and combs categorized based on their material and function?",
-    "choices": {
-      "A": "Chapter 39 (Plastics and articles thereof)",
-      "B": "Chapter 96 (Miscellaneous manufactured articles)",
-      "C": "Chapter 97 (Works of art and antiques)",
-      "D": "Chapter 65 (Headgear and parts thereof)"
-    },
-    "correct": "B",
-    "reason": "Combs and hairbrushes fall under HS Chapter 96 (Heading 9615)."
-  },
-  "152": {
-    "question": "Under which international body does the Harmonized System Committee operate to maintain, update, and interpret the HS Convention?",
-    "choices": {
-      "A": "World Trade Organization",
-      "B": "World Customs Organization",
-      "C": "Asia-Pacific Economic Cooperation",
-      "D": "UNCTAD"
-    },
-    "correct": "B",
-    "reason": "The HS Committee functions under the World Customs Organization (WCO)."
-  },
-  "153": {
-    "question": "Since both the Philippines and Thailand are Contracting Parties to the HS Convention, up to what numerical digit level must both countries maintain identical tariff classifications?",
-    "choices": {
-      "A": "6-digit Subheading level",
-      "B": "11-digit National Subheading level",
-      "C": "4-digit Heading level",
-      "D": "8-digit Regional Subheading level"
-    },
-    "correct": "A",
-    "reason": "HS Contracting Parties must align classification up to the 6-digit Subheading level."
-  },
-  "154": {
-    "question": "Under the ASEAN Industrial Cooperation (AICO) Scheme, what document issued by the ASEAN Secretariat certifies an enterprise's eligibility for preferential tariff privileges?",
-    "choices": {
-      "A": "Certificate of Origin",
-      "B": "AICO Form",
-      "C": "Certificate of Eligibility",
-      "D": "AICO Certificate"
-    },
-    "correct": "C",
-    "reason": "AICO eligibility is validated via an official Certificate of Eligibility from the ASEAN Secretariat."
-  },
-  "155": {
-    "question": "Suppose Viet Nam places propellant powders (HS 36.01) in its ATIGA Schedule H (General Exceptions). Can a Philippine importer use a valid e-Form D from Viet Nam to claim ATIGA preferential tariffs on this commodity?",
-    "choices": {
-      "A": "Yes, because the goods originate in an ASEAN member state.",
-      "B": "Yes, provided the goods are accompanied by a valid e-Form D.",
-      "C": "No, goods listed under Schedule H are excluded from ATIGA preferential tariff concessions.",
-      "D": "No, because Viet Nam is classified under CLMV transitional rules."
-    },
-    "correct": "C",
-    "reason": "Items on Schedule H (General Exceptions) are excluded from ATIGA tariff reduction/elimination, so the MFN rate applies even with a valid e-Form D."
-  },
-  "156": {
-    "question": "Which of the following is NOT an established criterion for admitting new member states into ASEAN?",
-    "choices": {
-      "A": "Geographical location in the East Asia region",
-      "B": "Formal recognition by all existing ASEAN Member States",
-      "C": "Ability and willingness to perform membership obligations",
-      "D": "Agreement to be bound by the ASEAN Charter"
-    },
-    "correct": "A",
-    "reason": "ASEAN membership requires geographical location in Southeast Asia, not East Asia."
-  },
-  "157": {
-    "question": "Which law, effective March 5, 2019, replaced quantitative import restrictions on rice with tariffs and amended RA 8178?",
-    "choices": {
-      "A": "Anti-Quantitative Restriction Act of 2019",
-      "B": "Rice Quantitative Restrictions Act",
-      "C": "Rice Tariffication Law (RA 11203)",
-      "D": "Agricultural Tariffication Act"
-    },
-    "correct": "C",
-    "reason": "Republic Act No. 11203 is the Rice Tariffication Law."
-  },
-  "158": {
-    "question": "Under ATIGA, which product category was excluded by the Philippines from duty elimination?",
-    "choices": {
-      "A": "Arms and ammunitions under Chapter 93 (except Heading 93.07)",
-      "B": "All goods covered under ATIGA without exception",
-      "C": "Radioactive waste materials under Chapter 28",
-      "D": "Scrap metal and industrial waste"
-    },
-    "correct": "A",
-    "reason": "The Philippines retained exclusions under Chapter 93 (arms and ammunitions)."
-  },
-  "159": {
-    "question": "Which digital facility connects National Trade Repositories (NTRs) across ASEAN to provide transparent public access to trade laws and customs tariffs?",
-    "choices": {
-      "A": "ASEAN Charter Portal",
-      "B": "ASEAN Single Window",
-      "C": "ASEAN Trade Database",
-      "D": "ASEAN Trade Repository (ATR)"
-    },
-    "correct": "D",
-    "reason": "The ASEAN Trade Repository (ATR) links national trade portals across member states."
-  },
-  "160": {
-    "question": "To qualify for preferential tariff treatment under ATIGA, which of the following is NOT required?",
-    "choices": {
-      "A": "The product must be included in the Tariff Reduction Schedule of both parties.",
-      "B": "The product must satisfy the applicable Origin Criteria (e.g., Regional Value Content or CTC).",
-      "C": "The product must be categorized under Schedule H of the exporting country.",
-      "D": "The shipment must be accompanied by a valid Proof of Origin (Form D or e-Form D)."
-    },
-    "correct": "C",
-    "reason": "Listing on Schedule H excludes a product from ATIGA benefits."
-  },
-  "161": {
-    "question": "Which Preferential Trade Agreement included an 'Early Harvest Program' to accelerate tariff reductions on agricultural goods in HS Chapters 1 to 8?",
-    "choices": {
-      "A": "AKFTA Agreement",
-      "B": "ACFTA Agreement",
-      "C": "RCEP Agreement",
-      "D": "AIFTA Agreement"
-    },
-    "correct": "B",
-    "reason": "ACFTA introduced an Early Harvest Program for agricultural goods in HS Chapters 1–8."
-  },
-  "162": {
-    "question": "What is the primary structural basis for categorizing the 11 rules in the Incoterms 2020 framework?",
-    "choices": {
-      "A": "Rules that include insurance versus rules that do not",
-      "B": "Rules for export clearance versus rules for import clearance",
-      "C": "Rules for any mode of transport versus rules for sea and inland waterway transport",
-      "D": "Rules for bulk commodities versus rules for containerized cargo"
-    },
-    "correct": "C",
-    "reason": "Incoterms 2020 are divided into rules for Any Mode vs. rules for Sea/Inland Waterway."
-  },
-  "163": {
-    "question": "Which international treaty regulates the transboundary movement and disposal of hazardous wastes?",
-    "choices": {
-      "A": "Paris Convention",
-      "B": "Vienna Convention",
-      "C": "Basel Convention",
-      "D": "Environmental Protection Convention"
-    },
-    "correct": "C",
-    "reason": "The Basel Convention controls transboundary movements of hazardous wastes."
-  },
-  "164": {
-    "question": "Laptops manufactured in the US are imported into the Philippines. Under the Information Technology Agreement (ITA), what is the MFN duty rate for these items under HS Code 8471.30.20?",
-    "choices": {
-      "A": "0% MFN",
-      "B": "3% ATIGA",
-      "C": "5% GSP",
-      "D": "15% MFN"
-    },
-    "correct": "A",
-    "reason": "Under the Information Technology Agreement (ITA), computer hardware carries a 0% MFN duty rate."
-  },
-  "165": {
-    "question": "Under the Incoterms 2020 DAP (Delivered at Place) rule, who bears the risk and expense of unloading cargo at the named destination port or terminal?",
-    "choices": {
-      "A": "Seller",
-      "B": "Buyer",
-      "C": "Carrier",
-      "D": "Freight Forwarder"
-    },
-    "correct": "B",
-    "reason": "Under DAP, the buyer is responsible for unloading cargo at the named destination."
-  },
-  "166": {
-    "question": "What mechanism grants non-reciprocal preferential tariff concessions to eligible developing country exports entering developed economies?",
-    "choices": {
-      "A": "Information Technology Agreement",
-      "B": "Generalized System of Preferences (GSP)",
-      "C": "Preferential Trade Area",
-      "D": "Most Favoured Nation Treatment"
-    },
-    "correct": "B",
-    "reason": "GSP is a non-reciprocal preferential arrangement granted by developed nations to developing countries."
-  },
-  "167": {
-    "question": "ASEAN Chairmanship rotates annually in alphabetical order of member states' English names. Malaysia chaired in 2025. Which Member State was next in line under this rule?",
-    "choices": {
-      "A": "Philippines",
-      "B": "Lao PDR",
-      "C": "Myanmar",
-      "D": "Brunei Darussalam"
-    },
-    "correct": "C",
-    "reason": "Under the alphabetical rotation, Myanmar follows Malaysia (although Myanmar later yielded its turn, so the Philippines chairs in 2026)."
-  },
-  "168": {
-    "question": "Under Section 1102 of the CMTA, which agency issues binding Advance Rulings on Rules of Origin?",
-    "choices": {
-      "A": "Tariff Commission",
-      "B": "Department of Finance",
-      "C": "Bureau of Export Trade Promotion",
-      "D": "Bureau of Customs"
-    },
-    "correct": "D",
-    "reason": "Advance Rulings on Rules of Origin are issued by the Bureau of Customs under CMTA Section 1102."
-  },
-  "169": {
-    "question": "Which geographical areas of the Philippines are integrated into the BIMP-EAGA sub-regional cooperation initiative?",
-    "choices": {
-      "A": "Mindoro and Zamboanga",
-      "B": "Scarborough Shoal and Spratly Islands",
-      "C": "Mindanao and Palawan",
-      "D": "General Santos and Zamboanga City"
-    },
-    "correct": "C",
-    "reason": "Mindanao and Palawan are the designated Philippine territories in BIMP-EAGA."
-  },
-  "170": {
-    "question": "In the Incoterms 2020 update, which trade rule replaced DAT (Delivered at Terminal) to reflect delivery at any location where goods are unloaded?",
-    "choices": {
-      "A": "FCA",
-      "B": "CIF",
-      "C": "EXW",
-      "D": "DPU"
-    },
-    "correct": "D",
-    "reason": "Incoterms 2020 replaced DAT with DPU (Delivered at Place Unloaded)."
-  },
-  "171": {
-    "question": "Which of the following is classified as a direct tariff measure rather than a Non-Tariff Measure (NTM)?",
-    "choices": {
-      "A": "Increasing the statutory MFN rate of duty on imported finished goods",
-      "B": "Implementing Sanitary and Phytosanitary (SPS) restrictions",
-      "C": "Enforcing trade remedy anti-dumping duties",
-      "D": "Imposing special import quota allocations"
-    },
-    "correct": "A",
-    "reason": "Modifying MFN rates is a direct tariff measure; SPS and quotas are non-tariff measures."
-  },
-  "172": {
-    "question": "Which international environmental treaty focuses on restricting or eliminating the production and release of Persistent Organic Pollutants (POPs)?",
-    "choices": {
-      "A": "Stockholm Convention",
-      "B": "CITES",
-      "C": "Rotterdam Convention",
-      "D": "Basel Convention"
-    },
-    "correct": "A",
-    "reason": "Stockholm Convention targets Persistent Organic Pollutants (POPs)."
-  },
-  "173": {
-    "question": "Are policy commitments and declarations adopted by APEC Member Economies legally binding treaties under international law?",
-    "choices": {
-      "A": "Yes, all APEC agreements are legally binding treaties.",
-      "B": "Yes, but only when ratified by a majority of member parliaments.",
-      "C": "No, APEC operates on voluntary, non-binding commitments based on consensus.",
-      "D": "No, unless enforced by the UN Security Council."
-    },
-    "correct": "C",
-    "reason": "APEC commitments are non-binding and implemented voluntarily through consensus."
-  },
-  "174": {
-    "question": "How is the term 'Tariffication' defined in WTO multilateral agreements?",
-    "choices": {
-      "A": "Replacing non-tariff barriers (like import quotas) with equivalent tariff rates",
-      "B": "Gradually reducing customs duties on industrial machinery",
-      "C": "Eliminating all border charges on agricultural goods",
-      "D": "Standardizing valuation rules across developing nations"
-    },
-    "correct": "A",
-    "reason": "Tariffication is the conversion of non-tariff import restrictions into ad valorem or specific tariffs."
-  },
-  "175": {
-    "question": "Within the BIMP-EAGA institutional setup, which entity represents private sector commercial interests?",
-    "choices": {
-      "A": "BIM-EAGA Summit",
-      "B": "EAGA SOMM",
-      "C": "BIMP-EAGA Facilitation Center",
-      "D": "BIMP-EAGA Business Council (BEBC)"
-    },
-    "correct": "D",
-    "reason": "The BIMP-EAGA Business Council (BEBC) represents private sector trade interests."
-  },
-  "176": {
-    "question": "The adoption of the ASEAN Harmonized Tariff Nomenclature (AHTN) was instituted under which agreement?",
-    "choices": {
-      "A": "AHTN Protocol",
-      "B": "ASEAN Charter",
-      "C": "ASEAN Agreement on Customs",
-      "D": "ATIGA Agreement"
-    },
-    "correct": "A",
-    "reason": "The AHTN Protocol established the commitment to adopt a unified regional nomenclature."
-  },
-  "177": {
-    "question": "What is the official ISO 4217 three-letter currency code for the Icelandic Króna in international commercial documents?",
-    "choices": {
-      "A": "ISK",
-      "B": "ICK",
-      "C": "ICD",
-      "D": "ISP"
-    },
-    "correct": "A",
-    "reason": "ISK is the ISO code for the Icelandic Króna."
-  },
-  "178": {
-    "question": "What fundamental framework is codified in the ASEAN Charter?",
-    "choices": {
-      "A": "ASEAN's norms, legal rules, structural organs, and shared operational values",
-      "B": "ASEAN's joint military defense strategies",
-      "C": "ASEAN's preferential tariff schedules",
-      "D": "ASEAN's environmental protection directives"
-    },
-    "correct": "A",
-    "reason": "The ASEAN Charter codifies ASEAN rules, values, and structural framework."
-  },
-  "179": {
-    "question": "What is the preliminary procedural step when resolving interpretation disputes under the AHTN framework?",
-    "choices": {
-      "A": "Refer the dispute directly to the ASEAN Directors-General of Customs",
-      "B": "Consultations to resolve the matter amicably between the affected Member States",
-      "C": "Elevate the issue to the ASEAN Finance Ministers",
-      "D": "Request a final decision from the ASEAN Summit"
-    },
-    "correct": "B",
-    "reason": "Initial classification disputes under AHTN must undergo bilateral consultation."
-  },
-  "180": {
-    "question": "Which of the following is NOT one of APEC's three primary policy pillars?",
-    "choices": {
-      "A": "Trade and Investment Liberalization",
-      "B": "Business Facilitation",
-      "C": "Economic and Technical Cooperation (ECOTECH)",
-      "D": "Harmonization of National Legal Codes"
-    },
-    "correct": "D",
-    "reason": "The three pillars are Trade/Investment Liberalization, Business Facilitation, and ECOTECH."
-  },
-  "181": {
-    "question": "Which two principles form the core non-discrimination framework of the multilateral trading system under the WTO?",
-    "choices": {
-      "A": "Most-Favoured-Nation (MFN) Treatment and National Treatment",
-      "B": "Preferential Tariffs and Regional Value Content",
-      "C": "Fair Competition and Quantitative Protection",
-      "D": "Reciprocal Waivers and Standardized Clearances"
-    },
-    "correct": "A",
-    "reason": "MFN and National Treatment are the cornerstone non-discrimination principles of the WTO."
-  },
-  "182": {
-    "question": "An exporter in Davao sells abaca fiber under FOB Davao terms (Incoterms 2020). Cargo is damaged during loading operations before being placed on board the vessel. Who bears the financial loss?",
-    "choices": {
-      "A": "The buyer, because risk transfers when goods arrive at the port.",
-      "B": "The seller, because risk transfers only when goods are safely loaded on board the vessel.",
-      "C": "The ocean carrier, as default custodian.",
-      "D": "Shared equally between buyer and seller."
-    },
-    "correct": "B",
-    "reason": "Under FOB, risk transfers to the buyer only after cargo is safely loaded on board the vessel."
-  },
-  "183": {
-    "question": "During their term of office, can a Tariff Commissioner accept paid consulting work from a private logistics firm that imports commercial goods?",
-    "choices": {
-      "A": "Yes, provided the income does not exceed official government salary.",
-      "B": "Yes, because private consulting is outside official duty hours.",
-      "C": "No, it violates prohibitions against engaging in private professions affected by Commission functions.",
-      "D": "No, unless cleared by the Secretary of Finance."
-    },
-    "correct": "C",
-    "reason": "Public officers are barred from engaging in private professions affected by their agency's regulatory functions."
-  },
-  "184": {
-    "question": "Which international treaty mandates that Contracting Parties base their customs tariffs on the Harmonized System Nomenclature?",
-    "choices": {
-      "A": "General Agreement on Tariffs and Trade",
-      "B": "AHTN Protocol",
-      "C": "International Convention on the Harmonized Commodity Description and Coding System (HS Convention)",
-      "D": "ASEAN Free Trade Agreements"
-    },
-    "correct": "C",
-    "reason": "The HS Convention requires contracting parties to align national tariff lines with the HS nomenclature."
-  },
-  "185": {
-    "question": "An importer receives electronics under DDP Manila Warehouse terms. Customs assesses unexpected administrative fees and duty surcharges at clearance. Who pays these costs?",
-    "choices": {
-      "A": "The buyer must pay all post-arrival charges.",
-      "B": "The seller must pay all import duties, taxes, and clearance costs up to the named destination.",
-      "C": "Surcharges are split 50/50.",
-      "D": "The carrier pays under insurance indemnity."
-    },
-    "correct": "B",
-    "reason": "Under DDP, the seller assumes all costs, taxes, duties, and risks up to delivery at destination."
-  },
-  "186": {
-    "question": "How does UNCTAD support developing nations in reaching the 2030 Sustainable Development Goals?",
-    "choices": {
-      "A": "Implementing trade and development programs and providing policy analysis",
-      "B": "Financing regional peacekeeping operations",
-      "C": "Standardizing space exploration tariffs",
-      "D": "Managing bilateral customs disputes"
-    },
-    "correct": "A",
-    "reason": "UNCTAD supports SDGs through technical cooperation, trade policy, and research."
-  },
-  "187": {
-    "question": "Which authority issues Form A Certificates of Origin for preferential treatment under GSP schemes?",
-    "choices": {
-      "A": "Designated issuing authorities in the beneficiary exporting country",
-      "B": "Customs authorities of the importing country",
-      "C": "UNCTAD Secretariat",
-      "D": "World Trade Organization"
-    },
-    "correct": "A",
-    "reason": "Form A Certificates of Origin are issued by designated authorities in beneficiary exporting nations."
-  },
-  "188": {
-    "question": "Which four nations form the BIMP-EAGA sub-regional growth area?",
-    "choices": {
-      "A": "Brunei, Indonesia, Malaysia, and the Philippines",
-      "B": "Brunei, India, Malaysia, and Pakistan",
-      "C": "Brunei, Indonesia, Myanmar, and the Philippines",
-      "D": "Bangladesh, India, Myanmar, and the Philippines"
-    },
-    "correct": "A",
-    "reason": "BIMP-EAGA consists of Brunei, Indonesia, Malaysia, and the Philippines."
-  },
-  "189": {
-    "question": "Which of the following is NOT a strategic pillar of BIMP-EAGA Vision 2025?",
-    "choices": {
-      "A": "Tourism Pillar",
-      "B": "Infrastructure Pillar",
-      "C": "Connectivity Pillar",
-      "D": "Food Basket Pillar"
-    },
-    "correct": "B",
-    "reason": "BIMP-EAGA Vision 2025 has four pillars: Connectivity, Food Basket, Tourism and Environment. Infrastructure is not a separate pillar."
-  },
-  "190": {
-    "question": "Which of the following does NOT grant preferential tariff concessions for goods exported from Viet Nam into the Philippines?",
-    "choices": {
-      "A": "Generalized System of Preferences (GSP)",
-      "B": "RCEP",
-      "C": "ATIGA",
-      "D": "Both RCEP and ATIGA"
-    },
-    "correct": "A",
-    "reason": "GSP is non-reciprocal and granted by developed donor countries to developing countries; Viet Nam and the Philippines trade under ATIGA and RCEP."
-  },
-  "191": {
-    "question": "Under the Philippines-Japan Economic Partnership Agreement (PJEPA), which products were excluded from tariff elimination?",
-    "choices": {
-      "A": "Rice and Sugar",
-      "B": "Rice and Salt",
-      "C": "Rice and Corn",
-      "D": "Iron and Steel"
-    },
-    "correct": "A",
-    "reason": "Rice and sugar were sensitive agricultural exclusions under PJEPA."
-  },
-  "192": {
-    "question": "A company buys fertilizer under CFR Cebu Port (Incoterms 2020). Cargo is damaged at sea due to a typhoon, and no marine insurance was obtained. Who bears the financial loss?",
-    "choices": {
-      "A": "The seller, because insurance was not arranged.",
-      "B": "The buyer, because risk transferred to the buyer once the goods were loaded on board at the origin port.",
-      "C": "The ocean carrier, under automatic liability.",
-      "D": "Both parties share the loss equally."
-    },
-    "correct": "B",
-    "reason": "Under CFR, risk transfers to the buyer upon loading on board at origin; insurance is the buyer's option/risk."
-  },
-  "193": {
-    "question": "Local manufacturers request a temporary reduction in import duties on electronic components to maintain factory operations. Under which provision of the CMTA can this petition be filed?",
-    "choices": {
-      "A": "Section 1609 of the CMTA",
-      "B": "Section 1611 of the CMTA",
-      "C": "Section 1608 of the CMTA (Flexible Clause)",
-      "D": "Section 1100 of the CMTA"
-    },
-    "correct": "C",
-    "reason": "Section 1608 of the CMTA is the Flexible Clause provision."
-  },
-  "194": {
-    "question": "Iron ore is transported from a mining site to the Port of Surigao and placed on the pier apron alongside the vessel. Transport and ocean freight are paid by the importer. Which Incoterm 2020 rule applies?",
-    "choices": {
-      "A": "EXW Surigao",
-      "B": "FOB Surigao",
-      "C": "FAS Surigao",
-      "D": "CFR Xiamen"
-    },
-    "correct": "C",
-    "reason": "FAS (Free Alongside Ship) applies when goods are placed alongside the vessel at the named origin port."
-  },
-  "195": {
-    "question": "A furniture manufacturer in Laguna sells sofa beds to a buyer in London. The buyer wants the seller to handle transport to the port, while the seller wants to minimize transport risk once goods are handed to the carrier. Which Incoterm 2020 fits best?",
-    "choices": {
-      "A": "FCA San Pablo City",
-      "B": "EXW London",
-      "C": "EXW San Pablo City",
-      "D": "DDP London"
-    },
-    "correct": "A",
-    "reason": "FCA allows the seller to deliver goods cleared for export to the carrier at the origin point."
-  },
-  "196": {
-    "question": "When the ASEAN-India Trade in Goods Agreement (AIFTA) entered into force, what did the signing parties agree NOT to pursue in the goods sector?",
-    "choices": {
-      "A": "Tariff Elimination Schedules",
-      "B": "Trade in Services Negotiations",
-      "C": "Early Harvest Programme",
-      "D": "Conformity Assessment Procedures"
-    },
-    "correct": "C",
-    "reason": "AIFTA did not include an Early Harvest Programme in its trade in goods framework."
-  },
-  "197": {
-    "question": "Which agricultural items did India place under the 'Special Products' category (also treated as highly sensitive) under AIFTA?",
-    "choices": {
-      "A": "Crude and refined palm oil, coffee, black tea, and pepper",
-      "B": "Wheat, rice, and corn",
-      "C": "Live animals and fresh meat",
-      "D": "Fertilizers and pesticides"
-    },
-    "correct": "A",
-    "reason": "AIFTA TIG Annex 1 defines Special Products as India's crude and refined palm oil, coffee, black tea and pepper."
-  },
-  "198": {
-    "question": "An importer brings machinery into the Philippines from Germany (a non-FTA partner). Which tariff schedule applies?",
-    "choices": {
-      "A": "ASEAN Preferential Tariff Schedule",
-      "B": "Generalized System of Preferences Schedule",
-      "C": "Most Favoured Nation (MFN) Tariff Schedule",
-      "D": "Common Effective Preferential Tariff Schedule"
-    },
-    "correct": "C",
-    "reason": "Imports from non-FTA WTO countries enter under Most-Favoured-Nation (MFN) rates."
-  },
-  "199": {
-    "question": "What legal concept best describes executive authority under the Flexible Clause (Section 1608 CMTA) to adjust tariffs or import quotas for economic protection?",
-    "choices": {
-      "A": "Emergency powers under the Constitution",
-      "B": "Delegated legislative authority exercised by the President upon recommendation of the NEDA (now DEPDev), after Tariff Commission investigation",
-      "C": "Autonomous police power of the Bureau of Customs",
-      "D": "Executive order subject to Supreme Court approval"
-    },
-    "correct": "B",
-    "reason": "The Flexible Clause is a delegated legislative power exercised by the President upon NEDA recommendation, subject to the limits in Sec. 1608."
-  },
-  "200": {
-    "question": "Cargo arrives under DPU terms at Cebu port. The buyer delays taking delivery, accumulating port storage fees after unloading. Who is liable for these storage costs?",
-    "choices": {
-      "A": "The seller must pay storage fees until pickup.",
-      "B": "The ocean carrier pays under terminal agreements.",
-      "C": "The buyer pays storage fees incurred after unloading is complete.",
-      "D": "Storage costs are split equally."
-    },
-    "correct": "C",
-    "reason": "Under DPU, seller's obligation ends upon unloading; subsequent demurrage/storage is borne by the buyer."
-  },
-  "201": {
-    "question": "Under AANZFTA, which product category is subject to tariff rate quotas or sensitive exceptions?",
-    "choices": {
-      "A": "Crude palm oil and black tea",
-      "B": "Rice, sugar, and specified swine/steel products",
-      "C": "Salt and mineral water",
-      "D": "Live animals and seafood"
-    },
-    "correct": "B",
-    "reason": "Sensitive agricultural and industrial goods like rice and sugar are retained under tariff quotas or exclusions."
-  },
-  "202": {
-    "question": "Which administrative body manages daily operational support within the BIMP-EAGA framework?",
-    "choices": {
-      "A": "BIMP-EAGA Facilitation Center / National Secretariats",
-      "B": "BIMP-EAGA Business Council",
-      "C": "ASEAN Secretariat",
-      "D": "BIMP Ministerial Council"
-    },
-    "correct": "A",
-    "reason": "Operational support is directed by the BIMP-EAGA Facilitation Center and National Secretariats."
-  },
-  "203": {
-    "question": "Which statement correctly contrasts the scope of the WCO and ASEAN?",
-    "choices": {
-      "A": "WCO focuses on technical customs procedures globally; ASEAN is a regional economic community with broader policy integration.",
-      "B": "WCO handles trade disputes; ASEAN manages tariff classification exclusively.",
-      "C": "WCO applies only to European nations; ASEAN is global.",
-      "D": "WCO is an organ of the UN; ASEAN is a commercial corporate entity."
-    },
-    "correct": "A",
-    "reason": "WCO is a global technical customs body; ASEAN is a regional economic community."
-  },
-  "204": {
-    "question": "Before the President can exercise Flexible Clause powers to adjust import duties on agricultural products, which agency must conduct public hearings?",
-    "choices": {
-      "A": "Department of Agriculture",
+      "A": "Department of Finance",
       "B": "Tariff Commission",
       "C": "Bureau of Customs",
       "D": "Department of Trade and Industry"
     },
     "correct": "B",
-    "reason": "The Tariff Commission must conduct investigation and public hearings before flexible tariff changes."
+    "reason": "These rates are subject to periodic investigation by the Tariff Commission and may be revised by the President upon the recommendation of NEDA (now DEPDev)."
   },
-  "205": {
-    "question": "Which Flexible Clause action under CMTA Sec. 1608 does NOT require a prior Tariff Commission investigation and public hearing?",
+  "75": {
+    "question": "Under EO 105 (2025), the MFN rate on rice from 1 January 2026 moves with international prices. Within what range must it stay?",
     "choices": {
-      "A": "Increasing the duty on a commodity to 80% ad valorem",
-      "B": "Imposing an additional duty of 10% ad valorem on all imports",
-      "C": "Establishing an import quota on a commodity",
-      "D": "Reducing the duty on a commodity"
-    },
-    "correct": "B",
-    "reason": "Sec. 1608(b) requires a Tariff Commission investigation and public hearings before NEDA's recommendation, except in the imposition of an additional duty not exceeding 10% ad valorem."
-  },
-  "206": {
-    "question": "During a dumping investigation, the Tariff Commission issues a subpoena duces tecum for financial documents, but the respondent firm refuses to comply. What action may be taken?",
-    "choices": {
-      "A": "The refusal is valid because business records are private.",
-      "B": "The Commission may request judicial enforcement or proceed based on best information available.",
-      "C": "The Commission must dismiss the investigation.",
-      "D": "The Commission must seek an order directly from the President."
-    },
-    "correct": "B",
-    "reason": "The Commission can apply for court enforcement of subpoenas or render findings based on facts available."
-  },
-  "207": {
-    "question": "How do the operational mechanisms of the WTO and APEC differ?",
-    "choices": {
-      "A": "WTO relies on legally binding agreements and dispute settlement; APEC operates on voluntary, non-binding consensus.",
-      "B": "WTO is regional; APEC is global.",
-      "C": "WTO has no decision-making body; APEC passes international laws.",
-      "D": "WTO applies only to agriculture; APEC applies only to technology."
+      "A": "15% to 35%",
+      "B": "20% to 50%",
+      "C": "5% to 25%",
+      "D": "10% to 30%"
     },
     "correct": "A",
-    "reason": "WTO has binding dispute mechanisms; APEC operates on voluntary consensus."
+    "reason": "EO 105 adjusts the rate in steps of 5 percentage points as international rice prices move, never below 15% or above 35%."
   },
-  "208": {
-    "question": "What legal authority permits the Tariff Commission to require sworn price statements during trade remedy investigations?",
+  "76": {
+    "question": "Imported goods with a dutiable value of PHP 800,000 are not marked with their country of origin, and no exception applies. How much marking duty is due?",
     "choices": {
-      "A": "Statutory investigatory powers under CMTA Section 1606",
-      "B": "Department of Finance Order No. 10",
-      "C": "Bureau of Customs Administrative Order",
-      "D": "Presidential Decree No. 1"
-    },
-    "correct": "A",
-    "reason": "Statutory investigatory authority under Section 1606 of the CMTA empowers the Commission."
-  },
-  "209": {
-    "question": "Which of the following is NOT required to claim preferential rates under AJCEPA?",
-    "choices": {
-      "A": "Product originating under applicable Rules of Origin",
-      "B": "Valid Certificate of Origin (Form AJ)",
-      "C": "Product is listed in the importing Party's Exclusion List",
-      "D": "Direct consignment to the destination port"
+      "A": "PHP 80,000",
+      "B": "PHP 8,000",
+      "C": "PHP 40,000",
+      "D": "PHP 400,000"
     },
     "correct": "C",
-    "reason": "Goods on a Party's Exclusion List are excluded from tariff concessions; being on that list is not a requirement for preference (it disqualifies the good). Origin, a valid Form AJ and direct consignment are required."
+    "reason": "CMTA Sec. 710 imposes a marking duty of 5% of dutiable value: PHP 800,000 x 5%."
   },
-  "210": {
-    "question": "If the President issues an executive order raising tariff rates on imported sugar to 120% ad valorem under Section 1608 of the CMTA, is this order valid?",
+  "77": {
+    "question": "An importer is duly notified to mark its goods but fails to do so. After how many days is the failure treated as abandonment?",
     "choices": {
-      "A": "Valid, because the President has unlimited tariff discretion.",
-      "B": "Invalid, because statutory flexible clause adjustments cannot exceed 100% ad valorem.",
-      "C": "Valid, provided Congress approves within 60 days.",
-      "D": "Invalid, because only the Department of Agriculture can set sugar duties."
+      "A": "60 days",
+      "B": "30 days",
+      "C": "15 days",
+      "D": "45 days"
     },
     "correct": "B",
-    "reason": "Under Section 1608 CMTA, executive flexible tariff increases are statutorily capped at 100% ad valorem."
+    "reason": "CMTA Sec. 710(E): failure or refusal to mark within 30 days after due notice constitutes abandonment."
   },
-  "211": {
-    "question": "Under FOB terms, cargo falls from a crane harness into the water during loading before crossing the ship's rail. Who bears the financial loss?",
+  "78": {
+    "question": "Which imported goods may be excepted from marking under CMTA Sec. 710?",
     "choices": {
-      "A": "The buyer, because the ship was docked.",
-      "B": "The seller, because risk transfers only after goods are safely loaded on board.",
-      "C": "The ocean carrier automatically.",
-      "D": "Both parties split the loss."
-    },
-    "correct": "B",
-    "reason": "Under FOB, risk transfers only after goods are loaded on board; dropped cargo before loading remains seller's risk."
-  },
-  "212": {
-    "question": "How does BIMP-EAGA differ from ASEAN?",
-    "choices": {
-      "A": "BIMP-EAGA is a sub-regional cooperation cluster within ASEAN; ASEAN is the overarching regional intergovernmental body.",
-      "B": "BIMP-EAGA has binding legislative powers; ASEAN does not.",
-      "C": "BIMP-EAGA covers all 10 Southeast Asian nations.",
-      "D": "BIMP-EAGA is governed by the WTO."
+      "A": "Goods produced over 20 years before importation",
+      "B": "Goods covered by an invoice written in English",
+      "C": "Goods valued above PHP 50,000 per consignment",
+      "D": "Goods shipped from any ASEAN Member State"
     },
     "correct": "A",
-    "reason": "BIMP-EAGA is a sub-regional cooperation cluster within ASEAN."
+    "reason": "Sec. 710 excepts, among others, goods produced more than 20 years before importation and crude substances."
   },
-  "213": {
-    "question": "How frequently are General Joint Reviews conducted under the Philippines-Japan Economic Partnership Agreement (PJEPA)?",
+  "79": {
+    "question": "Imported crude substances are excepted from being marked themselves. What marking requirement may still apply?",
     "choices": {
-      "A": "Every 2 years",
-      "B": "Every 5 years",
-      "C": "Every 10 years",
-      "D": "Only once"
+      "A": "Their container must show the country of origin",
+      "B": "The goods still pay a 5% marking duty",
+      "C": "None, as goods and containers are both exempt",
+      "D": "Only the commercial invoice must show origin"
     },
-    "correct": "B",
-    "reason": "Joint general reviews of PJEPA occur every 5 years."
+    "correct": "A",
+    "reason": "CMTA Sec. 710(B): when goods are excepted, their container must be marked with the country of origin, subject to the same exceptions."
   },
-  "214": {
-    "question": "Which nation is NOT a preference-giving donor country under Generalized System of Preferences (GSP) schemes?",
+  "80": {
+    "question": "A foreign country discriminates against Philippine commerce. What is the maximum new or additional duty the President may proclaim under CMTA Sec. 714?",
     "choices": {
-      "A": "Japan",
-      "B": "United States",
-      "C": "Uzbekistan",
-      "D": "European Union Member States"
+      "A": "10% ad valorem",
+      "B": "50% ad valorem",
+      "C": "100% ad valorem",
+      "D": "200% ad valorem"
     },
     "correct": "C",
-    "reason": "Uzbekistan is not a GSP preference-giving country."
+    "reason": "Sec. 714 allows new or additional duties of up to 100% ad valorem, without prejudice to ratified international commitments."
   },
-  "215": {
-    "question": "Under Philippine law (RA 4653), which of the following goods is prohibited from commercial importation?",
+  "81": {
+    "question": "After a Sec. 714 proclamation, the foreign country increases its discrimination against Philippine commerce. What further action may the President take?",
     "choices": {
-      "A": "Used clothing (ukay-ukay)",
-      "B": "Industrial plastic raw materials",
-      "C": "Telecommunication equipment",
-      "D": "Organic fertilizer"
-    },
-    "correct": "A",
-    "reason": "RA 4653 prohibits the commercial importation of used clothing (ukay-ukay) and rags; the other choices are not prohibited."
-  },
-  "216": {
-    "question": "Which two highly sensitive agricultural commodities are granted special tariff flexibility under Article 24 of ATIGA?",
-    "choices": {
-      "A": "Rice and Sugar",
-      "B": "Rice and Corn",
-      "C": "Coconut and Bananas",
-      "D": "Wheat and Barley"
-    },
-    "correct": "A",
-    "reason": "Rice and sugar are granted special tariff flexibility under Article 24 of ATIGA."
-  },
-  "217": {
-    "question": "What distinguishes the Generalized System of Preferences (GSP) from Most-Favoured-Nation (MFN) treatment?",
-    "choices": {
-      "A": "GSP provides non-reciprocal preferential tariffs to developing countries; MFN requires equal non-discriminatory treatment among all WTO members.",
-      "B": "GSP applies only to developed nations.",
-      "C": "MFN grants zero tariffs to all agricultural products.",
-      "D": "GSP is a binding treaty enforced by the International Court of Justice."
-    },
-    "correct": "A",
-    "reason": "GSP is non-reciprocal preference for developing states; MFN requires equal non-discriminatory treatment."
-  },
-  "218": {
-    "question": "Which legal protocol amended and modernized trade certification procedures under AANZFTA?",
-    "choices": {
-      "A": "First/Second Protocol Amending the AANZFTA Agreement",
-      "B": "Third Protocol on Trade Facilitation",
-      "C": "AHTN Protocol of 2017",
-      "D": "ASEAN Charter Amendment"
-    },
-    "correct": "A",
-    "reason": "Modernization was achieved via the Protocols Amending the AANZFTA Agreement."
-  },
-  "219": {
-    "question": "If the President modifies import duties (e.g., reduces the rate on a commodity) while Congress is not in session under Section 1608 of the CMTA, when does the executive order take effect?",
-    "choices": {
-      "A": "30 days after promulgation",
-      "B": "Immediately upon signing",
-      "C": "Only after Congress reconvenes and votes on it",
-      "D": "Only after Supreme Court ratification"
-    },
-    "correct": "A",
-    "reason": "Sec. 1608: orders take effect 30 days after promulgation, except an additional duty not exceeding 10% ad valorem, which takes effect at the President's discretion."
-  },
-  "220": {
-    "question": "If the Tariff Commission fails to submit its statutory annual report summarizing its investigations, which legal mandate is violated?",
-    "choices": {
-      "A": "Reporting obligations under CMTA Section 1604",
-      "B": "Customs Administrative Order No. 1-2020",
-      "C": "Civil Service Law Section 5",
-      "D": "NEDA Resolution No. 12"
-    },
-    "correct": "A",
-    "reason": "Reporting mandates are governed by statutory provisions in the CMTA (Section 1604, \"Reports of the Commission\")."
-  },
-  "221": {
-    "question": "What is the statutory obligation of the Bureau of Customs when requested by the Tariff Commission to provide import trade data for an investigation?",
-    "choices": {
-      "A": "The Bureau may decline if data is confidential.",
-      "B": "The Bureau is legally mandated to fully cooperate and furnish required trade documents.",
-      "C": "The Bureau may charge commercial access fees.",
-      "D": "The Bureau needs presidential clearance before sharing data."
-    },
-    "correct": "B",
-    "reason": "The Bureau of Customs is legally obligated to assist and supply trade data to the Tariff Commission."
-  },
-  "222": {
-    "question": "Evaluating how tariff adjustments impact consumer welfare and market competitiveness falls under which official function of the Tariff Commission?",
-    "choices": {
-      "A": "Studying tariff impacts on the domestic economy and consumer welfare",
-      "B": "Enforcement of customs revenue collection",
-      "C": "Cargo re-examination",
-      "D": "Port warehouse management"
-    },
-    "correct": "A",
-    "reason": "Investigating trade impact on domestic welfare and prices is a statutory duty of the Commission."
-  },
-  "223": {
-    "question": "What is required to access tariff rates via the Philippine Tariff Finder (PTF) online database?",
-    "choices": {
-      "A": "A paid annual subscription",
-      "B": "An active internet connection (the portal is freely accessible to the public)",
-      "C": "Accreditation as a licensed Customs Broker",
-      "D": "Prior authorization from the NEDA Board"
-    },
-    "correct": "B",
-    "reason": "The Philippine Tariff Finder is a free, publicly accessible online tool requiring an internet connection."
-  },
-  "224": {
-    "question": "Under AKFTA Annex 2, which tariff classification list contains items exempted from reciprocal tariff concessions?",
-    "choices": {
-      "A": "Normal Track List",
-      "B": "Sensitive List / Highly Sensitive List",
-      "C": "Tariff Rate Quota List",
-      "D": "General Exceptions List"
-    },
-    "correct": "B",
-    "reason": "Annex 2 of AKFTA places excluded goods under Sensitive and Highly Sensitive Lists."
-  },
-  "225": {
-    "question": "In what target year is the bilateral Philippines-South Korea Free Trade Agreement (PH-KR FTA) planned to reach full implementation?",
-    "choices": {
-      "A": "2030",
-      "B": "2028",
-      "C": "2035",
-      "D": "2038"
+      "A": "Impose duties of up to 300% on them",
+      "B": "Suspend imports from all countries",
+      "C": "Forfeit its embassy's shipments",
+      "D": "Exclude its products from importation"
     },
     "correct": "D",
-    "reason": "The Tariff Commission's Philippine Tariff Finder lists 2038 as the date of full implementation of the PH-KR FTA."
+    "reason": "Sec. 714(b) authorizes a further proclamation excluding that country's products, or goods imported in its vessels."
   },
-  "226": {
-    "question": "Which statement correctly contrasts the functional roles of the WCO and the WTO?",
+  "82": {
+    "question": "Under CMTA Sec. 714, which agency must watch for foreign discrimination against Philippine commerce and bring it to the President's attention?",
     "choices": {
-      "A": "WCO administers technical customs standards and classification; WTO oversees international trade rules, market access, and dispute resolution.",
-      "B": "WCO sets global tariff rates; WTO inspects cargo containers.",
-      "C": "WCO is restricted to Asia; WTO is global.",
-      "D": "WCO is an arbitral court; WTO is a private shipping alliance."
-    },
-    "correct": "A",
-    "reason": "WCO manages technical customs administration; WTO manages global trade rules and disputes."
-  },
-  "227": {
-    "question": "How do the institutional governance structures of APEC and UNCTAD differ?",
-    "choices": {
-      "A": "APEC operates via voluntary, non-binding consensus; UNCTAD is a UN organ focused on trade development policy and capacity building.",
-      "B": "APEC passes enforceable international laws; UNCTAD is non-governmental.",
-      "C": "APEC manages currency exchanges; UNCTAD sets sea route regulations.",
-      "D": "APEC is restricted to agricultural policy; UNCTAD handles technology."
-    },
-    "correct": "A",
-    "reason": "APEC is a voluntary consensus forum; UNCTAD is a UN trade and development organ."
-  },
-  "228": {
-    "question": "Which entity serves as the official depositary for the Free Trade Agreement between the EFTA States and the Philippines?",
-    "choices": {
-      "A": "Government of Norway",
-      "B": "ASEAN Secretariat",
-      "C": "World Trade Organization",
-      "D": "Department of Foreign Affairs of the Philippines"
-    },
-    "correct": "A",
-    "reason": "The Government of Norway serves as the official depositary for PH-EFTA, per the Agreement's final provisions."
-  },
-  "229": {
-    "question": "What strategic plan served as the economic roadmap for the ASEAN Economic Community from 2016 through 2025?",
-    "choices": {
-      "A": "AEC Blueprint 2025",
-      "B": "ASEAN Charter",
-      "C": "ASEAN Vision 2020",
-      "D": "Initiative for ASEAN Integration"
-    },
-    "correct": "A",
-    "reason": "AEC Blueprint 2025 guided ASEAN economic integration from 2016 to 2025."
-  },
-  "230": {
-    "question": "Which foundational document officially established ASEAN on August 8, 1967?",
-    "choices": {
-      "A": "Bangkok Declaration (ASEAN Declaration)",
-      "B": "Treaty of Amity and Cooperation",
-      "C": "Bali Concord I",
-      "D": "ASEAN Charter"
-    },
-    "correct": "A",
-    "reason": "The Bangkok Declaration of August 8, 1967, founded ASEAN."
-  },
-  "231": {
-    "question": "Which preferential trading scheme was superseded by the Common Effective Preferential Tariff (CEPT) under AFTA?",
-    "choices": {
-      "A": "Preferential Trading Arrangements (PTA)",
-      "B": "Generalized System of Preferences (GSP)",
-      "C": "AISP Scheme",
-      "D": "Most-Favoured-Nation Clause"
-    },
-    "correct": "A",
-    "reason": "CEPT replaced the earlier Preferential Trading Arrangements (PTA)."
-  },
-  "232": {
-    "question": "Under the ASEAN Integration System of Preferences (AISP), which member countries receive unilateral preferential treatment from more developed ASEAN nations?",
-    "choices": {
-      "A": "CLMV Countries (Cambodia, Lao PDR, Myanmar, Viet Nam)",
-      "B": "Original 5 Member States",
-      "C": "All ASEAN economies equally",
-      "D": "Non-ASEAN trading partners"
-    },
-    "correct": "A",
-    "reason": "AISP grants preferential access to Cambodia, Lao PDR, Myanmar, and Viet Nam (CLMV)."
-  },
-  "233": {
-    "question": "Participating members in APEC are formally designated by what term?",
-    "choices": {
-      "A": "Contracting Parties",
-      "B": "Member Economies",
-      "C": "Sovereign States",
-      "D": "Member Nations"
+      "A": "Department of Foreign Affairs",
+      "B": "Tariff Commission",
+      "C": "Bureau of Customs",
+      "D": "Department of Trade and Industry"
     },
     "correct": "B",
-    "reason": "APEC participants are officially termed 'Member Economies'."
+    "reason": "Sec. 714(e) gives the Commission the duty to ascertain such discrimination, report it and recommend measures."
   },
-  "234": {
-    "question": "According to the 1991 Seoul Declaration, what decision-making rule governs APEC proceedings?",
+  "83": {
+    "question": "The DTI Secretary makes a positive preliminary safeguard determination where delay would cause damage that is hard to repair. What provisional measure may be imposed?",
     "choices": {
-      "A": "Majority rule",
-      "B": "Unanimous voting",
-      "C": "Consensus",
-      "D": "Two-thirds weighted vote"
-    },
-    "correct": "C",
-    "reason": "APEC decisions are adopted strictly by consensus."
-  },
-  "235": {
-    "question": "Under the WTO Uruguay Round Agreement on Agriculture, what primary obligation did the Philippines assume regarding sensitive agricultural products?",
-    "choices": {
-      "A": "Replacing quantitative import restrictions with tariffs (Tariffication)",
-      "B": "Banning all foreign agricultural imports",
-      "C": "Eliminating domestic farm subsidies completely",
-      "D": "Setting export quotas on grain"
-    },
-    "correct": "A",
-    "reason": "The WTO AoA required converting non-tariff import barriers into bound tariffs (Tariffication)."
-  },
-  "236": {
-    "question": "What key tariff measure was instituted under the 1996 WTO Information Technology Agreement (ITA)?",
-    "choices": {
-      "A": "Reduction of MFN duties on tech products to zero (0%)",
-      "B": "Imposition of unified 10% digital taxes",
-      "C": "Capping import volumes on electronics",
-      "D": "Harmonization of customs administrative fees"
-    },
-    "correct": "A",
-    "reason": "ITA 1996 committed participants to completely eliminate duties (0%) on IT hardware."
-  },
-  "237": {
-    "question": "In WTO legal terminology, what mechanism allows a member nation to temporarily deviate from standard GATT/WTO obligations?",
-    "choices": {
-      "A": "Waiver",
-      "B": "Derogation of Duty",
-      "C": "Non-compliance Clause",
-      "D": "Emergency Exception"
-    },
-    "correct": "A",
-    "reason": "A WTO 'Waiver' authorizes temporary deviation from standard obligations."
-  },
-  "238": {
-    "question": "What is the primary objective of the WTO Information Technology Agreement (ITA)?",
-    "choices": {
-      "A": "Eliminating customs duties on information technology products globally",
-      "B": "Standardizing software copyright laws",
-      "C": "Regulating cross-border e-commerce taxation",
-      "D": "Restricting satellite hardware exports"
-    },
-    "correct": "A",
-    "reason": "The primary goal of the ITA is achieving duty-free global trade in IT products."
-  },
-  "239": {
-    "question": "Which multilateral negotiation round established the WTO Agreement on Agriculture?",
-    "choices": {
-      "A": "Uruguay Round",
-      "B": "Doha Round",
-      "C": "Tokyo Round",
-      "D": "Kennedy Round"
-    },
-    "correct": "A",
-    "reason": "The Uruguay Round (1986–1994) established the WTO and the Agreement on Agriculture."
-  },
-  "240": {
-    "question": "What is the long-term objective of the WTO Agreement on Agriculture?",
-    "choices": {
-      "A": "Establishing a fair, market-oriented agricultural trading system",
-      "B": "Achieving absolute national agricultural self-sufficiency",
-      "C": "Standardizing global farm land ownership rules",
-      "D": "Eliminating all global food import tariffs immediately"
-    },
-    "correct": "A",
-    "reason": "The AoA aims to establish a fair, market-oriented agricultural trading framework."
-  },
-  "241": {
-    "question": "Which WTO agreement governs international trade in agricultural goods classified in HS Chapters 1 to 24 (excluding fish)?",
-    "choices": {
-      "A": "Agreement on Agriculture (AoA)",
-      "B": "Agreement on Sanitary Measures",
-      "C": "Agreement on Subsidies and Countervailing Measures",
-      "D": "Trade Facilitation Agreement"
-    },
-    "correct": "A",
-    "reason": "The WTO Agreement on Agriculture covers HS Chapters 1–24 (excluding fish)."
-  },
-  "242": {
-    "question": "Concluded at the 1996 Singapore Ministerial Conference, which agreement eliminated tariffs on IT hardware?",
-    "choices": {
-      "A": "Information Technology Agreement (ITA)",
-      "B": "Telecommunications Trade Treaty",
-      "C": "Computer Hardware Accord",
-      "D": "E-Commerce Integration Framework"
-    },
-    "correct": "A",
-    "reason": "The Information Technology Agreement (ITA) was concluded at the 1996 Singapore Ministerial."
-  },
-  "243": {
-    "question": "Which WTO agreement serves as the umbrella framework for international protection and enforcement of intellectual property rights?",
-    "choices": {
-      "A": "TRIPS Agreement",
-      "B": "GATS Agreement",
-      "C": "TRIMS Agreement",
-      "D": "Berne Convention"
-    },
-    "correct": "A",
-    "reason": "TRIPS establishes global rules for IP rights protection in trade."
-  },
-  "244": {
-    "question": "How many contracting party accessions were required for the Revised Kyoto Convention (RKC) to enter into force?",
-    "choices": {
-      "A": "40 Contracting Parties",
-      "B": "30 Contracting Parties",
-      "C": "50 Contracting Parties",
-      "D": "100 Contracting Parties"
-    },
-    "correct": "A",
-    "reason": "The Revised Kyoto Convention required 40 contracting party accessions to enter into force."
-  },
-  "245": {
-    "question": "Which international body administers technical aspects of the WTO Agreements on Customs Valuation and Rules of Origin?",
-    "choices": {
-      "A": "World Customs Organization (WCO)",
-      "B": "World Trade Organization Secretariat",
-      "C": "UNCTAD",
-      "D": "International Chamber of Commerce"
-    },
-    "correct": "A",
-    "reason": "Technical administration of Customs Valuation and Rules of Origin is handled by the WCO."
-  },
-  "246": {
-    "question": "Which organ was created by the UN General Assembly to assist developing nations in integrating into global trade and investment?",
-    "choices": {
-      "A": "UNCTAD",
-      "B": "WCO",
-      "C": "UNDP",
-      "D": "ECOSOC"
-    },
-    "correct": "A",
-    "reason": "UNCTAD was created by the UN General Assembly to promote trade in developing countries."
-  },
-  "247": {
-    "question": "Through what primary mechanism does UNCTAD assist nations in achieving the UN 2030 Agenda for Sustainable Development?",
-    "choices": {
-      "A": "Technical assistance programs, policy analysis, and capacity building",
-      "B": "Direct capital loans for infrastructure",
-      "C": "Enforcing international maritime boundaries",
-      "D": "Managing trade dispute tribunals"
-    },
-    "correct": "A",
-    "reason": "UNCTAD delivers technical capacity building, policy analysis, and trade integration programs."
-  },
-  "248": {
-    "question": "Which of APEC's three pillars focuses on human resource development and economic capacity building?",
-    "choices": {
-      "A": "Economic and Technical Cooperation (ECOTECH)",
-      "B": "Trade and Investment Liberalization",
-      "C": "Business Facilitation",
-      "D": "Structural Reform Initiative"
-    },
-    "correct": "A",
-    "reason": "ECOTECH is the APEC pillar dedicated to economic and technical capacity building."
-  },
-  "249": {
-    "question": "Established in 1989 as an informal dialogue group, which regional body expanded to encompass 21 Pacific Rim member economies by 1998?",
-    "choices": {
-      "A": "APEC",
-      "B": "ASEAN",
-      "C": "BIMP-EAGA",
-      "D": "Pacific Islands Forum"
-    },
-    "correct": "A",
-    "reason": "APEC was formed in 1989 and expanded to 21 Pacific Rim economies."
-  },
-  "250": {
-    "question": "Negotiated during the Uruguay Round, which treaty sets mandatory minimum standards for intellectual property protection in trade?",
-    "choices": {
-      "A": "TRIPS Agreement",
-      "B": "Paris Convention",
-      "C": "WIPO Copyright Treaty",
-      "D": "Madrid Protocol"
-    },
-    "correct": "A",
-    "reason": "TRIPS sets baseline standards for international intellectual property enforcement."
-  },
-  "251": {
-    "question": "Which global environmental agreements are integrated into WCO HS classification updates to monitor hazardous goods?",
-    "choices": {
-      "A": "Basel, Rotterdam, and Stockholm Conventions",
-      "B": "Kyoto Protocol and Paris Agreement",
-      "C": "CITES and Ramsar Convention",
-      "D": "Montreal Protocol and MARPOL"
-    },
-    "correct": "A",
-    "reason": "The Basel, Rotterdam, and Stockholm environmental conventions are monitored via HS code updates."
-  },
-  "252": {
-    "question": "Which multilateral treaty promotes shared responsibility and prior informed consent in international trade of hazardous chemicals?",
-    "choices": {
-      "A": "Rotterdam Convention",
-      "B": "Stockholm Convention",
-      "C": "Basel Convention",
-      "D": "Vienna Convention"
-    },
-    "correct": "A",
-    "reason": "The Rotterdam Convention governs Prior Informed Consent (PIC) for hazardous chemicals."
-  },
-  "253": {
-    "question": "Which body is tasked with monitoring and reviewing the implementation of the AHTN Protocol?",
-    "choices": {
-      "A": "ASEAN Directors-General of Customs",
-      "B": "ASEAN Secretariat",
-      "C": "ASEAN Economic Ministers",
-      "D": "Tariff Commission"
-    },
-    "correct": "A",
-    "reason": "The ASEAN Directors-General of Customs oversee the implementation of the AHTN Protocol."
-  },
-  "254": {
-    "question": "What are the three primary operational responsibilities of the World Trade Organization?",
-    "choices": {
-      "A": "Administering WTO trade agreements, providing a forum for trade negotiations, and handling trade dispute settlements",
-      "B": "Setting national tax rates, printing global currency, and inspecting border posts",
-      "C": "Managing ocean shipping rates, issuing visas, and enforcing copyright lawsuits",
-      "D": "Directing farm prices, regulating labor unions, and issuing import licenses"
-    },
-    "correct": "A",
-    "reason": "WTO functions: administering trade agreements, trade negotiations forum, and dispute settlement."
-  },
-  "255": {
-    "question": "Which primary body within the WCO interprets HS legal texts to ensure uniform global commodity classification?",
-    "choices": {
-      "A": "Harmonized System Committee (HSC)",
-      "B": "Permanent Technical Committee",
-      "C": "Valuation Committee",
-      "D": "Council of Customs Experts"
-    },
-    "correct": "A",
-    "reason": "The Harmonized System Committee (HSC) issues official classification decisions."
-  },
-  "256": {
-    "question": "The Revised Kyoto Convention (RKC) is globally recognized as the benchmark for which aspect of international commerce?",
-    "choices": {
-      "A": "Modern, efficient, and standardized customs procedures",
-      "B": "International maritime salvage laws",
-      "C": "Foreign exchange rate stability",
-      "D": "Cross-border labor migration"
-    },
-    "correct": "A",
-    "reason": "The RKC is the international benchmark for modern, efficient customs procedures."
-  },
-  "257": {
-    "question": "Which working body under the WCO Harmonized System Committee drafts structural amendments to the HS nomenclature?",
-    "choices": {
-      "A": "HS Review Sub-Committee",
-      "B": "HS Scientific Sub-Committee",
-      "C": "Technical Committee on Customs Valuation",
-      "D": "Tariff Nomenclature Task Force"
-    },
-    "correct": "A",
-    "reason": "The HS Review Sub-Committee drafts nomenclature amendments."
-  },
-  "258": {
-    "question": "Which major South Asian nation withdrew from Regional Comprehensive Economic Partnership (RCEP) negotiations prior to its signing?",
-    "choices": {
-      "A": "India",
-      "B": "Japan",
-      "C": "Australia",
-      "D": "Viet Nam"
-    },
-    "correct": "A",
-    "reason": "India withdrew from RCEP negotiations in 2019."
-  },
-  "259": {
-    "question": "Established in 1997, which regional process serves as a coordinator between ASEAN and China, Japan, and South Korea?",
-    "choices": {
-      "A": "ASEAN Plus Three (APT)",
-      "B": "East Asia Summit",
-      "C": "APEC",
-      "D": "RCEP Forum"
-    },
-    "correct": "A",
-    "reason": "ASEAN Plus Three (APT) coordinates cooperation between ASEAN, China, Japan, and South Korea."
-  },
-  "260": {
-    "question": "What strategic document guides medium-term functional cooperation among ASEAN Plus Three nations?",
-    "choices": {
-      "A": "ASEAN Plus Three Cooperation Work Plan",
-      "B": "East Asia Charter",
-      "C": "APT Economic Blueprint",
-      "D": "Manila Concord"
-    },
-    "correct": "A",
-    "reason": "The APT Cooperation Work Plan directs functional work programs."
-  },
-  "261": {
-    "question": "At the 9th ASEAN Summit in 2003, leaders adopted which landmark declaration to establish the three pillars of the ASEAN Community?",
-    "choices": {
-      "A": "Declaration of ASEAN Concord II (Bali Concord II)",
-      "B": "ASEAN Charter",
-      "C": "Bangkok Declaration",
-      "D": "Cebu Declaration"
-    },
-    "correct": "A",
-    "reason": "Bali Concord II (2003) established the three pillars of the ASEAN Community."
-  },
-  "262": {
-    "question": "Which international organization specifically promotes trade policy centered on equitable integration of developing nations into the global economy?",
-    "choices": {
-      "A": "UNCTAD",
-      "B": "WCO",
-      "C": "World Bank",
-      "D": "OECD"
-    },
-    "correct": "A",
-    "reason": "UNCTAD focuses specifically on trade development and equitable integration for developing states."
-  },
-  "263": {
-    "question": "Who serves as the Secretary-General leading the World Customs Organization (WCO)?",
-    "choices": {
-      "A": "Ian Saunders",
-      "B": "Ngozi Okonjo-Iweala",
-      "C": "Rebeca Grynspan",
-      "D": "Gloria Macapagal-Arroyo"
-    },
-    "correct": "A",
-    "reason": "Ian Saunders assumed office as WCO Secretary-General in 2024."
-  },
-  "264": {
-    "question": "What is the primary difference in operational focus between the WCO and the WTO?",
-    "choices": {
-      "A": "WCO focuses on customs procedures, valuation, and commodity classification; WTO focuses on multilateral trade policy, market access, and dispute settlement.",
-      "B": "WCO manages trade tariffs; WTO inspects air cargo.",
-      "C": "WCO is non-governmental; WTO is a military treaty.",
-      "D": "WCO applies only to agricultural goods; WTO applies only to services."
-    },
-    "correct": "A",
-    "reason": "WCO handles technical customs and valuation; WTO handles trade agreements and policy disputes."
-  },
-  "265": {
-    "question": "Launched at the 4th WTO Ministerial Conference in November 2001, which trade negotiation round aimed to lower trade barriers for developing nations?",
-    "choices": {
-      "A": "Doha Development Agenda (Doha Round)",
-      "B": "Uruguay Round",
-      "C": "Tokyo Round",
-      "D": "Geneva Round"
-    },
-    "correct": "A",
-    "reason": "The Doha Development Agenda was launched in 2001."
-  },
-  "266": {
-    "question": "Which of the following commodities is EXCLUDED from the coverage of the WTO Agreement on Agriculture?",
-    "choices": {
-      "A": "Fish and fish products",
-      "B": "Raw cotton and wool",
-      "C": "Bovine meat and dairy",
-      "D": "Wheat and coarse grains"
-    },
-    "correct": "A",
-    "reason": "Fish and fish products are excluded from the WTO Agreement on Agriculture (covered under NAMA)."
-  },
-  "267": {
-    "question": "What is the supreme policy-setting assembly of UNCTAD, convening quadrennially to set trade and development priorities?",
-    "choices": {
-      "A": "UNCTAD Quadrennial Conference",
-      "B": "UNCTAD Trade and Development Board",
-      "C": "UN General Assembly Executive Committee",
-      "D": "World Economic Forum"
-    },
-    "correct": "A",
-    "reason": "The quadrennial UNCTAD Conference is the highest decision-making assembly of UNCTAD."
-  },
-  "268": {
-    "question": "What trade agreement was established in 1992 to attain smooth flow of trade in the region through elimination of tariffs and other barriers to trade and to attract foreign direct investments?",
-    "choices": {
-      "A": "ATIGA",
-      "B": "CEPT",
-      "C": "PTA",
-      "D": "AFTA"
-    },
-    "correct": "D",
-    "reason": "The ASEAN Free Trade Area (AFTA) was established in 1992 to eliminate tariffs and other barriers to trade in the region."
-  },
-  "269": {
-    "question": "Pursuant to the ASEAN Charter, which of the following choices is the ASEAN motto?",
-    "choices": {
-      "A": "ASEAN as a Single Market: Diversity and Entrepreneurship",
-      "B": "Moving Forward in Unity to a Peaceful and Prosperous Community",
-      "C": "One Vision, One Identity, One Community",
-      "D": "One Caring and Sharing Community"
-    },
-    "correct": "C",
-    "reason": "The ASEAN motto is 'One Vision, One Identity, One Community' as enshrined in the ASEAN Charter."
-  },
-  "270": {
-    "question": "Which region does APEC primarily cover?",
-    "choices": {
-      "A": "Europe",
-      "B": "Asia-Pacific",
-      "C": "North America",
-      "D": "East Asia"
+      "A": "A tariff increase paid in cash, up to five years",
+      "B": "A tariff increase under cash bond, up to 200 days",
+      "C": "An import ban with no bond, up to 200 days",
+      "D": "A quota under surety bond, up to four years"
     },
     "correct": "B",
-    "reason": "APEC (Asia-Pacific Economic Cooperation) primarily covers the Asia-Pacific region."
+    "reason": "RA 8800 Sec. 8: the provisional measure is a tariff increase secured by cash bond, for not more than 200 days."
   },
-  "271": {
-    "question": "Which multilateral agreement was established under U.S. leadership in 1947, with the objective of liberalizing trade by eliminating tariffs, subsidies, import quotas, and similar barriers?",
+  "84": {
+    "question": "Counting the provisional measure, initial period and all extensions, what is the longest a safeguard measure may last under RA 8800?",
     "choices": {
-      "A": "North American Free Trade Agreement (NAFTA)",
-      "B": "Central American Free Trade Agreement (CAFTA)",
-      "C": "Free Trade Areas of the Americas (FTAA)",
-      "D": "General Agreement on Tariffs and Trade (GATT)"
-    },
-    "correct": "D",
-    "reason": "The General Agreement on Tariffs and Trade (GATT) was established in 1947 under U.S. leadership to liberalize trade."
-  },
-  "272": {
-    "question": "What is the schedule of the WTO Ministerial Conference?",
-    "choices": {
-      "A": "Held semi-annually",
-      "B": "Held annually",
-      "C": "Held once every two years",
-      "D": "Held quarterly"
+      "A": "5 years",
+      "B": "8 years",
+      "C": "10 years",
+      "D": "4 years"
     },
     "correct": "C",
-    "reason": "The WTO Ministerial Conference is held once every two years."
+    "reason": "RA 8800 Sec. 15 limits the total to 10 years. The initial period, including any provisional measure, may not exceed 4 years."
   },
-  "273": {
-    "question": "What is the primary objective of the HS Convention?",
+  "85": {
+    "question": "A product's normal value is US$50 and its export price is US$40. What is the dumping margin as a percentage of the export price?",
     "choices": {
-      "A": "To standardize trade documentation",
-      "B": "To harmonize the description, classification, and coding of goods in international trade",
-      "C": "To reduce expenses related to international trade",
-      "D": "To facilitate the transmission of data"
+      "A": "25%",
+      "B": "80%",
+      "C": "20%",
+      "D": "125%"
+    },
+    "correct": "A",
+    "reason": "Margin = 50 - 40 = US$10, and 10 / 40 = 25% of the export price."
+  },
+  "86": {
+    "question": "Under RA 8752, how long may a definitive anti-dumping duty generally stay in force unless a review finds it should continue?",
+    "choices": {
+      "A": "Not more than 4 years",
+      "B": "Not more than 10 years",
+      "C": "Not more than 3 years",
+      "D": "Not more than 5 years"
+    },
+    "correct": "D",
+    "reason": "The duty ends within 5 years unless a review finds that ending it would likely lead to continued or renewed dumping and injury."
+  },
+  "87": {
+    "question": "A party adversely affected by a final anti-dumping ruling wants judicial review. Where and when should it file under RA 8752?",
+    "choices": {
+      "A": "Supreme Court, within 60 days",
+      "B": "Regional Trial Court, within 30 days",
+      "C": "Court of Tax Appeals, within 30 days",
+      "D": "Court of Appeals, within 15 days"
+    },
+    "correct": "C",
+    "reason": "RA 8752 provides for a petition for review with the CTA within 30 days from receipt of notice of the final ruling."
+  },
+  "88": {
+    "question": "An anti-dumping investigation finds a dumping margin of 1.5% of the export price. What is the proper outcome?",
+    "choices": {
+      "A": "Terminate, as the margin is de minimis",
+      "B": "Impose a minimum duty of 2% on imports",
+      "C": "Impose a duty equal to the 1.5% margin",
+      "D": "Convert the case to a safeguard action"
+    },
+    "correct": "A",
+    "reason": "A margin below 2% of export price is de minimis and requires termination."
+  },
+  "89": {
+    "question": "Producers supporting an anti-dumping application make 20% of total domestic output of the like product, those opposing make 10%, and the rest give no view. Is it made on behalf of the domestic industry?",
+    "choices": {
+      "A": "No, supporters are below 25% of total output",
+      "B": "Yes, supporters exceed 50% of those with a view",
+      "C": "No, every domestic producer must support it",
+      "D": "Yes, supporters outproduce the opposing firms"
+    },
+    "correct": "A",
+    "reason": "Two tests must both be met: more than 50% of the output of those expressing a view, and at least 25% of total domestic output."
+  },
+  "90": {
+    "question": "A countervailing investigation on goods from a developed country finds a subsidy of 0.8% ad valorem. What should happen?",
+    "choices": {
+      "A": "Treat the case as a dumping complaint",
+      "B": "Impose a provisional duty and re-check",
+      "C": "Add a 0.8% duty to the ordinary duty",
+      "D": "Terminate, as the subsidy is de minimis"
+    },
+    "correct": "D",
+    "reason": "A subsidy below 1% ad valorem is de minimis (2% for developing countries), so the investigation ends."
+  },
+  "91": {
+    "question": "Under Incoterms 2020, how does the default insurance the seller must buy differ between CIP and CIF?",
+    "choices": {
+      "A": "Both need the wider cover of Clauses (A)",
+      "B": "CIP needs Clauses (A); CIF needs Clauses (C)",
+      "C": "CIP needs Clauses (C); CIF needs Clauses (A)",
+      "D": "Both need only the cover of Clauses (C)"
     },
     "correct": "B",
-    "reason": "The primary objective of the HS Convention is to harmonize the description, classification, and coding of goods in international trade."
+    "reason": "CIP's default is the all-risks Institute Cargo Clauses (A), while CIF stays at the minimum Clauses (C). Parties may agree otherwise."
   },
-  "274": {
-    "question": "Which system did the HS replace?",
+  "92": {
+    "question": "What is the key difference between DAP and DDP under Incoterms 2020?",
     "choices": {
-      "A": "CCCN (Customs Cooperation Council Nomenclature)",
-      "B": "GATT (General Agreement on Tariffs and Trade)",
-      "C": "SITC (Standard International Trade Classification)",
-      "D": "TIR (Transports Internationaux Routiers)"
-    },
-    "correct": "A",
-    "reason": "The Harmonized System (HS) replaced the Customs Cooperation Council Nomenclature (CCCN)."
-  },
-  "275": {
-    "question": "Which one among the following is the supreme decision-making body of the WCO that convenes once a year and where final decisions regarding the Organization's work and activities are agreed upon?",
-    "choices": {
-      "A": "The Summit",
-      "B": "The Ministerial Conference",
-      "C": "The Leaders' Meeting",
-      "D": "The Council"
+      "A": "Under DAP the seller must unload the goods",
+      "B": "Under DAP the seller pays the import duties",
+      "C": "Under DDP risk passes at the port of loading",
+      "D": "Under DDP the seller pays the import duties"
     },
     "correct": "D",
-    "reason": "The WCO Council is the supreme decision-making body that convenes once a year."
+    "reason": "Both deliver ready for unloading at the named place, but only DDP puts import clearance and duties on the seller."
   },
-  "276": {
-    "question": "What was the WCO formerly known as?",
+  "93": {
+    "question": "A seller on FCA terms needs an on-board bill of lading to be paid under a letter of credit. What does Incoterms 2020 allow?",
     "choices": {
-      "A": "General Agreement on Tariff and Trade",
-      "B": "League of Nations",
-      "C": "Customs Cooperation Council",
-      "D": "GATT"
+      "A": "The buyer may have its carrier issue one to the seller",
+      "B": "The term automatically changes from FCA to CIF",
+      "C": "An on-board bill of lading can never be used with FCA",
+      "D": "The seller must pay the ocean freight to obtain one"
     },
-    "correct": "C",
-    "reason": "The WCO was formerly known as the Customs Cooperation Council (CCC)."
+    "correct": "A",
+    "reason": "Under the FCA option, the parties may agree that the buyer instructs its carrier to issue an on-board bill of lading to the seller."
   },
-  "277": {
-    "question": "Contracting Parties to the HS Convention have the same classification of goods up to what level?",
+  "94": {
+    "question": "A Japanese seller will hand sealed containers to the carrier at an inland container yard, days before vessel loading. Which term suits this better than FOB?",
     "choices": {
-      "A": "8-digit level",
-      "B": "4-digit level",
-      "C": "Alphanumeric coding level",
-      "D": "6-digit level"
+      "A": "DDP",
+      "B": "FAS",
+      "C": "CFR",
+      "D": "FCA"
     },
     "correct": "D",
-    "reason": "Contracting Parties to the HS Convention have the same classification up to the 6-digit level."
+    "reason": "FCA passes risk when goods are handed to the carrier at the named place. FOB is meant for delivery on board the vessel."
   },
-  "278": {
-    "question": "Which one among the following is the permanent intergovernmental body established by the United Nations General Assembly in 1964? It is a part of the UN Secretariat and comprises 195 Member States, including the Philippines, as of 19 July 2021.",
+  "95": {
+    "question": "Goods sold CPT Manila are trucked by the first carrier in China and then shipped to Manila. Under Incoterms 2020, when does risk pass to the buyer?",
     "choices": {
-      "A": "UNCTAD",
-      "B": "WCO",
-      "C": "WTO",
-      "D": "APEC"
-    },
-    "correct": "A",
-    "reason": "UNCTAD (United Nations Conference on Trade and Development) was established by the UN General Assembly in 1964."
-  },
-  "279": {
-    "question": "What does the HS Nomenclature refer to?",
-    "choices": {
-      "A": "An international multipurpose nomenclature",
-      "B": "A regional tariff system",
-      "C": "A classification system for endangered species",
-      "D": "A trade documentation standard"
-    },
-    "correct": "A",
-    "reason": "The HS Nomenclature is an international multipurpose nomenclature for goods classification."
-  },
-  "280": {
-    "question": "Which committee oversees the Harmonized System?",
-    "choices": {
-      "A": "WTO Committee on Tariffs and Trade",
-      "B": "UN Committee on Trade and Development",
-      "C": "Harmonized System Committee",
-      "D": "World Economic Forum"
-    },
-    "correct": "C",
-    "reason": "The Harmonized System Committee (HSC) oversees the Harmonized System."
-  },
-  "281": {
-    "question": "What is the primary purpose of the Revised Kyoto Convention?",
-    "choices": {
-      "A": "To harmonize national security measures",
-      "B": "To facilitate international trade",
-      "C": "To combat terrorism",
-      "D": "To promote counterfeiting prevention"
+      "A": "On delivery at the buyer's warehouse",
+      "B": "On handover to the first carrier in China",
+      "C": "On arrival of the vessel in Manila",
+      "D": "On loading aboard the ocean vessel"
     },
     "correct": "B",
-    "reason": "The primary purpose of the Revised Kyoto Convention is to facilitate international trade through modernized customs procedures."
+    "reason": "Under CPT the seller pays carriage to destination, but risk passes when the goods are handed to the first carrier."
   },
-  "282": {
-    "question": "Which organization revised and updated the Kyoto Convention?",
+  "96": {
+    "question": "Cargo sold CIF Manila is damaged by sea water during the voyage. Under Incoterms 2020, who bears the risk, and what protection exists?",
     "choices": {
-      "A": "United Nations",
-      "B": "World Trade Organization (WTO)",
-      "C": "World Customs Organization (WCO)",
-      "D": "International Monetary Fund (IMF)"
-    },
-    "correct": "C",
-    "reason": "The World Customs Organization (WCO) revised and updated the Kyoto Convention."
-  },
-  "283": {
-    "question": "How many Member States does ASEAN currently have?",
-    "choices": {
-      "A": "5",
-      "B": "7",
-      "C": "10",
-      "D": "11"
+      "A": "The seller, because it paid both freight and insurance",
+      "B": "The buyer, who has no cover unless it bought its own",
+      "C": "The seller, because risk passes only on arrival in Manila",
+      "D": "The buyer, who may claim on the seller-procured policy"
     },
     "correct": "D",
-    "reason": "ASEAN now has eleven (11) Member States: Timor-Leste (East Timor) was formally admitted as the 11th member on 26 October 2025 at the 47th ASEAN Summit, the bloc's first expansion since Cambodia joined in 1999."
+    "reason": "Risk passes once the goods are on board at the port of shipment, and CIF requires the seller to insure for the buyer's benefit."
   },
-  "284": {
-    "question": "Which one among the following choices is not among the three pillars comprising the ASEAN Community?",
+  "97": {
+    "question": "An importer buys CFR Manila at US$30,000 and separately pays US$200 marine insurance. With no other adjustments, what is the dutiable value?",
     "choices": {
-      "A": "ASEAN Social-Cultural Community",
-      "B": "ASEAN Customs Facilitation Community",
-      "C": "ASEAN Economic Community",
-      "D": "ASEAN Political-Security Community"
+      "A": "US$30,000",
+      "B": "US$30,200",
+      "C": "US$33,000",
+      "D": "US$29,800"
     },
     "correct": "B",
-    "reason": "ASEAN Customs Facilitation Community is not one of the three pillars; the three pillars are Political-Security, Economic, and Socio-Cultural."
+    "reason": "CFR already includes freight to Manila. Insurance is also part of dutiable value, so US$200 is added."
   },
-  "285": {
-    "question": "What is the primary goal of the GATT?",
+  "98": {
+    "question": "Documents presented under a letter of credit fully comply, but the buyer says the goods are defective. Under UCP 600, what should the issuing bank do?",
     "choices": {
-      "A": "To promote trade liberalization",
-      "B": "To protect domestic industries",
-      "C": "To increase import quotas",
-      "D": "To impose tariffs on foreign goods"
+      "A": "Pay half now and the rest after settlement",
+      "B": "Refuse, as a quality dispute suspends the credit",
+      "C": "Honour, as banks deal with documents, not goods",
+      "D": "Refuse until the buyer inspects the goods"
+    },
+    "correct": "C",
+    "reason": "UCP 600 Art. 5: banks deal with documents, not goods. A quality dispute is between buyer and seller."
+  },
+  "99": {
+    "question": "Under UCP 600, what is the maximum time a nominated or issuing bank has to examine a presentation?",
+    "choices": {
+      "A": "5 calendar days after the day of shipment",
+      "B": "7 banking days after the day of presentation",
+      "C": "21 banking days after the day of presentation",
+      "D": "5 banking days after the day of presentation"
+    },
+    "correct": "D",
+    "reason": "UCP 600 Art. 14(b) gives a maximum of five banking days following the day of presentation."
+  },
+  "100": {
+    "question": "An exporter's bank releases shipping documents to the buyer once the buyer accepts a 90-day time draft. Which mode of payment is this?",
+    "choices": {
+      "A": "Open account",
+      "B": "Documents against acceptance",
+      "C": "Documents against payment",
+      "D": "Advance cash payment"
+    },
+    "correct": "B",
+    "reason": "Under D/A, documents are released upon acceptance of a time draft. Under D/P, they are released only upon payment."
+  },
+  "101": {
+    "question": "A licensed customs broker signs a goods declaration together with the importer. Which statement is correct about the broker's responsibility?",
+    "choices": {
+      "A": "Answerable for both accuracy and payment of duties",
+      "B": "Answerable for paying the duties, not for accuracy",
+      "C": "Answerable for neither, as the importer also signed",
+      "D": "Answerable for accuracy, not for paying the duties"
+    },
+    "correct": "D",
+    "reason": "CMTA Sec. 107: the licensed customs broker is responsible for the accuracy of the declaration but not for payment of duties, taxes and other charges."
+  },
+  "102": {
+    "question": "An importer receives a notice of assessment and takes no action on it. After how many days from receipt is the assessment deemed final?",
+    "choices": {
+      "A": "30 days",
+      "B": "5 days",
+      "C": "60 days",
+      "D": "15 days"
+    },
+    "correct": "D",
+    "reason": "CMTA Sec. 429: assessment is deemed final 15 days after the importer or consignee receives the notice."
+  },
+  "103": {
+    "question": "By when must the Tariff Commission report to the President and Congress its yearly statement of methods adopted and summary of reports made?",
+    "choices": {
+      "A": "The first Monday of December",
+      "B": "The fourth Monday of July",
+      "C": "The thirty-first day of March",
+      "D": "The first Monday of January"
     },
     "correct": "A",
-    "reason": "The primary goal of GATT is to promote trade liberalization by reducing tariffs and other trade barriers."
+    "reason": "CMTA Sec. 1604 sets the first Monday of December of each year."
   },
-  "286": {
-    "question": "A basic principle of the WTO where contracting parties call on the WTO for a fair settlement of cases to help clarify difficulties and find equitable solutions.",
+  "104": {
+    "question": "A company under investigation by the Tariff Commission refuses to hand over pertinent records. What may the Commission do?",
     "choices": {
-      "A": "Dispute Settlement Mechanism",
-      "B": "Waiver",
-      "C": "Consultation",
-      "D": "Request for Mediation"
+      "A": "Issue a search warrant for its office",
+      "B": "Order the District Collector to close it",
+      "C": "Issue a warrant of seizure and detention",
+      "D": "Issue a subpoena duces tecum for the records"
+    },
+    "correct": "D",
+    "reason": "CMTA Sec. 1605 lets the Commission summon witnesses, administer oaths and issue subpoena duces tecum."
+  },
+  "105": {
+    "question": "During a declared state of calamity, donated medicines are imported for free distribution to victims in the calamity area. What is their duty and tax treatment?",
+    "choices": {
+      "A": "Exempt from both duties and taxes",
+      "B": "Dutiable, with payment deferred a year",
+      "C": "Subject to a reduced 1% rate of duty",
+      "D": "Exempt from duties but subject to VAT"
     },
     "correct": "A",
-    "reason": "The Dispute Settlement Mechanism is the WTO's process for resolving trade disputes fairly."
+    "reason": "CMTA Sec. 121 exempts relief consignment imported during a state of calamity for use of the victims."
   },
-  "287": {
-    "question": "Which body is responsible for WTO dispute settlement?",
+  "106": {
+    "question": "A Philippine-registered vessel was forced by a storm into a foreign port and repaired there so it could reach its destination. What is conditionally exempt under Sec. 800?",
     "choices": {
-      "A": "Dispute Settlement Body (DSB)",
-      "B": "General Council",
-      "C": "Appellate Body",
+      "A": "Cost of repairs, excluding value of goods used",
+      "B": "Cost of repairs, including value of goods used",
+      "C": "The entire dutiable value of the vessel itself",
+      "D": "Value of the goods used, excluding the labor"
+    },
+    "correct": "A",
+    "reason": "CMTA Sec. 800(c) exempts the cost of repairs made abroad in such cases, excluding the value of the goods used."
+  },
+  "107": {
+    "question": "An importer of regulated goods has not yet submitted the required permit when the goods arrive. When may it still be submitted?",
+    "choices": {
+      "A": "At any time, once security has been posted",
+      "B": "Never, as all permits must precede arrival",
+      "C": "Within one year after the goods are released",
+      "D": "Before release, if the governing law allows"
+    },
+    "correct": "D",
+    "reason": "CMTA Sec. 117 allows submission after arrival but before release, only in cases provided by the governing laws or regulations."
+  },
+  "108": {
+    "question": "Under CMTA Sec. 115, when are imported goods deemed entered in the Philippines for consumption?",
+    "choices": {
+      "A": "When the carrying vessel enters Philippine waters",
+      "B": "When the duties and taxes have been fully paid",
+      "C": "When the goods declaration is electronically lodged",
+      "D": "When the goods are released from customs custody"
+    },
+    "correct": "C",
+    "reason": "Entry occurs upon electronic lodgement of the goods declaration with the required supporting documents."
+  },
+  "109": {
+    "question": "When the President changes the form of a duty under the flexible clause, the equivalents are based on imports from which source?",
+    "choices": {
+      "A": "The country of the largest single shipment",
+      "B": "The principal competing foreign country",
+      "C": "The country with the lowest export price",
+      "D": "All ASEAN Member States taken together"
+    },
+    "correct": "B",
+    "reason": "CMTA Sec. 1608(c) uses imports from the principal competing foreign country for the most recent representative period."
+  },
+  "110": {
+    "question": "The President modifies import duties to carry out a trade agreement. Do the rate limitations of Sec. 1608(a) apply to this modification?",
+    "choices": {
+      "A": "No, but only if the change does not exceed 10% ad valorem",
+      "B": "Yes, unless Congress approves each tariff line beforehand",
+      "C": "Yes, every change of rate must stay within those limits",
+      "D": "No, changes under trade agreements are not bound by them"
+    },
+    "correct": "D",
+    "reason": "CMTA Sec. 1609(a): changes in duties and quotas under trade agreements are not subject to the limitations of Sec. 1608(a)."
+  },
+  "111": {
+    "question": "On what date was the ASEAN Economic Community formally established?",
+    "choices": {
+      "A": "1 January 2010",
+      "B": "8 August 1967",
+      "C": "31 December 2015",
+      "D": "15 December 2008"
+    },
+    "correct": "C",
+    "reason": "The AEC was established on 31 December 2015. ASEAN was founded in 1967 and its Charter took effect in 2008."
+  },
+  "112": {
+    "question": "Which WCO instrument sets out the key factors of a national customs integrity and anti-corruption programme?",
+    "choices": {
+      "A": "Marrakesh Declaration",
+      "B": "Columbus Programme Charter",
+      "C": "Revised Kyoto Declaration",
+      "D": "Revised Arusha Declaration"
+    },
+    "correct": "D",
+    "reason": "The Revised Arusha Declaration is the WCO's main instrument on integrity in customs."
+  },
+  "113": {
+    "question": "The World Customs Organization was originally known by which name?",
+    "choices": {
+      "A": "Customs Valuation Committee",
+      "B": "Customs Co-operation Council",
+      "C": "World Customs Union",
+      "D": "International Customs Tariff Bureau"
+    },
+    "correct": "B",
+    "reason": "The Customs Co-operation Council began work in 1952 and adopted the working name World Customs Organization in 1994."
+  },
+  "114": {
+    "question": "An exhibitor wants one international customs document to bring display equipment temporarily into several countries without paying duties in each. What should it use?",
+    "choices": {
+      "A": "Advance ruling",
+      "B": "TIR Carnet",
+      "C": "Form D",
+      "D": "ATA Carnet"
+    },
+    "correct": "D",
+    "reason": "The ATA Carnet covers temporary admission of goods such as exhibition items and professional equipment."
+  },
+  "115": {
+    "question": "An applicant for WTO membership wants to accept GATT but not the Customs Valuation Agreement. Under the single undertaking, is this allowed?",
+    "choices": {
+      "A": "No, the multilateral agreements come as one package",
+      "B": "No, unless it also joins no free trade agreement",
+      "C": "Yes, each annexed agreement is wholly optional",
+      "D": "Yes, if it adopts a different valuation method"
+    },
+    "correct": "A",
+    "reason": "Members accept the WTO multilateral agreements as a single package. Only the plurilateral agreements are optional."
+  },
+  "116": {
+    "question": "Which WTO body is designed to hear appeals on points of law from panel reports?",
+    "choices": {
+      "A": "Trade Policy Review Body",
+      "B": "Appellate Body",
+      "C": "Council for Trade in Goods",
       "D": "Ministerial Conference"
     },
-    "correct": "A",
-    "reason": "The Dispute Settlement Body (DSB) is responsible for WTO dispute settlement."
-  },
-  "288": {
-    "question": "Which of the following international organizations was superseded by the WTO?",
-    "choices": {
-      "A": "GATT",
-      "B": "WCO",
-      "C": "APEC",
-      "D": "UN"
-    },
-    "correct": "A",
-    "reason": "The WTO superseded the GATT in 1995."
-  },
-  "289": {
-    "question": "What is the mechanism which refers to the volume of specific agricultural product that is allowed to be imported with a lower tariff as committed by the Philippines to the WTO under the Uruguay Round?",
-    "choices": {
-      "A": "\"Tariffication\"",
-      "B": "Volume Discount",
-      "C": "Quantitative Restriction",
-      "D": "Minimum Access Volume"
-    },
-    "correct": "D",
-    "reason": "Minimum Access Volume (MAV) refers to the volume of agricultural products allowed to be imported with lower tariffs under WTO commitments."
-  },
-  "290": {
-    "question": "Among the following ASEAN Member States, which one was the last to join ASEAN?",
-    "choices": {
-      "A": "Cambodia",
-      "B": "East Timor",
-      "C": "Myanmar",
-      "D": "Viet Nam"
-    },
     "correct": "B",
-    "reason": "East Timor (Timor-Leste) was formally admitted as ASEAN's 11th member on 26 October 2025, making it the most recent country to join - superseding Cambodia, which had been the last to join in 1999."
+    "reason": "Under the Dispute Settlement Understanding, appeals from panels go to the Appellate Body."
   },
-  "291": {
-    "question": "It is the supreme policy-making body of ASEAN where Leaders hold semi-annual meetings to discuss and resolve regional issues, among others. Which among the Bodies mentioned below is being referred to?",
+  "117": {
+    "question": "Which organization maintains the TRAINS database on tariffs and non-tariff measures?",
     "choices": {
-      "A": "AFTA Council",
-      "B": "ASEAN Economic Ministers",
-      "C": "ASEAN Finance Ministers",
-      "D": "ASEAN Summit"
-    },
-    "correct": "D",
-    "reason": "The ASEAN Summit is the supreme policy-making body of ASEAN where Leaders meet."
-  },
-  "292": {
-    "question": "Aside from Palawan, which one among the following places in the Philippines is also covered by the BIMP-EAGA?",
-    "choices": {
-      "A": "Visayas",
-      "B": "Mindanao",
-      "C": "Luzon",
-      "D": "Mindoro"
-    },
-    "correct": "B",
-    "reason": "Mindanao is the other Philippine region covered by BIMP-EAGA (Brunei-Indonesia-Malaysia-Philippines East ASEAN Growth Area)."
-  },
-  "293": {
-    "question": "The Asian Development Bank (ADB) acts as regional development advisor, providing technical and financial support under which international organization?",
-    "choices": {
-      "A": "BIMP-EAGA",
-      "B": "WTO",
-      "C": "APEC",
-      "D": "WCO"
-    },
-    "correct": "A",
-    "reason": "The Asian Development Bank (ADB) provides technical and financial support under BIMP-EAGA."
-  },
-  "294": {
-    "question": "Which one among the following choices refers to meetings held by ASEAN, where heads of state or government of each Member State meet to discuss and resolve regional issues? Further, it is the supreme policy-making body of ASEAN.",
-    "choices": {
-      "A": "SEOM",
-      "B": "AEM",
-      "C": "AFTA Council",
-      "D": "ASEAN Summit"
-    },
-    "correct": "D",
-    "reason": "The ASEAN Summit is the meeting of heads of state or government and is the supreme policy-making body."
-  },
-  "295": {
-    "question": "Pursuant to the ASEAN Charter, which of the following dates of the year is ASEAN Day celebrated?",
-    "choices": {
-      "A": "Every 8th of August of the year",
-      "B": "Every 8th of October of the year",
-      "C": "Every 18th of August of the year",
-      "D": "Every 18th of October of the year"
-    },
-    "correct": "A",
-    "reason": "ASEAN Day is celebrated every 8th of August, commemorating the founding of ASEAN in 1967."
-  },
-  "296": {
-    "question": "Which countries were the founding members of ASEAN?",
-    "choices": {
-      "A": "Indonesia, Malaysia, the Philippines, Singapore, and Thailand",
-      "B": "Viet Nam, Lao PDR, Cambodia, Myanmar, and Brunei",
-      "C": "Cambodia, Lao PDR, Myanmar, and Viet Nam",
-      "D": "Brunei, Indonesia, Malaysia, the Philippines, and Thailand"
-    },
-    "correct": "A",
-    "reason": "The five founding members of ASEAN are Indonesia, Malaysia, the Philippines, Singapore, and Thailand (known as the ASEAN-5)."
-  },
-  "297": {
-    "question": "Which one among the following choices makes up the Quad Countries that initiated the Information Technology Agreement (ITA) under the WTO?",
-    "choices": {
-      "A": "Australia, Canada, Japan and the United States of America",
-      "B": "Japan, EU, USA and China",
-      "C": "EU, USA, China and Russia",
-      "D": "USA, Canada, Japan and the European Union"
-    },
-    "correct": "D",
-    "reason": "The Quad countries that initiated the ITA were Canada, the European Union, Japan and the United States."
-  },
-  "298": {
-    "question": "Which one of the following choices is known as the 'Final Act' signed on April 1994 that concluded the Uruguay series of negotiations and officially established the World Trade Organization?",
-    "choices": {
-      "A": "Uruguay Round",
-      "B": "Marrakesh Agreement",
-      "C": "DOHA Development Agenda",
-      "D": "Revised Kyoto Convention"
-    },
-    "correct": "B",
-    "reason": "The Marrakesh Agreement, signed in April 1994, concluded the Uruguay Round and established the WTO."
-  },
-  "299": {
-    "question": "Which of the following is true about APEC?",
-    "choices": {
-      "A": "It focuses on political cooperation",
-      "B": "It primarily deals with cultural exchange",
-      "C": "It promotes trade and economic growth",
-      "D": "It primarily focuses on regional security"
-    },
-    "correct": "C",
-    "reason": "APEC promotes trade and economic growth in the Asia-Pacific region."
-  },
-  "300": {
-    "question": "To simplify intra-ASEAN trade transactions, a common tariff nomenclature shall be utilized by all ASEAN Member States as mandated under the ASEAN Agreement on Customs. Which among the following tariff nomenclatures is being referred to?",
-    "choices": {
-      "A": "The TAP-AHTN 2017",
-      "B": "The AHTN",
-      "C": "The HS Nomenclature",
-      "D": "The TCCP"
-    },
-    "correct": "B",
-    "reason": "The ASEAN Harmonized Tariff Nomenclature (AHTN) is the common tariff nomenclature used by ASEAN Member States."
-  },
-  "301": {
-    "question": "Except for one, admission of new members into ASEAN is based on the following criteria:",
-    "choices": {
-      "A": "Location in the recognized geographical region in East Asia",
-      "B": "Recognition by all ASEAN Member States",
-      "C": "Ability and willingness of the prospective member to carry out the obligations of Membership",
-      "D": "Agreement to be bound and to abide by the Charter"
-    },
-    "correct": "A",
-    "reason": "ASEAN membership requires geographical location in Southeast Asia, not East Asia."
-  },
-  "302": {
-    "question": "The ASEAN Secretariat is located in which among the following cities?",
-    "choices": {
-      "A": "Bangkok",
-      "B": "Yangon",
-      "C": "Kuala Lumpur",
-      "D": "Jakarta"
-    },
-    "correct": "D",
-    "reason": "The ASEAN Secretariat is located in Jakarta, Indonesia."
-  },
-  "303": {
-    "question": "Other than tariffs, which of the following is defined by the WTO as measures like quotas, import licensing systems, sanitary regulations, and prohibitions?",
-    "choices": {
-      "A": "Tariff barriers",
-      "B": "Non-tariff measures",
-      "C": "Qualitative measures",
-      "D": "Red tape"
-    },
-    "correct": "B",
-    "reason": "Non-tariff measures (NTMs) include quotas, import licensing, sanitary regulations, and prohibitions."
-  },
-  "304": {
-    "question": "What does the WTO Agreement include regarding customs tariffs?",
-    "choices": {
-      "A": "Commitments to raise customs tariffs",
-      "B": "Commitments to lower customs tariffs",
-      "C": "Exemptions from customs tariffs",
-      "D": "No provisions related to customs tariffs"
-    },
-    "correct": "B",
-    "reason": "WTO agreements include commitments to lower customs tariffs through bound tariff rates."
-  },
-  "305": {
-    "question": "What is the ISO country code assigned to the Kingdom of Thailand as used in all international trade agreements?",
-    "choices": {
-      "A": "KT",
-      "B": "TA",
-      "C": "TL",
-      "D": "TH"
-    },
-    "correct": "D",
-    "reason": "TH is the ISO 3166 country code for Thailand."
-  },
-  "306": {
-    "question": "Which organization is based in Jakarta and oversees ASEAN matters?",
-    "choices": {
-      "A": "United Nations",
+      "A": "APEC",
       "B": "ASEAN Secretariat",
-      "C": "World Trade Organization",
-      "D": "Asian Development Bank"
-    },
-    "correct": "B",
-    "reason": "The ASEAN Secretariat is based in Jakarta and oversees ASEAN matters."
-  },
-  "307": {
-    "question": "What is the ISO country code assigned to Malaysia as used in all international trade agreements?",
-    "choices": {
-      "A": "MY",
-      "B": "MA",
-      "C": "MM",
-      "D": "MS"
-    },
-    "correct": "A",
-    "reason": "MY is the ISO 3166 country code for Malaysia."
-  },
-  "308": {
-    "question": "What is the ISO country code assigned to the Kingdom of Cambodia as used in all international trade agreements?",
-    "choices": {
-      "A": "KC",
-      "B": "CA",
-      "C": "CB",
-      "D": "KH"
+      "C": "WCO",
+      "D": "UNCTAD"
     },
     "correct": "D",
-    "reason": "KH is the ISO 3166 country code for Cambodia."
+    "reason": "TRAINS, the Trade Analysis Information System, is maintained by UNCTAD."
   },
-  "309": {
-    "question": "What is the ISO country code assigned to the Republic of Indonesia as used in all international trade agreements?",
+  "118": {
+    "question": "Under the ASEAN Charter, how long is the term of the Secretary-General of ASEAN?",
     "choices": {
-      "A": "IN",
-      "B": "ID",
-      "C": "RI",
-      "D": "IS"
-    },
-    "correct": "B",
-    "reason": "ID is the ISO 3166 country code for Indonesia."
-  },
-  "310": {
-    "question": "What is the ISO currency code for Malaysia as used in international trade?",
-    "choices": {
-      "A": "MYR",
-      "B": "MLR",
-      "C": "MYP",
-      "D": "MLS"
-    },
-    "correct": "A",
-    "reason": "MYR is the ISO 4217 currency code for the Malaysian Ringgit."
-  },
-  "311": {
-    "question": "What is the ISO currency code for Brunei Darussalam as used in international trade?",
-    "choices": {
-      "A": "BND",
-      "B": "BNP",
-      "C": "BNY",
-      "D": "BNS"
-    },
-    "correct": "A",
-    "reason": "BND is the ISO 4217 currency code for the Brunei Dollar."
-  },
-  "312": {
-    "question": "What is the ISO currency code for Myanmar as used in international trade?",
-    "choices": {
-      "A": "MMK",
-      "B": "MMR",
-      "C": "MMS",
-      "D": "MMW"
-    },
-    "correct": "A",
-    "reason": "MMK is the ISO 4217 currency code for the Myanmar Kyat."
-  },
-  "313": {
-    "question": "What is the ISO currency code for Thailand as used in international trade?",
-    "choices": {
-      "A": "THK",
-      "B": "THB",
-      "C": "TAB",
-      "D": "THR"
-    },
-    "correct": "B",
-    "reason": "THB is the ISO 4217 currency code for the Thai Baht."
-  },
-  "314": {
-    "question": "What is the ISO currency code for Indonesia as used in international trade?",
-    "choices": {
-      "A": "IDR",
-      "B": "INR",
-      "C": "IDD",
-      "D": "IDS"
-    },
-    "correct": "A",
-    "reason": "IDR is the ISO 4217 currency code for the Indonesian Rupiah."
-  },
-  "315": {
-    "question": "What is the ISO currency code for India as used in international trade?",
-    "choices": {
-      "A": "IDR",
-      "B": "IND",
-      "C": "INY",
-      "D": "INR"
+      "A": "Four years, renewable once",
+      "B": "Three years, renewable once",
+      "C": "Two years, not renewable",
+      "D": "Five years, not renewable"
     },
     "correct": "D",
-    "reason": "INR is the ISO 4217 currency code for the Indian Rupee."
+    "reason": "The Secretary-General is appointed by the ASEAN Summit for a non-renewable term of five years."
   },
-  "316": {
-    "question": "What is the ISO currency code for Viet Nam as used in international trade?",
+  "119": {
+    "question": "Which statement correctly distinguishes APEC from the WTO?",
     "choices": {
-      "A": "VND",
-      "B": "VNR",
-      "C": "VNS",
-      "D": "VNY"
+      "A": "APEC commitments are voluntary; WTO obligations bind",
+      "B": "APEC settles disputes; the WTO only holds dialogues",
+      "C": "APEC is a customs union; the WTO is a free trade area",
+      "D": "APEC obligations bind; WTO commitments are voluntary"
     },
     "correct": "A",
-    "reason": "VND is the ISO 4217 currency code for the Vietnamese Dong."
+    "reason": "APEC works by consensus and non-binding commitments. WTO agreements are binding and backed by dispute settlement."
   },
-  "317": {
-    "question": "What is the ISO currency code for Switzerland as used in international trade?",
+  "120": {
+    "question": "An agency building a National Single Window wants a standard set of data elements for cross-border regulatory reporting. Which WCO tool serves this?",
     "choices": {
-      "A": "CHF",
-      "B": "SWD",
-      "C": "SWK",
-      "D": "SWF"
-    },
-    "correct": "A",
-    "reason": "CHF is the ISO 4217 currency code for the Swiss Franc."
-  },
-  "318": {
-    "question": "What is the ISO country code assigned to the Republic of the Philippines as used in all international trade agreements?",
-    "choices": {
-      "A": "RP",
-      "B": "PP",
-      "C": "PI",
-      "D": "PH"
+      "A": "HS Explanatory Notes",
+      "B": "Arusha Declaration",
+      "C": "Time Release Study",
+      "D": "WCO Data Model"
     },
     "correct": "D",
-    "reason": "PH is the ISO 3166 country code for the Philippines."
+    "reason": "The WCO Data Model standardizes the data that traders report to customs and other border agencies."
   },
-  "319": {
-    "question": "The economic partnership agreed upon among the 10 ASEAN Members, Australia, China, Japan, South Korea and New Zealand is aimed to harmonize the existing Agreements under the ASEAN+FTAs. What is this economic partnership called?",
+  "121": {
+    "question": "Which WTO concept gives developing Members longer transition periods and greater flexibility in meeting obligations?",
     "choices": {
-      "A": "ASEAN+6 Economic Partnership",
-      "B": "Comprehensive Economic Partnership",
-      "C": "Economic Integration Partnership",
-      "D": "Regional Comprehensive Economic Partnership"
-    },
-    "correct": "D",
-    "reason": "The Regional Comprehensive Economic Partnership (RCEP) harmonizes existing ASEAN+FTAs."
-  },
-  "320": {
-    "question": "What is the ISO country code assigned to the Commonwealth of Australia as used in all international trade agreements?",
-    "choices": {
-      "A": "AU",
-      "B": "CA",
-      "C": "AS",
-      "D": "AT"
-    },
-    "correct": "A",
-    "reason": "AU is the ISO 3166 country code for Australia."
-  },
-  "321": {
-    "question": "The Member States of the Philippine - European Free Trade Association FTA are listed under which of the following choices?",
-    "choices": {
-      "A": "The Republic of the Philippines, the Kingdom of Belgium, Kingdom of Norway, Switzerland and Iceland",
-      "B": "The Republic of the Philippines, the Swiss Confederation, the Kingdom of Netherlands, Kingdom of Norway and Republic of Ireland",
-      "C": "The Republic of the Philippines, Republic of Iceland, Government of Ireland, the United Kingdom and Principality of Liechtenstein",
-      "D": "The Republic of the Philippines, Republic of Iceland, the Principality of Liechtenstein, the Kingdom of Norway and the Swiss Confederation"
-    },
-    "correct": "D",
-    "reason": "PH-EFTA parties are the Philippines, Iceland, Liechtenstein, Norway, and Switzerland (Swiss Confederation)."
-  },
-  "322": {
-    "question": "Which one among the following trade agreements does not give concession rates to imports coming from Viet Nam into the Philippines?",
-    "choices": {
-      "A": "ATIGA",
-      "B": "RCEP",
-      "C": "PJEPA",
-      "D": "Both ATIGA and RCEP"
+      "A": "Most-favoured-nation treatment",
+      "B": "National treatment",
+      "C": "Special and differential treatment",
+      "D": "Reciprocity of concessions"
     },
     "correct": "C",
-    "reason": "PJEPA is a bilateral agreement between the Philippines and Japan; Viet Nam is not a party. ATIGA and RCEP both apply between the Philippines and Viet Nam."
+    "reason": "Special and differential treatment provisions recognize the needs of developing and least-developed Members."
   },
-  "323": {
-    "question": "Pursuant to Article 16, Chapter 2 on the classification of goods under the PJEPA, what is the tariff nomenclature utilized by the Philippines and Japan under the PJEPA?",
+  "122": {
+    "question": "Which subsidies are prohibited outright under the WTO Agreement on Subsidies and Countervailing Measures?",
     "choices": {
-      "A": "Harmonized Commodity Description and Coding System",
-      "B": "ASEAN Harmonized Tariff Nomenclature",
-      "C": "TAP-AHTN 2017",
-      "D": "The tariff nomenclature of the exporting Party"
+      "A": "Those tied to exports or to using local over imported goods",
+      "B": "Those for basic research that are open to all local industries",
+      "C": "Those given to any enterprise in a disadvantaged farm region",
+      "D": "Those open to all firms under neutral and objective criteria"
     },
     "correct": "A",
-    "reason": "PJEPA utilizes the Harmonized Commodity Description and Coding System (HS) for goods classification."
+    "reason": "The SCM Agreement prohibits export subsidies and subsidies contingent on using domestic over imported goods."
   },
-  "324": {
-    "question": "Which one among the following is a bilateral agreement?",
+  "123": {
+    "question": "A Member adopts a measure necessary to protect human health that would otherwise breach GATT. Which article may justify it?",
     "choices": {
-      "A": "ACFTA",
-      "B": "PJEPA",
-      "C": "ATIGA",
-      "D": "RCEP"
-    },
-    "correct": "B",
-    "reason": "PJEPA (Philippines-Japan Economic Partnership Agreement) is a bilateral agreement."
-  },
-  "325": {
-    "question": "Which among the following preferential trading agreements has provisions for reciprocal tariff rate treatment of goods under the Sensitive List of the exporting Party?",
-    "choices": {
-      "A": "AHKFTA",
-      "B": "PJEPA",
-      "C": "RCEP",
-      "D": "AKFTA"
+      "A": "Article XXIV",
+      "B": "Article VI",
+      "C": "Article X",
+      "D": "Article XX"
     },
     "correct": "D",
-    "reason": "AKFTA (ASEAN-Korea Free Trade Agreement) has provisions for reciprocal tariff treatment of Sensitive List goods."
+    "reason": "GATT Art. XX General Exceptions covers measures necessary to protect human, animal or plant life or health, subject to its conditions."
   },
-  "326": {
-    "question": "Which of the following is a combined declaration and certificate used under the Generalized System of Preferences (GSP) as proof of origin of goods?",
+  "124": {
+    "question": "Under the Agreement on Agriculture, what is Green Box support?",
     "choices": {
-      "A": "Proof of Origin Form G",
-      "B": "Certificate of Origin Form B",
-      "C": "Proof of Origin Form GSP",
-      "D": "Certificate of Origin Form A"
-    },
-    "correct": "D",
-    "reason": "Certificate of Origin Form A is used as proof of origin under the GSP scheme."
-  },
-  "327": {
-    "question": "What is the ISO country code assigned to the Socialist Republic of Viet Nam as used in all international trade agreements?",
-    "choices": {
-      "A": "VN",
-      "B": "VI",
-      "C": "VM",
-      "D": "VT"
+      "A": "Support with no or minimal trade distortion",
+      "B": "Support tied directly to the volume produced",
+      "C": "Tariffs charged above the minimum access volume",
+      "D": "Subsidies paid only when a crop is exported"
     },
     "correct": "A",
-    "reason": "VN is the ISO 3166 country code for Viet Nam."
+    "reason": "Green Box measures cause no more than minimal distortion and are exempt from reduction commitments."
   },
-  "328": {
-    "question": "Which of the following recommended the creation of a 'Generalized System of Tariff Preferences' in 1968 wherein industrialized countries would grant autonomous trade preferences to all developing countries?",
+  "125": {
+    "question": "What is a main long-term aim of the WTO Agreement on Rules of Origin?",
     "choices": {
-      "A": "The World Trade Organization",
-      "B": "The Customs Cooperation Council",
-      "C": "The United Nations Conference on Trade and Development",
-      "D": "The General Agreement on Tariffs and Trade"
+      "A": "Removing origin marking on traded goods",
+      "B": "Harmonizing the origin rules of all FTAs",
+      "C": "Harmonizing non-preferential rules of origin",
+      "D": "Setting one tariff rate for each origin"
     },
     "correct": "C",
-    "reason": "UNCTAD recommended the creation of the Generalized System of Preferences (GSP) in 1968."
+    "reason": "The Agreement sets up a work programme to harmonize non-preferential rules of origin."
   },
-  "329": {
-    "question": "What is the ISO country code assigned to the People's Republic of China as used in all international trade agreements?",
+  "126": {
+    "question": "A Member requires foreign investors to source at least 50% of their inputs locally. Which WTO agreement does this measure mainly offend?",
     "choices": {
-      "A": "PC",
-      "B": "RC",
-      "C": "CN",
-      "D": "CH"
-    },
-    "correct": "C",
-    "reason": "CN is the ISO 3166 country code for China."
-  },
-  "330": {
-    "question": "What is the primary purpose of the AHKFTA?",
-    "choices": {
-      "A": "To establish a common currency between ASEAN and Hong Kong.",
-      "B": "To promote trade and investment in the AHKFTA region.",
-      "C": "To create a military alliance.",
-      "D": "To regulate environmental standards."
-    },
-    "correct": "B",
-    "reason": "AHKFTA (ASEAN-Hong Kong Free Trade Area) promotes trade and investment between ASEAN and Hong Kong."
-  },
-  "331": {
-    "question": "What does the Philippines-EFTA FTA cover?",
-    "choices": {
-      "A": "Only trade in goods",
-      "B": "Trade in goods, trade in services, investment, competition, intellectual property, government procurement, and trade and sustainable development",
-      "C": "Trade in services and investment",
-      "D": "Intellectual property and government procurement"
-    },
-    "correct": "B",
-    "reason": "PH-EFTA covers trade in goods, services, investment, competition, IP, government procurement, and sustainable development."
-  },
-  "332": {
-    "question": "What is the ISO country code assigned to the Hong Kong Special Administrative Region of the People's Republic of China as used in all international trade agreements?",
-    "choices": {
-      "A": "HK",
-      "B": "HO",
-      "C": "HN",
-      "D": "HG"
+      "A": "TRIMs Agreement",
+      "B": "TRIPS Agreement",
+      "C": "SPS Agreement",
+      "D": "Import Licensing Agreement"
     },
     "correct": "A",
-    "reason": "HK is the ISO 3166 country code for Hong Kong."
+    "reason": "The Agreement on Trade-Related Investment Measures bars local content requirements inconsistent with national treatment."
   },
-  "333": {
-    "question": "ISO 4217 is the international standard that assigns alphabetic and numeric codes to currencies, including their minor units. Under this system, which country's currency is represented by the code 'INR'?",
+  "127": {
+    "question": "A trademark owner asks customs to suspend the release of suspected counterfeit goods. Which WTO agreement provides for such border measures?",
     "choices": {
-      "A": "Israel",
-      "B": "Iran",
-      "C": "Indonesia",
-      "D": "India"
+      "A": "Customs Valuation Agreement",
+      "B": "TRIPS Agreement",
+      "C": "TRIMs Agreement",
+      "D": "TBT Agreement"
+    },
+    "correct": "B",
+    "reason": "The TRIPS Agreement contains border measures allowing right holders to request suspension of release."
+  },
+  "128": {
+    "question": "Which Trade Facilitation Agreement measure lets traders submit data once through one entry point for all border agencies?",
+    "choices": {
+      "A": "Post-clearance audit",
+      "B": "Single window",
+      "C": "Pre-arrival processing",
+      "D": "Advance ruling"
+    },
+    "correct": "B",
+    "reason": "Under a single window, documents and data are submitted through one point and shared among the agencies concerned."
+  },
+  "129": {
+    "question": "Which GATT article requires Members to publish their trade laws and regulations promptly?",
+    "choices": {
+      "A": "Article II",
+      "B": "Article XI",
+      "C": "Article X",
+      "D": "Article III"
+    },
+    "correct": "C",
+    "reason": "GATT Art. X covers publication and administration of trade regulations."
+  },
+  "130": {
+    "question": "Which set correctly names APEC's three pillars of work?",
+    "choices": {
+      "A": "Liberalization, dispute settlement, and development aid",
+      "B": "Security, business facilitation, and labor migration",
+      "C": "Liberalization, business facilitation, and ECOTECH",
+      "D": "Common tariff, business facilitation, and monetary union"
+    },
+    "correct": "C",
+    "reason": "APEC's pillars are trade and investment liberalization, business facilitation, and economic and technical cooperation (ECOTECH)."
+  },
+  "131": {
+    "question": "May an ASEAN Member newly introduce a tariff-rate quota on goods originating in another Member State?",
+    "choices": {
+      "A": "Yes, after announcing it in the Member's own gazette",
+      "B": "No, ATIGA bars it unless the Agreement provides otherwise",
+      "C": "Yes, freely, as ATIGA only regulates in-quota tariff rates",
+      "D": "Yes, for any good with an MFN rate above 10%"
+    },
+    "correct": "B",
+    "reason": "ATIGA commits Member States not to introduce tariff-rate quotas on originating goods, except as the Agreement provides."
+  },
+  "132": {
+    "question": "A consultancy asks if ATIGA liberalizes the cross-border supply of its services within ASEAN. What is the correct answer?",
+    "choices": {
+      "A": "Yes, if the services are billed in US dollars",
+      "B": "No, services fall under separate ASEAN agreements",
+      "C": "Yes, ATIGA covers both goods and all services",
+      "D": "No, ASEAN has no agreement on services at all"
+    },
+    "correct": "B",
+    "reason": "ATIGA covers trade in goods. Services are covered by AFAS and the ASEAN Trade in Services Agreement."
+  },
+  "133": {
+    "question": "AFTA is a free trade area rather than a customs union. What does this mean for its members?",
+    "choices": {
+      "A": "All remove tariffs on imports from any source",
+      "B": "All apply one common tariff to non-members",
+      "C": "Each keeps its own tariffs toward non-members",
+      "D": "All share customs revenue through one fund"
+    },
+    "correct": "C",
+    "reason": "A customs union has a common external tariff. In a free trade area each member sets its own tariffs toward outsiders."
+  },
+  "134": {
+    "question": "A Member State levies a higher internal tax on goods from another ASEAN Member than on like local goods. Which ATIGA obligation is breached?",
+    "choices": {
+      "A": "Most-favoured-nation treatment",
+      "B": "Regional cumulation",
+      "C": "Direct consignment",
+      "D": "National treatment"
     },
     "correct": "D",
-    "reason": "INR is the ISO 4217 currency code for India."
+    "reason": "ATIGA requires national treatment on internal taxation and regulation."
   },
-  "334": {
-    "question": "The Regional Comprehensive Economic Partnership (RCEP) is a pact between ASEAN member states and their preferential trade partners. Which of the following is not a party to the RCEP?",
+  "135": {
+    "question": "What is ATIGA's stated objective?",
     "choices": {
-      "A": "China",
-      "B": "South Korea",
-      "C": "India",
-      "D": "Japan"
-    },
-    "correct": "C",
-    "reason": "India withdrew from RCEP negotiations and is not a party to the agreement."
-  },
-  "335": {
-    "question": "Go-karts equipped with 1,000 cc gasoline engines are set to be imported from Malaysia in CKD (Completely Knocked-Down) condition. Assuming the origin criteria are met, under which of the following Preferential Trade Agreements can they be traded?",
-    "choices": {
-      "A": "The PJEPA",
-      "B": "The ACFTA",
-      "C": "The ATIGA",
-      "D": "The PH-EFTA"
-    },
-    "correct": "C",
-    "reason": "Malaysia and the Philippines are both ASEAN members, so ATIGA (and RCEP) apply. PJEPA and PH-EFTA are bilateral agreements with other parties, and ACFTA covers ASEAN-China trade."
-  },
-  "336": {
-    "question": "Prior to ATIGA, this was the primary instrument for realizing the objective of AFTA. Which one is it?",
-    "choices": {
-      "A": "Trade Remedy Measures",
-      "B": "CEPT Scheme",
-      "C": "AICO Scheme",
-      "D": "AISP Scheme"
-    },
-    "correct": "B",
-    "reason": "The Common Effective Preferential Tariff (CEPT) Scheme was the primary instrument for AFTA before ATIGA."
-  },
-  "337": {
-    "question": "What is the scheme where developed countries offer non-reciprocal preferential treatment such as zero or low tariffs on imports originating in developing countries?",
-    "choices": {
-      "A": "Special and Differential Treatment",
-      "B": "Generalized System of Preferences",
-      "C": "MFN Treatment",
-      "D": "Tariff Rate Non-Reciprocity"
-    },
-    "correct": "B",
-    "reason": "The Generalized System of Preferences (GSP) offers non-reciprocal preferential treatment to developing countries."
-  },
-  "338": {
-    "question": "What is the ISO country code assigned to Japan as used in all international trade agreements?",
-    "choices": {
-      "A": "JA",
-      "B": "JP",
-      "C": "JN",
-      "D": "JY"
-    },
-    "correct": "B",
-    "reason": "JP is the ISO 3166 country code for Japan."
-  },
-  "339": {
-    "question": "What is the CO form used under the AJCEP Agreement?",
-    "choices": {
-      "A": "CO Form PJ",
-      "B": "CO Form JP",
-      "C": "CO Form AJC",
-      "D": "CO Form AJ"
-    },
-    "correct": "D",
-    "reason": "CO Form AJ is used under the ASEAN-Japan Comprehensive Economic Partnership (AJCEP) Agreement."
-  },
-  "340": {
-    "question": "Current RCEP membership consists of how many countries?",
-    "choices": {
-      "A": "17",
-      "B": "16",
-      "C": "15",
-      "D": "14"
-    },
-    "correct": "C",
-    "reason": "RCEP currently has 15 member countries (10 ASEAN + 5 FTA partners: Australia, China, Japan, South Korea, New Zealand)."
-  },
-  "341": {
-    "question": "Among the following free trade agreements, which one is a regional free trade agreement?",
-    "choices": {
-      "A": "PH-EFTA",
-      "B": "ACFTA",
-      "C": "GSP",
-      "D": "PJEPA"
-    },
-    "correct": "B",
-    "reason": "ACFTA (ASEAN-China Free Trade Area) is a regional free trade agreement."
-  },
-  "342": {
-    "question": "What CO Form is used under ATIGA?",
-    "choices": {
-      "A": "CO Form A",
-      "B": "CO Form D",
-      "C": "CO Form E",
-      "D": "CO Form AT"
-    },
-    "correct": "B",
-    "reason": "CO Form D is used under the ATIGA."
-  },
-  "343": {
-    "question": "What is the tariff nomenclature utilized by Indonesia and Malaysia under the ATIGA?",
-    "choices": {
-      "A": "HS",
-      "B": "AHTN",
-      "C": "TAP AHTN 2017",
-      "D": "The Tariff Nomenclature of exporting party"
-    },
-    "correct": "B",
-    "reason": "ASEAN Member States utilize the AHTN (ASEAN Harmonized Tariff Nomenclature) under ATIGA."
-  },
-  "344": {
-    "question": "It is the first bilateral economic agreement entered into by the Philippines. It was signed on September 9, 2006 in Helsinki, Finland, was ratified on October 8, 2008 pursuant to Senate Resolution No. 131, and was implemented on December 11, 2008.",
-    "choices": {
-      "A": "PH-EFTA",
-      "B": "AJCEP",
-      "C": "RCEP",
-      "D": "PJEPA"
-    },
-    "correct": "D",
-    "reason": "PJEPA (Philippines-Japan Economic Partnership Agreement) was the first bilateral economic agreement entered into by the Philippines."
-  },
-  "345": {
-    "question": "Which CO Form is used under ACFTA?",
-    "choices": {
-      "A": "CO Form CH",
-      "B": "CO Form AC",
-      "C": "CO Form E",
-      "D": "CO Form A"
-    },
-    "correct": "C",
-    "reason": "CO Form E is used under the ACFTA (ASEAN-China Free Trade Area)."
-  },
-  "346": {
-    "question": "The Philippines is a beneficiary to which of the following GSP Donors?",
-    "choices": {
-      "A": "Pakistan",
-      "B": "China",
-      "C": "Japan",
-      "D": "Korea"
-    },
-    "correct": "C",
-    "reason": "The Philippines is a GSP beneficiary to Japan, among other developed countries."
-  },
-  "347": {
-    "question": "It is a free trade agreement among the 10 ASEAN Member States and Hong Kong, China.",
-    "choices": {
-      "A": "AIFTA",
-      "B": "AKFTA",
-      "C": "AHKFTA",
-      "D": "GSP"
-    },
-    "correct": "C",
-    "reason": "AHKFTA (ASEAN-Hong Kong Free Trade Agreement) is the FTA between ASEAN and Hong Kong."
-  },
-  "348": {
-    "question": "ISO 4217 is the international standard that assigns alphabetic and numeric codes to currencies, including their minor units. Under this system, which country's currency is represented by the code 'CHF'?",
-    "choices": {
-      "A": "Liechtenstein",
-      "B": "New Zealand",
-      "C": "Australia",
-      "D": "Norway"
+      "A": "Free flow of goods toward a single market and production base",
+      "B": "One common external tariff against all non-ASEAN countries",
+      "C": "A common currency and central bank for all ASEAN members",
+      "D": "Unrestricted movement of all workers throughout ASEAN"
     },
     "correct": "A",
-    "reason": "CHF is the ISO 4217 currency code for Switzerland and Liechtenstein."
+    "reason": "ATIGA aims at free flow of goods as a principal means to establish a single market and production base."
   },
-  "349": {
-    "question": "It is a free trade agreement to broaden and deepen ASEAN's engagement with Australia, China, Japan, Korea and New Zealand, signed on 15 November 2020.",
+  "136": {
+    "question": "A Form D has a minor typographical error, but it clearly corresponds to the goods presented. What is the effect under ATIGA?",
     "choices": {
-      "A": "GSP",
-      "B": "PH-EFTA",
-      "C": "RCEP",
-      "D": "ATIGA"
+      "A": "The error does not by itself invalidate it",
+      "B": "It halves the preferential margin allowed",
+      "C": "It needs approval from the ASEAN Secretariat",
+      "D": "It is void and the MFN rate must apply"
+    },
+    "correct": "A",
+    "reason": "Under the ATIGA OCP, minor discrepancies do not automatically invalidate a Form D that corresponds to the goods."
+  },
+  "137": {
+    "question": "Customs has reasonable doubt about a Form D and requests verification. The goods are not restricted and no fraud is suspected. What may it do meanwhile?",
+    "choices": {
+      "A": "Return the goods to the exporting country at once",
+      "B": "Suspend preference and release the goods under safeguards",
+      "C": "Grant preference permanently and close the verification",
+      "D": "Forfeit the goods at once as a case of outright smuggling"
+    },
+    "correct": "B",
+    "reason": "The importing Member may suspend preferential treatment pending verification and release the goods subject to administrative measures."
+  },
+  "138": {
+    "question": "The MFN and ATIGA rates on a product are both zero. Does the importer need a Form D to pay no import duty?",
+    "choices": {
+      "A": "No, because ASEAN goods are never dutiable",
+      "B": "Yes, or else the general safeguard applies",
+      "C": "Yes, no duty is ever zero without a Form D",
+      "D": "No, the MFN rate already gives zero duty"
+    },
+    "correct": "D",
+    "reason": "A proof of origin is needed only to claim a preferential rate. A zero MFN rate applies without it, though VAT may still be due."
+  },
+  "139": {
+    "question": "A shipment from China has items covered by a valid Form E and other items not listed on it. How should preference be applied?",
+    "choices": {
+      "A": "To no items, as one gap voids the whole claim",
+      "B": "Only to covered items that meet the origin rules",
+      "C": "To all items, as they arrived in one shipment",
+      "D": "To all items valued below the covered ones"
+    },
+    "correct": "B",
+    "reason": "Preference attaches to the goods covered by the proof of origin that satisfy the rules. The other items pay the MFN rate."
+  },
+  "140": {
+    "question": "An importer of originating Australian goods wants a preferential rate. Under which agreements may it consider claiming?",
+    "choices": {
+      "A": "AJCEP or RCEP",
+      "B": "AANZFTA or ACFTA",
+      "C": "AANZFTA or RCEP",
+      "D": "AKFTA or AIFTA"
     },
     "correct": "C",
-    "reason": "RCEP (Regional Comprehensive Economic Partnership) was signed on 15 November 2020."
+    "reason": "Australia is a party to AANZFTA and RCEP together with the Philippines."
   },
-  "350": {
-    "question": "It is the second bilateral agreement the Philippines has entered into and was signed in Bern, Switzerland on April 28, 2016. The Philippines deposited its instrument of Ratification on 22 Mar 2018.",
+  "141": {
+    "question": "Under the PH-KR FTA, what proof of origin is accepted besides Form PH-KR?",
     "choices": {
-      "A": "PJEPA",
-      "B": "PH-EFTA",
-      "C": "RCEP",
-      "D": "GSP"
-    },
-    "correct": "B",
-    "reason": "PH-EFTA (Philippines-European Free Trade Association) was signed on April 28, 2016."
-  },
-  "351": {
-    "question": "ISO 4217 is the international standard that assigns alphabetic and numeric codes to currencies, including their minor units. Under this system, which country's currency is represented by the code 'CAD'?",
-    "choices": {
-      "A": "China",
-      "B": "Canada",
-      "C": "Cambodia",
-      "D": "Czech Republic"
-    },
-    "correct": "B",
-    "reason": "CAD is the ISO 4217 currency code for Canada."
-  },
-  "352": {
-    "question": "The Philippines-European Free Trade Association Free Trade Agreement (PH-EFTA FTA) with the EFTA States was signed on April 28, 2016. Which of the following is not among the EFTA states under the agreement?",
-    "choices": {
-      "A": "Liechtenstein",
-      "B": "Ireland",
-      "C": "Switzerland",
-      "D": "Norway"
-    },
-    "correct": "B",
-    "reason": "Ireland is not an EFTA state; EFTA members are Iceland, Liechtenstein, Norway, and Switzerland."
-  },
-  "353": {
-    "question": "Under which of the following FTAs will Indonesia NOT be able to avail of preferential trade when importing into the Philippines?",
-    "choices": {
-      "A": "ATIGA",
-      "B": "RCEP",
-      "C": "Both ATIGA and RCEP",
-      "D": "PH-EFTA"
-    },
-    "correct": "D",
-    "reason": "PH-EFTA is a bilateral agreement between the Philippines and the EFTA States; Indonesia is not a party. ATIGA and RCEP both cover Indonesia-Philippines trade."
-  },
-  "354": {
-    "question": "It was signed on 26 February 2009 at Cha-am, Thailand, and entered into force on 17 May 2010. It is the enhancement and consolidation of all existing provisions of the CEPT-AFTA Scheme and relevant ASEAN economic agreements and instruments.",
-    "choices": {
-      "A": "ACFTA",
-      "B": "ATIGA",
-      "C": "RCEP",
-      "D": "PH-EFTA"
-    },
-    "correct": "B",
-    "reason": "ATIGA (ASEAN Trade in Goods Agreement) was signed on 26 February 2009 and entered into force on 17 May 2010."
-  },
-  "355": {
-    "question": "Among the following, which is the latest bilateral agreement the Philippines has entered into?",
-    "choices": {
-      "A": "ACFTA",
-      "B": "PH-EFTA",
-      "C": "AIFTA",
-      "D": "PH-KR FTA"
-    },
-    "correct": "D",
-    "reason": "The PH-KR FTA (Philippines-South Korea Free Trade Agreement) is the latest bilateral agreement entered into by the Philippines."
-  },
-  "356": {
-    "question": "Except for one, the following are not regarded as wholly obtained goods under Article 27 of the ATIGA ROO:",
-    "choices": {
-      "A": "Processed mixed fruits derived from plants grown and harvested in the Philippines and packed with imported transparent plastic bags for retail sale in Singapore.",
-      "B": "Canned sardines processed in the high seas on board factory ships manned entirely by Filipino crew. The ship is Japanese owned with its flag on it.",
-      "C": "A Thai-speaking parrot trapped in Malaysia, taught how to speak Malay, then exported to Brunei.",
-      "D": "The Philippines exports steel ingots derived from melting steel scrap gathered from the stamping plant of a Filipino-owned appliance manufacturer in Indonesia."
-    },
-    "correct": "A",
-    "reason": "Under ATIGA Article 26/27, plants grown and harvested in the exporting Member State are wholly obtained; imported retail packaging does not affect this status. By contrast: (B) fails because the vessel is Japanese-flagged/owned, not registered to fly the Philippine flag; (C) fails because the parrot was trapped in Malaysia, not in Brunei (the claimed exporting State); (D) fails because the scrap was sourced from a plant located in Indonesia, not the Philippines - foreign ownership of that plant does not cure the foreign sourcing."
-  },
-  "357": {
-    "question": "Which of the following groups of different criteria defines the concept of sufficient working or processing under the substantial transformation provision of the ATIGA ROO?",
-    "choices": {
-      "A": "Change in Tariff Classification criterion, Value-added criterion, and Technical Requirement criterion",
-      "B": "Change in Tariff Classification criterion, Wholly-obtained criterion, and Value-added criterion",
-      "C": "Value-added criterion, Wholly-obtained criterion, and Technical Requirement criterion",
-      "D": "Value-added criterion, Substantial Transformation criterion, and Change in Tariff Classification criterion"
-    },
-    "correct": "A",
-    "reason": "Sufficient working or processing is defined by Change in Tariff Classification, Value-added, and Technical Requirement criteria."
-  },
-  "358": {
-    "question": "Under the Build-Down Method formula for the calculation of the RVC value of the final good destined for export under the AANZFTA ROO, what element is subtracted from the FOB value?",
-    "choices": {
-      "A": "CIF Value of Non-Originating Materials",
-      "B": "FOB Value of Non-Originating Materials",
-      "C": "CIF Value of Originating Materials",
-      "D": "AANZFTA Material Costs"
-    },
-    "correct": "A",
-    "reason": "Under the AANZFTA Build-Down Method, RVC = (FOB - VNM)/FOB x 100, where VNM (Value of Non-Originating Materials) is measured at its CIF value at the time of importation - not its FOB value."
-  },
-  "359": {
-    "question": "Under the De Minimis provision of AANZFTA, which of the following statements is true?",
-    "choices": {
-      "A": "The value of all non-originating materials used in the production of the good that did not undergo the required change in tariff classification does not exceed 10% of the FOB Value.",
-      "B": "For a good provided under Chapters 50 to 63 of the HS Code, the weight of all non-originating materials that did not undergo the required change in tariff classification does not exceed 10% of the total weight of the good.",
-      "C": "The value of the materials that did not satisfy the change in tariff classification shall be included in the value of non-originating materials for any applicable regional value content requirement.",
-      "D": "All the statements are true."
-    },
-    "correct": "D",
-    "reason": "All the statements are true under the De Minimis provision of AANZFTA."
-  },
-  "360": {
-    "question": "What is the required range of the Regional Value Content to be eligible for partial accumulation under the ATIGA ROO?",
-    "choices": {
-      "A": "From 30% to 40%",
-      "B": "From 40% to not more than 60%",
-      "C": "Less than 40%",
-      "D": "From 20% to less than 40%"
-    },
-    "correct": "D",
-    "reason": "Under the ATIGA ROO, partial accumulation applies when the material/good achieves a Regional Value Content of at least 20% but less than 40%. A good with RVC of 40% or more would qualify for full accumulation (treated as fully originating)."
-  },
-  "361": {
-    "question": "Which one among the following is a set of principles used to determine the country of origin of a good for purposes of international trade?",
-    "choices": {
-      "A": "Tariff Classification Ruling",
-      "B": "Certificate of Origin",
-      "C": "General Interpretative Rules",
-      "D": "Rules of Origin"
-    },
-    "correct": "D",
-    "reason": "Rules of Origin are the principles used to determine the country of origin of a good."
-  },
-  "362": {
-    "question": "What is the specific term referred to goods that are made entirely in the exporting country exclusively from originating materials produced in that same country?",
-    "choices": {
-      "A": "Substantially transformed goods",
-      "B": "Originating goods",
-      "C": "Wholly-Obtained goods",
-      "D": "Exportable goods"
+      "A": "A commercial invoice signed by any trader",
+      "B": "A Form AK endorsed by any chamber of commerce",
+      "C": "An origin declaration by an approved exporter",
+      "D": "A statement on origin from a REX exporter"
     },
     "correct": "C",
-    "reason": "Wholly-Obtained goods are made entirely in the exporting country from originating materials."
+    "reason": "The PH-KR FTA accepts Form PH-KR or an origin declaration made by an approved exporter."
   },
-  "363": {
-    "question": "The Product Specific Rule (PSR) of this FTA requires an RVC 35% plus a Change in Tariff Subheading. What FTA is being referred to?",
+  "142": {
+    "question": "Under the PH-EFTA FTA, for at least how long must an exporter keep a copy of the origin declaration and supporting documents?",
     "choices": {
-      "A": "AKFTA",
-      "B": "AIFTA",
-      "C": "ATIGA",
-      "D": "ACFTA"
-    },
-    "correct": "B",
-    "reason": "The AIFTA general rule of origin is a Regional Value Content of at least 35% plus a Change in Tariff Sub-heading (CTSH). AKFTA's general rule is RVC 40% or a change in tariff heading."
-  },
-  "364": {
-    "question": "Which among the following non-originating parts does not confer a CTH under the AKFTA ROO for wall fans classified under HS code 8414.51?",
-    "choices": {
-      "A": "Motor (HS 8501.10)",
-      "B": "Cover (HS 8414.90)",
-      "C": "Electrical cord (HS 8544.42)",
-      "D": "Switches (HS 8536.50)"
-    },
-    "correct": "B",
-    "reason": "Cover (HS 8414.90) is classified under the same heading 8414 as the final product, so it does not confer a Change in Tariff Heading (CTH)."
-  },
-  "365": {
-    "question": "Under the ATIGA ROO, what is the General Rule in determining whether a not wholly produced or obtained product for export to another ASEAN Member State is originating or not?",
-    "choices": {
-      "A": "Minimum threshold of RVC 40%",
-      "B": "ASEAN content of not less than 40% or CTC",
-      "C": "ASEAN content of not less than 40% or CTH",
-      "D": "ASEAN content of not less than 40% or CTSH"
+      "A": "Ten years",
+      "B": "Two years",
+      "C": "Three years",
+      "D": "One year"
     },
     "correct": "C",
-    "reason": "The ATIGA General Rule for goods not wholly obtained is: ASEAN/Regional Value Content of not less than 40%, OR a Change in Tariff Heading (CTH) at the 4-digit level - not the broader, undefined 'CTC' label."
+    "reason": "The Philippine implementing rules require at least three years from completion of the declaration."
   },
-  "366": {
-    "question": "Which among the following choices is the correct tariff rate applied for a product imported into the Philippines and covered by an e-Form D issued in Viet Nam with the box 'For Partial Cumulation' checked?",
+  "143": {
+    "question": "A Philippine exporter claims EU GSP+ preference for its goods. Which origin system applies?",
     "choices": {
-      "A": "MFN rate of duty",
-      "B": "ATIGA rate of duty",
-      "C": "Duty and excise tax free importation",
-      "D": "Partial of the ATIGA rate of duty"
+      "A": "Form D from the Bureau of Customs",
+      "B": "REX statement on origin",
+      "C": "EFTA origin declaration",
+      "D": "Form AANZ certificate"
+    },
+    "correct": "B",
+    "reason": "The EU uses the Registered Exporter (REX) system, under which a registered exporter makes out a statement on origin."
+  },
+  "144": {
+    "question": "An original ATIGA Form D is lost. A certified true copy must be issued no later than what period after the original was issued?",
+    "choices": {
+      "A": "Three months",
+      "B": "One year",
+      "C": "Two years",
+      "D": "Six months"
+    },
+    "correct": "B",
+    "reason": "The ATIGA OCP allows a certified true copy no later than one year from issuance of the original."
+  },
+  "145": {
+    "question": "Under RCEP, a proof of origin is not required for a consignment whose customs value does not exceed which amount?",
+    "choices": {
+      "A": "US$200",
+      "B": "US$100",
+      "C": "US$600",
+      "D": "US$1,000"
     },
     "correct": "A",
-    "reason": "A Form D with 'Partial Cumulation' ticked is issued for cumulation purposes only (RVC less than 40% under ATIGA Art. 30(2)). The good itself is not ATIGA-originating, so the ATIGA rate is not accorded and the MFN rate applies."
+    "reason": "RCEP waives the proof of origin for importations not exceeding US$200, or a higher amount a Party sets."
   },
-  "367": {
-    "question": "Digital color printers classified under HS 8443.32 were manufactured in Indonesia and exported to the Philippines. The non-originating parts were electric motors (HS 8501.20) from USA and electric cables (HS 8544.20) from China. If the ROO used in the manufacture of subject printers was CTH, were the goods considered originating or non-originating pursuant to the CTC rule of the ATIGA ROO?",
+  "146": {
+    "question": "A good has originating materials of US$3,000, labor US$800, overhead US$500, other costs US$200, profit US$500 and an FOB value of US$12,000. Does it meet ATIGA RVC 40%?",
     "choices": {
-      "A": "Not originating since the classification of both the non-originating parts are different from the classification of the final product.",
-      "B": "It is originating because the exported good came from Indonesia.",
-      "C": "Not originating since USA and China are not Party to the AFTA.",
-      "D": "It is originating since there was a tariff shift."
+      "A": "Yes, its RVC is about 58.3%",
+      "B": "Yes, its RVC is about 41.7%",
+      "C": "No, its RVC is about 37.5%",
+      "D": "No, its RVC is about 25.0%"
+    },
+    "correct": "B",
+    "reason": "(3,000 + 800 + 500 + 200 + 500) / 12,000 = 41.7%, which meets the 40% threshold."
+  },
+  "147": {
+    "question": "A good has an FOB value of US$20,000 and non-originating materials of US$12,000. Under the ATIGA RVC40 rule, does it qualify?",
+    "choices": {
+      "A": "Yes, as its RVC is fully 60%",
+      "B": "Yes, as its RVC is exactly 40%",
+      "C": "No, as its RVC is only 37%",
+      "D": "No, as RVC must be above 40%"
+    },
+    "correct": "B",
+    "reason": "(20,000 - 12,000) / 20,000 = 40%. The threshold is not less than 40%."
+  },
+  "148": {
+    "question": "Thailand makes chocolate of heading 18.06 from non-originating cocoa beans of heading 18.01. Is a CTH rule met?",
+    "choices": {
+      "A": "Yes, but only if the beans are roasted abroad",
+      "B": "No, both goods remain within Chapter 18",
+      "C": "No, imported beans can never confer origin",
+      "D": "Yes, the heading changed from 18.01 to 18.06"
     },
     "correct": "D",
-    "reason": "Since the non-originating parts (HS 8501, 8544) are classified under different headings from the final product (8443), a Change in Tariff Heading (CTH) has occurred, making the product originating."
+    "reason": "CTH requires a change at the four-digit level. A change of chapter is not needed."
   },
-  "368": {
-    "question": "Which of the following choices is considered as Neutral Elements under the ATIGA ROO?",
+  "149": {
+    "question": "A product with FOB US$10,000 uses Thai parts worth US$3,000 that qualify under ATIGA with 50% RVC, plus non-ASEAN parts worth US$5,000. What is its build-down RVC?",
     "choices": {
-      "A": "Spare parts, tools and instructional materials exported with the good.",
-      "B": "Packaging and packing materials exported with the good for retail sale.",
-      "C": "Spare parts, materials, supplies used in the maintenance of equipment and buildings.",
-      "D": "Slaughtering of animals by chopping into parts."
+      "A": "35%",
+      "B": "65%",
+      "C": "50%",
+      "D": "20%"
     },
     "correct": "C",
-    "reason": "Spare parts, materials, and supplies used in maintenance of equipment and buildings are considered Neutral Elements."
+    "reason": "The qualifying Thai parts count as 100% originating, so non-originating materials are US$5,000: (10,000 - 5,000) / 10,000 = 50%."
   },
-  "369": {
-    "question": "In the numerator of the Build-Down Formula used in the calculation of the Regional Value Content under the AKFTA, what element is deducted from the FOB value of the final product destined for export?",
+  "150": {
+    "question": "A good must satisfy a change in tariff classification. It is shipped with accessories and tools normally included in its price. How are these treated?",
     "choices": {
-      "A": "Profit, overhead costs, material costs and other local costs",
-      "B": "CIF Value of non-originating materials",
-      "C": "FOB Value of originating materials",
-      "D": "FOB Value of non-originating materials"
-    },
-    "correct": "B",
-    "reason": "Under the AKFTA Build-Down Formula, the value deducted from the FOB value of the final good is the CIF value of the non-originating materials, not their FOB value."
-  },
-  "370": {
-    "question": "Under the AKFTA ROO, what are defined as the rules which specify that the materials have undergone a change in tariff classification or a specific manufacturing or processing operation or satisfy a regional value content or a combination of any of these criteria?",
-    "choices": {
-      "A": "Product Specific Rules",
-      "B": "RVC or CTC Rules",
-      "C": "Mixed Rules",
-      "D": "Substantial Transformation Criterion"
+      "A": "Disregarded in applying the tariff shift test",
+      "B": "Each must make the required tariff shift too",
+      "C": "They make the whole good non-originating",
+      "D": "They must be declared as a separate shipment"
     },
     "correct": "A",
-    "reason": "Product Specific Rules (PSR) specify the criteria for materials to be considered originating."
+    "reason": "Under ATIGA, such accessories are disregarded for a CTC rule, but their value is counted when an RVC rule applies."
   },
-  "371": {
-    "question": "Which ASEAN + FTA includes 'Goods taken from outer space provided that they are obtained by the Party or a person of that Party' in its definition for wholly obtained goods?",
+  "151": {
+    "question": "Identical originating and non-originating materials are mixed in one storage tank. How may origin be determined under ATIGA?",
     "choices": {
-      "A": "ASEAN-China Free Trade Area (ACFTA)",
-      "B": "ASEAN-Japan Comprehensive Economic Partnership Agreement (AJCEPA)",
-      "C": "ASEAN-Korea Free Trade Area (AKFTA)",
-      "D": "ASEAN-Australia-New Zealand Free Trade Area (AANZFTA)"
+      "A": "By an accepted inventory accounting method",
+      "B": "By treating the whole tank as originating",
+      "C": "By treating the whole tank as non-originating",
+      "D": "By the nationality of the warehouse owner"
     },
-    "correct": "B",
-    "reason": "AJCEPA includes 'goods taken from outer space' in its definition of wholly obtained goods."
+    "correct": "A",
+    "reason": "Interchangeable materials may be distinguished by physical separation or by generally accepted accounting principles of inventory management."
   },
-  "372": {
-    "question": "Which of the following statements is erroneous under the provisions of Article 32 (Non-Qualifying Operations) of the JPEPA ROO?",
+  "152": {
+    "question": "Originating goods are sent from Malaysia to an exhibition in the Philippines and sold to a Philippine buyer there. Can they still receive ATIGA preference?",
     "choices": {
-      "A": "Operations to ensure the preservation of products in good condition during transport and storage.",
-      "B": "The goods shall be considered to satisfy the requirement of change in tariff classification or specific manufacturing or processing operation.",
-      "C": "Changes of packaging, breaking up and assembly of packages.",
-      "D": "Disassembly."
-    },
-    "correct": "B",
-    "reason": "Article 32 states that non-qualifying operations do not confer origin; the goods shall not be considered to satisfy the change in tariff classification."
-  },
-  "373": {
-    "question": "Under the ACFTA Agreement, what Certificate of Origin should be issued in China for exports of goods to the Philippines wherein the raw materials used in its production were Indonesia-originating and constituted about 60% of the FOB value of the export good?",
-    "choices": {
-      "A": "CO Form C",
-      "B": "Pro-forma Invoice",
-      "C": "CO Form D",
-      "D": "CO Form E"
+      "A": "Yes, automatically, without any proof of origin",
+      "B": "No, exhibited goods always pay the MFN rate",
+      "C": "No, the sale breaks the direct consignment rule",
+      "D": "Yes, if the exhibition conditions are met"
     },
     "correct": "D",
-    "reason": "CO Form E is used under ACFTA for exports from China to ASEAN countries."
+    "reason": "The ATIGA OCP covers exhibition goods sold in the importing Member, with a Form D indicating the exhibition and other conditions."
   },
-  "374": {
-    "question": "Which one among the following choices is a type of invoice issued in Hong Kong for a product originating in Viet Nam for export to the Philippines under the ATIGA?",
+  "153": {
+    "question": "A Form D could not be presented within its validity period because of force majeure. What may the importing customs authority do?",
     "choices": {
-      "A": "Recurring Invoice",
-      "B": "Back-to-back Certificate of Origin (Form D)",
-      "C": "Third-Party Invoice",
-      "D": "Commercial Invoice"
+      "A": "Treat the goods as prohibited importations",
+      "B": "Reject it, as no exception is ever allowed",
+      "C": "Extend it only by order of the ASEAN Summit",
+      "D": "Accept it despite the late presentation"
+    },
+    "correct": "D",
+    "reason": "The ATIGA OCP allows acceptance when late submission is due to force majeure or other valid causes beyond the exporter's control."
+  },
+  "154": {
+    "question": "A product-specific rule reads 'RVC 40% or CTH'. A good has only 30% RVC, but all its non-originating materials changed heading. Is it originating?",
+    "choices": {
+      "A": "Yes, but it receives only half the preference",
+      "B": "No, the RVC test prevails over a tariff shift",
+      "C": "Yes, meeting either alternative is enough",
+      "D": "No, both alternatives must always be met"
     },
     "correct": "C",
-    "reason": "When goods are transshipped through a third country, a Third-Party Invoice is issued."
+    "reason": "'Or' gives alternative tests, so satisfying CTH alone is sufficient."
   },
-  "375": {
-    "question": "Which among the following choices is a type of Proof of Origin issued by the BOC for various types of sports shoes destined for Indonesia based on the presented original Certificate of Origin issued in Viet Nam for the same goods transshipped through the Philippines?",
+  "155": {
+    "question": "A product-specific rule reads 'RVC 35% and CTSH'. A good meets CTSH but has only 30% RVC. Is it originating?",
     "choices": {
-      "A": "Non-Preferential Certificate of Origin",
-      "B": "Back-to-back Certificate of Origin (Form D)",
-      "C": "Electronic Certificate of Origin (e-Form D)",
-      "D": "Origin Declaration"
+      "A": "Yes, as 30% is within the de minimis rule",
+      "B": "No, both requirements must be satisfied",
+      "C": "Yes, meeting the tariff shift is enough",
+      "D": "Yes, but only when shipped back-to-back"
     },
     "correct": "B",
-    "reason": "A Back-to-back Certificate of Origin (Form D) is issued when goods are transshipped through an intermediate party."
+    "reason": "'And' makes the two tests cumulative."
   },
-  "376": {
-    "question": "Under the ATIGA Operational Certification Procedures, which entity retains the duplicate copy of the duly issued Certificate of Origin Form D?",
+  "156": {
+    "question": "A seller fixes the price of goods on condition that the buyer also buys other goods in set quantities, and the effect cannot be valued. What follows?",
     "choices": {
-      "A": "The exporter",
-      "B": "The issuing authority",
-      "C": "The importer",
-      "D": "The Customs Authority of the importing Member State"
+      "A": "The goods are valued under Method Six at once",
+      "B": "Method One cannot be used for the goods",
+      "C": "The other goods are added as an assist",
+      "D": "Method One applies to the invoice price"
     },
     "correct": "B",
-    "reason": "The original CO Form D goes to the importer for submission to the Customs Authority at importation, the duplicate is retained by the Issuing Authority, and the triplicate is retained by the exporter."
+    "reason": "CMTA Sec. 701(b): transaction value is unavailable if the sale or price is subject to a condition whose value cannot be determined."
   },
-  "377": {
-    "question": "To be eligible in availing the concession rates under the ATIGA, the product imported into the Philippines must meet the following, except for one. Which one among the following choices is not a requirement?",
+  "157": {
+    "question": "Which restriction imposed on the buyer does NOT prevent the use of transaction value?",
     "choices": {
-      "A": "The product should satisfy the ASEAN content of at least 40% value-added.",
-      "B": "The product should be accompanied by a Certificate of Origin Form D.",
-      "C": "The product should be included in the Inclusion List of both the importing and exporting Member States.",
-      "D": "The importer should have secured a CO from the BOC."
-    },
-    "correct": "D",
-    "reason": "The CO is issued by the exporting country's issuing authority, not by the importer from the BOC."
-  },
-  "378": {
-    "question": "Which of the following choices is true when it comes to the issuances of Certificates of Origin for wholly-obtained goods?",
-    "choices": {
-      "A": "The Philippines issued Certificate of Origin Form D for export to Indonesia under the AFTA.",
-      "B": "Lao PDR issued Certificate of Origin Form E for export to Indonesia under the ACFTA.",
-      "C": "Singapore issued Certificate of Origin Form AANZ for export to Indonesia under the AANZFTA.",
-      "D": "All the statements are true."
-    },
-    "correct": "A",
-    "reason": "The Philippines issued CO Form D for export to Indonesia under AFTA/ATIGA; the other statements contain incorrect CO forms for their respective FTAs."
-  },
-  "379": {
-    "question": "A consignment of 5 units of 2-burner gas stoves originating in the Philippines valued at US$185.00 is destined for export to Lao PDR under the provisions of the ATIGA. Which one among the choices below is applicable to said transaction?",
-    "choices": {
-      "A": "The production of CO Form D shall be waived and the use of a simplified declaration by the exporter that the gas stoves have originated in the Philippines will be accepted.",
-      "B": "The exporter shall apply in writing to the Bureau of Customs to issue the required CO Form D in order for the goods to be eligible for the preferential ATIGA rate in Lao PDR.",
-      "C": "With the value of only at US185.00, the gas stoves although Philippine originating will not be eligible for the tariff concessions of the ATIGA.",
-      "D": "The said gas stoves will automatically be charged with the MFN rate in Lao PDR."
-    },
-    "correct": "A",
-    "reason": "Under ATIGA, shipments with FOB value of US200.00 and below are waived from the requirement of CO Form D and may use a simplified declaration."
-  },
-  "380": {
-    "question": "Under the ATIGA and ASEAN plus FTAs, which of the following groups of countries had Customs designated to issue Certificates of Origin?",
-    "choices": {
-      "A": "China, Philippines and South Korea",
-      "B": "South Korea, Philippines and Thailand",
-      "C": "China, Philippines and Singapore",
-      "D": "Japan, Philippines and Singapore"
-    },
-    "correct": "A",
-    "reason": "China, Philippines, and South Korea have Customs designated to issue Certificates of Origin."
-  },
-  "381": {
-    "question": "What is the composition of the Certificate of Origin Form D?",
-    "choices": {
-      "A": "2 originals, 2 carbon copies",
-      "B": "1 original, 1 duplicate carbon copy, and 1 triplicate carbon copy",
-      "C": "1 original, 2 duplicate carbon copies, 1 triplicate carbon copy",
-      "D": "1 original and 3 duplicate carbon copies"
-    },
-    "correct": "B",
-    "reason": "CO Form D consists of 1 original, 1 duplicate, and 1 triplicate carbon copy."
-  },
-  "382": {
-    "question": "What is the formal paper size of a Certificate of Origin Form D under the ATIGA?",
-    "choices": {
-      "A": "Letter size",
-      "B": "ISO US Folio size",
-      "C": "Legal size",
-      "D": "ISO A4 size"
-    },
-    "correct": "D",
-    "reason": "The Certificate of Origin Form D under ATIGA uses ISO A4 paper size."
-  },
-  "383": {
-    "question": "South Korea imported steel bars (HS 7214.91) from Japan where it was cut to size, welded, painted and assembled into door frames (HS 7308.30). If the agreed PSR is change to this Subheading from any other Heading, what Certificate of Origin should be issued to avail of the concession rate here in the Philippines?",
-    "choices": {
-      "A": "CO Form JP",
-      "B": "CO Form AK",
-      "C": "CO Form D",
-      "D": "CO Form AJ"
-    },
-    "correct": "B",
-    "reason": "CO Form AK is used under AKFTA for trade between ASEAN and South Korea."
-  },
-  "384": {
-    "question": "A Philippine originating product covered by a Certificate of Origin Form 'D' is valid and eligible for preferential import tariff when exported to which of the following choices?",
-    "choices": {
-      "A": "Indonesia",
-      "B": "Malaysia",
-      "C": "Brunei",
-      "D": "Any of the above"
-    },
-    "correct": "D",
-    "reason": "CO Form D is used under ATIGA, which covers all ASEAN Member States including Indonesia, Malaysia, and Brunei."
-  },
-  "385": {
-    "question": "What is the Certificate of Origin used under the AHKFTA Agreement?",
-    "choices": {
-      "A": "CO Form A",
-      "B": "CO Form AK",
-      "C": "CO Form AHK",
-      "D": "CO Form D"
+      "A": "A ban on resale that sharply lowers the value",
+      "B": "A limit on use that sharply reduces their worth",
+      "C": "A limit on the area where goods may be resold",
+      "D": "A term allowing charitable use of the goods only"
     },
     "correct": "C",
-    "reason": "CO Form AHK is used under the ASEAN-Hong Kong Free Trade Agreement (AHKFTA)."
+    "reason": "CMTA Sec. 701(a) allows restrictions that limit the geographical area of resale, are imposed by law, or do not substantially affect value."
   },
-  "386": {
-    "question": "Which one among the following are a set of principles used to determine the country of origin of a good for purposes of international trade?",
+  "158": {
+    "question": "A parent company sells goods to its Philippine subsidiary. Which statement about transaction value is correct?",
     "choices": {
-      "A": "Tariff Classification Ruling",
-      "B": "Certificate of Origin",
-      "C": "General Interpretative Rules",
-      "D": "Rules of Origin"
+      "A": "It is accepted only if the parent holds under 5% of shares",
+      "B": "It may be accepted if it closely approximates a test value",
+      "C": "It is automatically rejected because the parties are related",
+      "D": "It is replaced by the Philippine retail price of the goods"
+    },
+    "correct": "B",
+    "reason": "CMTA Sec. 701: in related-party sales, the value is accepted when the importer shows it closely approximates one of the test values."
+  },
+  "159": {
+    "question": "Goods are sold at US$40,000 FCA. The buyer also bears a US$2,000 royalty due as a condition of sale, a US$1,000 mould assist, US$3,000 freight, US$400 insurance, US$200 handling to the port of entry, and US$500 inland trucking in the Philippines. What is the dutiable value?",
+    "choices": {
+      "A": "US$43,400",
+      "B": "US$46,600",
+      "C": "US$47,100",
+      "D": "US$43,600"
+    },
+    "correct": "B",
+    "reason": "Add royalty, assist, freight, insurance and handling to the price. Inland transport after arrival is excluded: 46,600."
+  },
+  "160": {
+    "question": "The dutiable value is US$10,000, the BSP rate is PHP 58 per US dollar, and the duty rate is 5%. What is the customs duty?",
+    "choices": {
+      "A": "PHP 58,000",
+      "B": "PHP 25,000",
+      "C": "PHP 2,900",
+      "D": "PHP 29,000"
     },
     "correct": "D",
-    "reason": "Rules of Origin are the principles used to determine the country of origin of a good."
+    "reason": "US$10,000 x 58 = PHP 580,000, and 5% of that is PHP 29,000."
   },
-  "387": {
-    "question": "Under the ROO, what provision is put in place to ensure that no further processing takes place in a third country or non-Party, wherein goods leaving the jurisdiction of a Party are identical to those imported into another Party?",
+  "161": {
+    "question": "Goods that are not alike in all respects but have like characteristics and component materials, and are commercially interchangeable, are called what in valuation?",
     "choices": {
-      "A": "Direct consignment",
-      "B": "Transshipment",
-      "C": "Third-Party Shipment",
-      "D": "Straight Shipment"
+      "A": "Like products",
+      "B": "Identical goods",
+      "C": "Directly competitive goods",
+      "D": "Similar goods"
+    },
+    "correct": "D",
+    "reason": "CMTA Sec. 703 defines similar goods for Method Three."
+  },
+  "162": {
+    "question": "Which of the following is DEDUCTED from the Philippine unit selling price under the deductive method?",
+    "choices": {
+      "A": "Duties and national taxes paid in the Philippines",
+      "B": "Value of the assists supplied by the buyer",
+      "C": "Cost of materials used in the exporting country",
+      "D": "Profit earned by the producer in its country"
     },
     "correct": "A",
-    "reason": "Direct consignment ensures goods are not processed in a third country and remain identical from export to import."
+    "reason": "CMTA Sec. 704 deducts usual commissions or profit and general expenses, transport and insurance costs, and duties and taxes."
   },
-  "388": {
-    "question": "Which one among the following choices is the correct requirement of the De Minimis Rule under the ATIGA ROO for a non-originating material that did not meet the CTC?",
+  "163": {
+    "question": "Which calculation describes the computed value method?",
     "choices": {
-      "A": "To have a value that exceeds 15% of the FOB value of the final exported good.",
-      "B": "To have an RVC at a minimum of 40% of the FOB value of the exported good.",
-      "C": "To have a classification that is different from the exported product.",
-      "D": "To have a value that does not exceed 10% of the FOB value of the exported good."
-    },
-    "correct": "D",
-    "reason": "The De Minimis Rule allows non-originating materials that did not meet the CTC up to 10% of the FOB value."
-  },
-  "389": {
-    "question": "Under the ROO, what is the specific term referred to goods that are made entirely in the exporting country from materials produced in that same country?",
-    "choices": {
-      "A": "Originating goods",
-      "B": "Conferred goods",
-      "C": "Substantially Transformed goods",
-      "D": "Wholly-Obtained goods"
-    },
-    "correct": "D",
-    "reason": "Wholly-Obtained goods are made entirely in the exporting country from materials produced in that same country."
-  },
-  "390": {
-    "question": "Under the ATIGA ROO, what other way could a non-originating material which failed the CTC tariff shift requirement qualify as originating?",
-    "choices": {
-      "A": "Regional Value Content Rule",
-      "B": "Substantial Transformation Rule",
-      "C": "De Minimis Rule",
-      "D": "Specific Process Rule"
-    },
-    "correct": "C",
-    "reason": "A non-originating material that fails the required tariff shift (CTC) can still be tolerated under the ATIGA De Minimis Rule, provided its value does not exceed 10% of the FOB value of the final good - this is distinct from choosing the RVC method as an alternative origin criterion for the good as a whole."
-  },
-  "391": {
-    "question": "What origin criterion of the ATIGA ROO requires the final product to be classified under an HS code that is different from the HS code classification of non-originating materials, parts or components used in its production?",
-    "choices": {
-      "A": "Product Specific Rules",
-      "B": "Substantial Transformation",
-      "C": "Regional Value Content",
-      "D": "Change in Tariff Classification"
-    },
-    "correct": "D",
-    "reason": "Change in Tariff Classification (CTC) requires the final product to be classified under a different HS code from its non-originating materials."
-  },
-  "392": {
-    "question": "Under the ROO substantial transformation, what is the term used in describing a change in classification in the HS nomenclature?",
-    "choices": {
-      "A": "Classification change",
-      "B": "Code switch",
-      "C": "Tariff shift",
-      "D": "Tariff change"
-    },
-    "correct": "C",
-    "reason": "A 'Tariff shift' is the term used to describe a change in classification under the HS nomenclature."
-  },
-  "393": {
-    "question": "Under the ROO, the Direct Method used in the determination of Regional Value Content is also known as which one among the following choices?",
-    "choices": {
-      "A": "One Rule Method",
-      "B": "Build-Up Method",
-      "C": "Full Method",
-      "D": "Straight-Forward Method"
+      "A": "Philippine resale price minus usual profit and local costs",
+      "B": "Production cost plus usual profit, expenses and import costs",
+      "C": "Price of identical goods sold for export to a third country",
+      "D": "Average of the highest and lowest values that were declared"
     },
     "correct": "B",
-    "reason": "The Direct Method for RVC calculation is also known as the Build-Up Method."
+    "reason": "CMTA Sec. 705 builds the value from materials and processing, profit and general expenses, freight and insurance, assists and packing."
   },
-  "394": {
-    "question": "A product coming from an ASEAN Member State cannot be granted the ATIGA rate of duty by the importing ASEAN Member State if:",
+  "164": {
+    "question": "Customs still doubts a declared value after reviewing documents. What must it do before making a final decision?",
     "choices": {
-      "A": "the importation is with a duly issued e-Form D",
-      "B": "the product is wholly-obtained in one ASEAN Member State",
-      "C": "the value of originating materials used in the manufacture of the product is not less than 40% of the FOB value of the product",
-      "D": "the value of non-originating materials used in the manufacture of the product exceeds 60% of the FOB value of the product"
-    },
-    "correct": "D",
-    "reason": "If non-originating materials exceed 60% of FOB value, the product does not meet the 40% ASEAN content requirement and cannot receive ATIGA rates."
-  },
-  "395": {
-    "question": "Which one among the following choices is a type of ROO used to implement trade remedy measures namely anti-dumping, safeguards, and subsidy?",
-    "choices": {
-      "A": "Product Specific ROO",
-      "B": "Non-Preferential ROO",
-      "C": "CTC ROO",
-      "D": "Preferential ROO"
-    },
-    "correct": "B",
-    "reason": "Non-Preferential Rules of Origin are used to implement trade remedy measures like anti-dumping, safeguards, and subsidies."
-  },
-  "396": {
-    "question": "Where would an exporter file for a Ruling on Rules of Origin pursuant to CMTA Sec. 1102, to cover their locally produced product destined to a Preferential Trade Agreement Partner?",
-    "choices": {
-      "A": "Department of Trade and Industry (DTI)",
-      "B": "Bureau of Export Trade Promotion (BETP)",
-      "C": "Tariff Commission",
-      "D": "Bureau of Customs (BOC)"
-    },
-    "correct": "D",
-    "reason": "Under CMTA Section 1102, the Bureau of Customs (BOC) issues rulings on Rules of Origin."
-  },
-  "397": {
-    "question": "Under the ACFTA Agreement, what Certificate of Origin should be issued in China for exports of goods to the Philippines wherein the raw materials used in its production were Indonesia originating and constituted about 60% of the FOB value of the export good?",
-    "choices": {
-      "A": "CO Form C",
-      "B": "Goods are not eligible for a Certificate of Origin",
-      "C": "CO Form D",
-      "D": "CO Form E"
-    },
-    "correct": "D",
-    "reason": "CO Form E is used under ACFTA for exports from China to ASEAN countries."
-  },
-  "398": {
-    "question": "A Certified Exporter is authorized to issue this type of Proof of Origin under the ATIGA. Which one is being referred to?",
-    "choices": {
-      "A": "e-Form D",
-      "B": "Back-to-back CO Form D",
-      "C": "Certificate of Origin (Form D)",
-      "D": "Origin Declaration"
-    },
-    "correct": "D",
-    "reason": "A Certified Exporter may issue an Origin Declaration as proof of origin under ATIGA."
-  },
-  "399": {
-    "question": "What is the Certificate of Origin used under the AJCEP Agreement?",
-    "choices": {
-      "A": "Form PJ",
-      "B": "Form JP",
-      "C": "Form AJC",
-      "D": "Form AJ"
-    },
-    "correct": "D",
-    "reason": "CO Form AJ is used under the ASEAN-Japan Comprehensive Economic Partnership (AJCEP) Agreement."
-  },
-  "400": {
-    "question": "What type of Certificate of Origin must be issued for preferential tariff treatment under the FTA whose parties are exactly the following: Australia, the Philippines, Cambodia, Brunei, Viet Nam, Laos, Indonesia, Singapore, Thailand, New Zealand, Myanmar, and Malaysia?",
-    "choices": {
-      "A": "Form D",
-      "B": "Form E",
-      "C": "Form AANZ",
-      "D": "Form RCEP"
+      "A": "Refer the value to the Tariff Commission to decide",
+      "B": "Seize the goods and open forfeiture proceedings",
+      "C": "State its grounds and let the importer respond",
+      "D": "Apply the highest value found for similar goods"
     },
     "correct": "C",
-    "reason": "CO Form AANZ is used under the ASEAN-Australia-New Zealand Free Trade Area (AANZFTA)."
+    "reason": "CMTA Sec. 707 requires communicating the grounds, in writing if requested, and giving a reasonable opportunity to respond."
   },
-  "401": {
-    "question": "This is a declaration by an exporter, as certified by the issuing authority in China, that an export product complies with the origin requirement under the ASEAN China Free Trade Area.",
+  "165": {
+    "question": "Final determination of dutiable value must be delayed, and the goods are not prohibited. How may the importer obtain release?",
     "choices": {
-      "A": "Certificate of Origin Form D",
-      "B": "Certificate of Origin Form E",
-      "C": "Certificate of Origin Form C",
-      "D": "Certificate of Origin Form A"
+      "A": "Wait until the value has been finally determined",
+      "B": "Sign an undertaking to re-export the goods",
+      "C": "Post sufficient security for the duties in dispute",
+      "D": "Pay double the duties declared, without refund"
     },
-    "correct": "B",
-    "reason": "CO Form E is used under ACFTA and is issued by China for exports to ASEAN countries."
+    "correct": "C",
+    "reason": "CMTA Sec. 707 allows release upon security equal to the duties and taxes in dispute."
   },
-  "402": {
-    "question": "With regards to the issuance of Certificate of Origin, which one among the following choices is incorrect?",
+  "166": {
+    "question": "When did the International Convention on the Harmonized System enter into force?",
     "choices": {
-      "A": "CO Form D is used under the ATIGA",
-      "B": "CO Form AJ is used under the AJCEP",
-      "C": "CO Form AANZ is used under the AANZFTA",
-      "D": "CO Form AC is used under the ACFTA"
+      "A": "14 June 1983",
+      "B": "1 January 1995",
+      "C": "1 January 1988",
+      "D": "1 January 1978"
+    },
+    "correct": "C",
+    "reason": "The HS Convention was adopted in 1983 and entered into force on 1 January 1988."
+  },
+  "167": {
+    "question": "Which edition of the ASEAN Harmonized Tariff Nomenclature corresponds to the HS 2022 amendments?",
+    "choices": {
+      "A": "AHTN 2028",
+      "B": "AHTN 2017",
+      "C": "AHTN 2012",
+      "D": "AHTN 2022"
     },
     "correct": "D",
-    "reason": "CO Form E (not AC) is used under the ACFTA."
+    "reason": "AHTN 2022 is aligned with HS 2022 and uses eight-digit codes."
   },
-  "403": {
-    "question": "To avail of concession rates, what is the Certificate of Origin issued by South Korea for its exports to any ASEAN Member State?",
+  "168": {
+    "question": "A Contracting Party adds digits after an HS six-digit subheading for national tariff and statistical needs. Is this allowed?",
     "choices": {
-      "A": "CO Form AK",
-      "B": "CO Form S",
-      "C": "CO Form AKFTA",
-      "D": "e-Form D"
+      "A": "Yes, but only within Chapters 1 to 24",
+      "B": "No, only the WCO may add any further digit",
+      "C": "No, codes must always stop at six digits",
+      "D": "Yes, it may subdivide beyond six digits"
+    },
+    "correct": "D",
+    "reason": "HS Convention Art. 3 lets a Contracting Party create subdivisions beyond the six-digit level."
+  },
+  "169": {
+    "question": "A complete bicycle is imported unassembled, with all its parts presented together. Under GIR 2(a), how is it classified?",
+    "choices": {
+      "A": "As a complete bicycle",
+      "B": "As the most valuable part",
+      "C": "As separate bicycle parts",
+      "D": "As a set under GIR 3(c)"
     },
     "correct": "A",
-    "reason": "CO Form AK is used under AKFTA for exports from South Korea to ASEAN Member States."
+    "reason": "GIR 2(a) extends a heading to the complete article presented unassembled or disassembled."
   },
-  "404": {
-    "question": "Which of the following choices is the correct retention period of the Certificates of Origin by the issuing authorities from the date of issuance under the ACFTA?",
+  "170": {
+    "question": "Under GIR 6, which comparison is proper when choosing a subheading?",
     "choices": {
-      "A": "Not less than 2 years",
-      "B": "Not less than 3 years",
-      "C": "Not less than 4 years",
-      "D": "Not less than 5 years"
-    },
-    "correct": "B",
-    "reason": "Under ACFTA, issuing authorities must retain Certificates of Origin for not less than three (3) years."
-  },
-  "405": {
-    "question": "Japan exported steel bars (HS 7214.91) to South Korea, where they were cut to size, welded, painted and assembled into door frames (HS 7308.30) that were then exported to the Philippines. If the agreed PSR is change to this Subheading from any other Heading, what Certificate of Origin should be issued to avail of the concession rate in the Philippines?",
-    "choices": {
-      "A": "CO Form JP",
-      "B": "CO Form AK",
-      "C": "CO Form D",
-      "D": "CO Form AJ"
-    },
-    "correct": "B",
-    "reason": "CO Form AK is used under AKFTA for trade between ASEAN and South Korea."
-  },
-  "406": {
-    "question": "As part of the ASEAN Single Window (ASW) initiative to facilitate trade in the region, Participating Member States (Indonesia, Malaysia, Singapore, Thailand and Viet Nam) have agreed to implement the electronic filing of the Form D to expedite clearance processes starting 01 January 2018. This will be sent directly to the customs authority of the relevant importing party. What is this electronic exchange of Form D called?",
-    "choices": {
-      "A": "e-ATIGA Form D (e-Form D)",
-      "B": "e-ASEAN Form D",
-      "C": "Electronic Exchange Form D",
-      "D": "ASW Form D"
-    },
-    "correct": "A",
-    "reason": "The electronic exchange of Form D under the ASEAN Single Window is called e-ATIGA Form D (e-Form D)."
-  },
-  "407": {
-    "question": "What type of Proof of Origin must be secured for an exported product to be eligible for the preferential tariff rate of the importing country under the Agreement between the Philippines and Japan for an Economic Partnership?",
-    "choices": {
-      "A": "Form JP",
-      "B": "Form AJ",
-      "C": "Form PJ",
-      "D": "Form J"
+      "A": "The subheading with the highest rate is preferred",
+      "B": "Any subheading may be compared with any heading",
+      "C": "Only subheadings at the same level are compared",
+      "D": "A two-dash is compared first with a one-dash"
     },
     "correct": "C",
-    "reason": "CO Form PJ is used under the Philippines-Japan Economic Partnership Agreement (PJEPA)."
+    "reason": "GIR 6 applies the earlier rules to subheadings on the understanding that only subheadings at the same level are comparable."
   },
-  "408": {
-    "question": "Which among the following is a document used in international trade, accomplished by the exporter or its agent and certified by an issuing body, used to formally attest that the products exported are wholly obtained, produced or manufactured in a particular Country?",
+  "171": {
+    "question": "Under CMTA Sec. 1611, what is the maximum regular rate of import duty?",
     "choices": {
-      "A": "Commercial Invoice",
-      "B": "Proof of Origin",
-      "C": "Exporter Origin Certification",
-      "D": "Manufacturer Statement of Origin Declaration"
-    },
-    "correct": "B",
-    "reason": "A Proof of Origin is a document certified by an issuing body attesting that exported products originate from a particular country."
-  },
-  "409": {
-    "question": "Which one among the following refers to the procedures governing the issuance and verification of the Proof of Origin and the other related administrative matters for the purposes of implementing the rules of origin applicable to a preferential trade agreement?",
-    "choices": {
-      "A": "Verification Processes",
-      "B": "Certification Guidelines",
-      "C": "Operational Certification Procedure",
-      "D": "Issuance Procedures"
+      "A": "50% ad valorem",
+      "B": "80% ad valorem",
+      "C": "100% ad valorem",
+      "D": "30% ad valorem"
     },
     "correct": "C",
-    "reason": "Operational Certification Procedure (OCP) governs the issuance and verification of Proof of Origin for a PTA."
+    "reason": "Sec. 1611 provides that the maximum rate shall not exceed 100% ad valorem."
   },
-  "410": {
-    "question": "Under the OCP of the ROO, which of the following is referred to the designated body of a Party tasked to issue the Proof of Origin required to implement the ROO of each Preferential Trade Agreement?",
+  "172": {
+    "question": "Under CMTA Sec. 1611, what additional across-the-board duty applies to products of a country that discriminates against Philippine export products?",
     "choices": {
-      "A": "Certified Exporters",
-      "B": "Trader Association",
-      "C": "The Customs Authority",
-      "D": "The Issuing Authority"
+      "A": "25%",
+      "B": "10%",
+      "C": "50%",
+      "D": "100%"
     },
     "correct": "D",
-    "reason": "The Issuing Authority is the designated body of a Party tasked to issue the Proof of Origin."
+    "reason": "Sec. 1611 levies an additional 100% across-the-board duty on such products."
   },
-  "411": {
-    "question": "To avail of concession rates, what is the Certificate of Origin issued by South Korea for its exports to New Zealand?",
+  "173": {
+    "question": "The CMTA keeps which earlier provision to identify export products subject to duty and their rates?",
     "choices": {
-      "A": "CO Form AK",
-      "B": "CO Form A",
-      "C": "CO Form PH-KR",
-      "D": "CO Form RCEP"
-    },
-    "correct": "D",
-    "reason": "CO Form RCEP is used for trade between RCEP members, including South Korea and New Zealand."
-  },
-  "412": {
-    "question": "What CO Form is used under the ATIGA?",
-    "choices": {
-      "A": "CO Form A",
-      "B": "CO Form E",
-      "C": "CO Form AT",
-      "D": "CO Form D"
-    },
-    "correct": "D",
-    "reason": "CO Form D is used under ATIGA."
-  },
-  "413": {
-    "question": "Which of the following is a Proof of Origin that was issued by the Issuing Authority of an intermediate Party where the goods were transshipped?",
-    "choices": {
-      "A": "Retroactively issued Proof of Origin",
-      "B": "Back-to-Back Proof of Origin",
-      "C": "Transit Proof of Origin",
-      "D": "A Self-Declaration"
-    },
-    "correct": "B",
-    "reason": "A Back-to-Back Proof of Origin is issued by the Issuing Authority of an intermediate Party where goods are transshipped."
-  },
-  "414": {
-    "question": "What CO Form is used under ACFTA Agreement?",
-    "choices": {
-      "A": "CO Form AC",
-      "B": "CO Form D",
-      "C": "CO Form E",
-      "D": "CO Form A"
+      "A": "Sec. 800 of RA 10863",
+      "B": "Sec. 5 of RA 8800",
+      "C": "Sec. 514 of PD 1464",
+      "D": "Sec. 301 of PD 1464"
     },
     "correct": "C",
-    "reason": "CO Form E is used under the ACFTA."
+    "reason": "CMTA Sec. 1612 provides that Sec. 514 of PD 1464 still applies and supplements the Act."
   },
-  "415": {
-    "question": "Who submits the original Proof of Origin to the Customs authority or relevant Government authorities at the port or place of importation?",
+  "174": {
+    "question": "One entry covers item A with a dutiable value of PHP 100,000 at 3% and item B with PHP 200,000 at 10%. What is the total customs duty?",
     "choices": {
-      "A": "The Customs authority in the exporting Member State",
-      "B": "The exporter",
-      "C": "The importer",
-      "D": "The issuing authority in the exporting Member State"
+      "A": "PHP 39,000",
+      "B": "PHP 23,000",
+      "C": "PHP 19,500",
+      "D": "PHP 30,000"
+    },
+    "correct": "B",
+    "reason": "Compute each line separately: 3,000 + 20,000 = 23,000."
+  },
+  "175": {
+    "question": "Which kind of duty stays the same per unit even when the invoice price of the goods rises or falls?",
+    "choices": {
+      "A": "Specific duty",
+      "B": "Anti-dumping margin",
+      "C": "Marking duty",
+      "D": "Ad valorem duty"
+    },
+    "correct": "A",
+    "reason": "A specific duty is a fixed amount per unit of measure, such as per kilogram or liter."
+  },
+  "176": {
+    "question": "In which language must the country-of-origin marking on imported goods be?",
+    "choices": {
+      "A": "The Filipino language and no other",
+      "B": "Any official language of the Philippines",
+      "C": "The English language and no other",
+      "D": "The language of the exporting country"
+    },
+    "correct": "B",
+    "reason": "CMTA Sec. 710 requires marking in any official language of the Philippines."
+  },
+  "177": {
+    "question": "A factory imports fasteners solely for its own use, not for sale in imported or any other form. What is the marking rule?",
+    "choices": {
+      "A": "They pay marking duty but stay unmarked",
+      "B": "They must be re-exported to be marked",
+      "C": "They may be excepted from marking",
+      "D": "Each must be marked without exception"
     },
     "correct": "C",
-    "reason": "The importer submits the original Proof of Origin to the Customs authority at the port of importation."
+    "reason": "CMTA Sec. 710 allows an exception for goods imported for the importer's use and not intended for sale."
   },
-  "416": {
-    "question": "What CO Form is used under AIFTA?",
+  "178": {
+    "question": "Goods under customs examination are found not properly marked. What must happen before they are released?",
     "choices": {
-      "A": "CO Form A",
-      "B": "CO Form AI",
-      "C": "Origin Declaration",
-      "D": "CO Form D"
-    },
-    "correct": "B",
-    "reason": "CO Form AI is used under the ASEAN-India Free Trade Agreement (AIFTA)."
-  },
-  "417": {
-    "question": "What is the system which enables the Certified Exporter to make out an invoice declaration for the exports of goods in lieu of the CO Form D of the ATIGA?",
-    "choices": {
-      "A": "Back-to-Back CO",
-      "B": "Self-Certification scheme",
-      "C": "Self-Accreditation scheme",
-      "D": "Self-Declaration scheme"
-    },
-    "correct": "B",
-    "reason": "The Self-Certification scheme enables a Certified Exporter to issue an invoice declaration instead of CO Form D."
-  },
-  "418": {
-    "question": "To avail of concession rates, what is the Certificate of Origin issued by New Zealand for its exports to Australia?",
-    "choices": {
-      "A": "CO Form RCEP",
-      "B": "CO Form E",
-      "C": "CO Form D",
-      "D": "e-Form D"
+      "A": "They are marked and estimated marking duty deposited",
+      "B": "The goods are first sold at a customs public auction",
+      "C": "The importer signs a promise to mark them next time",
+      "D": "The exporter sends a corrected commercial invoice only"
     },
     "correct": "A",
-    "reason": "CO Form RCEP is used for trade between RCEP members, including New Zealand and Australia."
+    "reason": "CMTA Sec. 710(D) withholds release until the goods are marked and the estimated marking duty is deposited."
   },
-  "419": {
-    "question": "What type of Proof of Origin must be secured for an exported product to be eligible for the preferential tariff rate of the importing country under the Agreement between the Philippines and Switzerland?",
+  "179": {
+    "question": "The country-of-origin marking is meant to inform whom?",
     "choices": {
-      "A": "CO Form D",
-      "B": "CO Form E",
-      "C": "Origin Declaration",
-      "D": "CO Form PH-EFTA"
+      "A": "The customs examiner at the port of entry",
+      "B": "The ultimate purchaser in the Philippines",
+      "C": "The foreign exporter and its freight forwarder",
+      "D": "The carrier that transports the goods"
+    },
+    "correct": "B",
+    "reason": "Sec. 710 requires marking that indicates the origin to an ultimate purchaser in the Philippines."
+  },
+  "180": {
+    "question": "By what instrument does the President impose a new or additional duty under Sec. 714?",
+    "choices": {
+      "A": "Joint resolution",
+      "B": "Memorandum circular",
+      "C": "Department order",
+      "D": "Proclamation"
     },
     "correct": "D",
-    "reason": "CO Form PH-EFTA is used under the Philippines-EFTA Free Trade Agreement with Switzerland."
+    "reason": "CMTA Sec. 714(a) says the President specifies and declares the duties by proclamation."
   },
-  "420": {
-    "question": "A Philippine originating product covered by a Certificate of Origin Form 'E' is valid and eligible for preferential import tariff when exported to which of the following choices?",
+  "181": {
+    "question": "What happens to goods imported contrary to a proclamation under Sec. 714?",
     "choices": {
-      "A": "China",
-      "B": "Viet Nam",
-      "C": "Lao PDR",
-      "D": "Any of the above"
+      "A": "They are forfeited to the government",
+      "B": "They are returned at government cost",
+      "C": "They are stored until the law changes",
+      "D": "They are released upon double duty"
     },
     "correct": "A",
-    "reason": "CO Form E is used under ACFTA for exports to China only."
+    "reason": "CMTA Sec. 714(d) makes such goods liable to seizure and forfeiture."
   },
-  "421": {
-    "question": "What CO Form is used under AKFTA Agreement?",
+  "182": {
+    "question": "A country charges a special port fee on cargo from the Philippines that it charges no other country. Can this be a ground under Sec. 714?",
     "choices": {
-      "A": "CO Form A",
-      "B": "CO Form AK",
-      "C": "CO Form PH-KR",
-      "D": "CO Form AHK"
-    },
-    "correct": "B",
-    "reason": "CO Form AK is used under the ASEAN-Korea Free Trade Agreement (AKFTA)."
-  },
-  "422": {
-    "question": "In accordance with Article 35 of the JPEPA ROO, these are interchangeable goods and materials for commercial purposes having identical properties and comingled in an inventory are used in the production of the good and where the origin of the materials may be determined pursuant to an inventory management method. What is this term referring to under the said Article?",
-    "choices": {
-      "A": "Comingled Goods and Materials",
-      "B": "Undistinguishable Goods and Materials",
-      "C": "Similar and Interchangeable Goods and Materials",
-      "D": "Fungible Goods and Materials"
-    },
-    "correct": "D",
-    "reason": "Article 35 of JPEPA refers to 'Fungible Goods and Materials' as interchangeable goods with identical properties."
-  },
-  "423": {
-    "question": "What CO Form is used under GSP?",
-    "choices": {
-      "A": "CO Form A",
-      "B": "CO Form GSP",
-      "C": "CO Form G",
-      "D": "CO Form E"
-    },
-    "correct": "A",
-    "reason": "CO Form A is used under the Generalized System of Preferences (GSP)."
-  },
-  "424": {
-    "question": "Notwithstanding the ROO provision on direct consignment, goods may be transported through the territory of a non-Party with valid reasons as prescribed and so long as the goods are under the jurisdiction of this entity and have not entered into the commerce of the transit country. Which is being referred to?",
-    "choices": {
-      "A": "The Customs Authority",
-      "B": "The importer at the transit country",
-      "C": "The representative of the exporter",
-      "D": "The Traders' Association"
-    },
-    "correct": "A",
-    "reason": "The goods must remain under the jurisdiction of the Customs Authority of the transit country."
-  },
-  "425": {
-    "question": "What CO Form is used under AANZFTA Agreement?",
-    "choices": {
-      "A": "CO Form A",
-      "B": "CO Form RCEP",
-      "C": "CO Form AANZ",
-      "D": "Origin Declaration"
+      "A": "Yes, but only after a WTO panel has ruled on the fee",
+      "B": "No, port fees are wholly outside the scope of Sec. 714",
+      "C": "Yes, it is discrimination against Philippine commerce",
+      "D": "No, unless that country also raises its import tariffs"
     },
     "correct": "C",
-    "reason": "CO Form AANZ is used under the ASEAN-Australia-New Zealand Free Trade Area (AANZFTA)."
+    "reason": "Sec. 714 covers discrimination through port duties, fees and charges that disadvantage Philippine commerce."
   },
-  "426": {
-    "question": "A Philippine originating product covered by a Certificate of Origin Form 'RCEP' is valid and eligible for preferential export tariff when exported to which of the following choices?",
+  "183": {
+    "question": "Under the volume test, a special safeguard duty under RA 8800 may not exceed what level?",
     "choices": {
-      "A": "China",
-      "B": "Iceland",
-      "C": "Switzerland",
-      "D": "Any of the above"
+      "A": "One-third of the applicable out-quota duty",
+      "B": "One-half of the applicable in-quota duty",
+      "C": "Twice the applicable MFN rate of duty",
+      "D": "The full applicable out-quota duty itself"
     },
     "correct": "A",
-    "reason": "CO Form RCEP is used under RCEP, which includes China as a member. Iceland and Switzerland are not RCEP members."
+    "reason": "RA 8800 Sec. 23 caps it at one-third of the out-quota duty and keeps it only until the end of that year."
   },
-  "427": {
-    "question": "What CO Form is used under PH-KR Agreement?",
+  "184": {
+    "question": "A farm product is imported within the minimum access volume. How does the special safeguard duty treat these imports?",
     "choices": {
-      "A": "CO Form PH-KR",
-      "B": "CO Form RCEP",
-      "C": "CO Form AK",
-      "D": "Origin Declaration"
+      "A": "No duty applies, and the volume is not counted",
+      "B": "No duty applies, but the volume is still counted",
+      "C": "The duty applies at half the computed amount",
+      "D": "The duty applies, and the volume is not counted"
+    },
+    "correct": "B",
+    "reason": "RA 8800 Sec. 25 exempts MAV volumes from the duty but includes them in the cumulative import volume."
+  },
+  "185": {
+    "question": "A provisional anti-dumping duty normally lasts four months. To how long may it be extended at the request of exporters with a significant share of the trade?",
+    "choices": {
+      "A": "Six months",
+      "B": "Twelve months",
+      "C": "Eight months",
+      "D": "Five months"
     },
     "correct": "A",
-    "reason": "CO Form PH-KR is used under the Philippines-South Korea Free Trade Agreement."
+    "reason": "RA 8752 allows extension to six months. A lesser provisional duty may run six to nine months."
   },
-  "428": {
-    "question": "Under the ROO, the Indirect Method used in the determination of Regional Value Content is also known as which one among the following choices?",
+  "186": {
+    "question": "When may a voluntary price undertaking be accepted in an anti-dumping case?",
     "choices": {
-      "A": "Build-Up Method",
-      "B": "Build-Down Method",
-      "C": "Half Method",
-      "D": "Backward Method"
-    },
-    "correct": "B",
-    "reason": "The Indirect Method for RVC calculation is also known as the Build-Down Method."
-  },
-  "429": {
-    "question": "With reference to unfair trade practices caused by dumping pursuant to the provisions of Anti-Dumping Act of 1999, which one among the following choices refers to a transaction where the price is not affected by any relationship between the buyer and the seller, or if there is no compensation, reimbursement, benefit, or other consideration given in respect of the price?",
-    "choices": {
-      "A": "Non-compensatory Transaction",
-      "B": "Arms-Length Transaction",
-      "C": "Buyer and Seller Transaction",
-      "D": "Beneficial Transaction"
-    },
-    "correct": "B",
-    "reason": "An Arms-Length Transaction is one where the price is not affected by any relationship between buyer and seller."
-  },
-  "430": {
-    "question": "It means the comparable price in the ordinary course of trade for the like product when meant for consumption in the exporting country or territory. Which among the following choices below this definition under R.A. No. 8752 being referred to?",
-    "choices": {
-      "A": "Ex-factory price at the point of sale for export",
-      "B": "Export price to third country",
-      "C": "Normal value",
-      "D": "Seasonable market price"
+      "A": "Only after the duty has run for five years",
+      "B": "Before any application has been filed",
+      "C": "After a preliminary affirmative determination",
+      "D": "At any time, without any determination"
     },
     "correct": "C",
-    "reason": "Normal value is the comparable price in the ordinary course of trade for the like product in the exporting country."
+    "reason": "RA 8752 allows acceptance only after a preliminary affirmative determination of dumping and injury."
   },
-  "431": {
-    "question": "This refers to the finding that the material injury suffered by the domestic industry is the direct result of the importation of the dumped imports. Which among the choices below being referred to under Anti-Dumping Act of 1999?",
+  "187": {
+    "question": "May the government apply a general safeguard and a special safeguard measure on the same product at the same time under RA 8800?",
     "choices": {
-      "A": "Causality",
-      "B": "Material Injury",
-      "C": "Threat of Material Injury",
-      "D": "Serious Injury"
+      "A": "Yes, but only for up to 200 days",
+      "B": "Yes, if the Secretary certifies urgency",
+      "C": "Yes, if the product is agricultural",
+      "D": "No, concurrent recourse is prohibited"
+    },
+    "correct": "D",
+    "reason": "RA 8800 Sec. 31 bars concurrent use of general and special safeguard measures."
+  },
+  "188": {
+    "question": "A developing country supplies 2% of imports of a product under safeguard investigation. All developing countries below 3% together supply 5%. Should the measure cover it?",
+    "choices": {
+      "A": "No, since safeguards never cover developing countries",
+      "B": "Yes, safeguards cover every source without exception",
+      "C": "No, it is below both exclusion thresholds",
+      "D": "Yes, since the combined share is already above 3%"
+    },
+    "correct": "C",
+    "reason": "RA 8800 excludes a developing country with under 3% of imports, provided such countries together do not exceed 9%."
+  },
+  "189": {
+    "question": "An exporter's dumping margin is 20%, but a 12% duty would be enough to remove the injury. May the duty be set at 12%?",
+    "choices": {
+      "A": "Yes, a lesser duty is allowed if adequate",
+      "B": "Yes, but only if the exporter requests it",
+      "C": "No, the duty must exceed the margin found",
+      "D": "No, the duty must always equal the margin"
     },
     "correct": "A",
-    "reason": "Causality refers to the direct link between dumped imports and material injury to the domestic industry."
+    "reason": "RA 8752 allows a duty below the margin if it adequately removes the injury."
   },
-  "432": {
-    "question": "The following administrative reviews are mandated under Anti-Dumping Act of 1999, except for one. Which one is not?",
+  "190": {
+    "question": "An importer asks for a review of a countervailing duty four months after it was imposed. Under RA 8751, is the petition timely?",
     "choices": {
-      "A": "Sunset Review",
-      "B": "Monitoring Review",
-      "C": "Newcomer Review",
-      "D": "Interim Review"
-    },
-    "correct": "B",
-    "reason": "Monitoring Review is not mandated under the Anti-Dumping Act of 1999."
-  },
-  "433": {
-    "question": "Pursuant to the Countervailing Duty Act of 1999, the following are the modalities used in the determination of the price effects of subsidized imports. Which one is not included?",
-    "choices": {
-      "A": "Price undercutting",
-      "B": "Price suppression",
-      "C": "Price depression",
-      "D": "Price undertaking"
-    },
-    "correct": "D",
-    "reason": "Price undertaking is not a modality for determining price effects; it is a settlement option."
-  },
-  "434": {
-    "question": "Under R.A. 8752, how many days the Secretary of Trade and Industry to make a preliminary determination of the need to impose provisional anti-dumping duty after receipt of the answers of the respondents including supporting documents?",
-    "choices": {
-      "A": "Not later than 20 working days",
-      "B": "Not later than 20 calendar days",
-      "C": "Not later than 30 calendar days",
-      "D": "Not later than 30 working days"
-    },
-    "correct": "D",
-    "reason": "Under R.A. No. 8752, the Secretary makes the preliminary determination on the need for a provisional anti-dumping duty not later than thirty (30) working days from receipt of the respondents' answers."
-  },
-  "435": {
-    "question": "The following choices below show the basis of determining an export price pursuant to R.A. No. 8752, except for one. Which one is not included?",
-    "choices": {
-      "A": "FOB price at the point of shipment",
-      "B": "Ex-factory price at the point of sale for export",
-      "C": "Importer's selling price to the first customers that are not related",
-      "D": "Export price to third country"
-    },
-    "correct": "D",
-    "reason": "Export price to third country is not a basis for determining export price under R.A. 8752."
-  },
-  "436": {
-    "question": "Which government agency conducts the preliminary investigation to determine whether or not a provisional countervailing duty may be imposed on tomato pastes covered under Chapter 20?",
-    "choices": {
-      "A": "Department of Agriculture",
-      "B": "Department of Trade and Industry-Bureau of Import Services",
-      "C": "Tariff Commission",
-      "D": "Bureau of Customs"
+      "A": "No, at least six months must have elapsed",
+      "B": "Yes, a review may be sought at any time",
+      "C": "No, it must wait until the fifth year",
+      "D": "Yes, because three months is the minimum"
     },
     "correct": "A",
-    "reason": "For agricultural products, the Department of Agriculture conducts the preliminary investigation for countervailing duties."
+    "reason": "RA 8751 lets an interested party petition for review only after at least six months, with positive information."
   },
-  "437": {
-    "question": "Which of the following choices refers to a determination that shall be based on facts and not merely on allegation, conjecture or remote possibility, and the change in circumstances which will create a situation in which the dumping will cause injury must be clearly foreseen and imminent?",
+  "191": {
+    "question": "Under Incoterms 2020, what additional obligation separates CIP from CPT?",
     "choices": {
-      "A": "Determination of Material Injury",
-      "B": "Determination of Serious Injury",
-      "C": "Determination of Threat of Serious Injury",
-      "D": "Determination of Threat of Material Injury"
+      "A": "The seller must also unload at destination",
+      "B": "The seller must also buy cargo insurance",
+      "C": "The buyer must also pay the main carriage",
+      "D": "The seller must also pay the import duties"
+    },
+    "correct": "B",
+    "reason": "CPT and CIP are alike in delivery and carriage, but CIP also requires the seller to insure."
+  },
+  "192": {
+    "question": "Under which pair of terms does risk pass at the port of shipment although the seller pays ocean freight to destination?",
+    "choices": {
+      "A": "DAP and DPU",
+      "B": "FAS and FOB",
+      "C": "DDP and DAP",
+      "D": "CFR and CIF"
     },
     "correct": "D",
-    "reason": "Threat of Material Injury requires a determination based on facts, not conjecture, with clearly foreseen and imminent circumstances."
+    "reason": "Under CFR and CIF the seller pays freight to the destination port, but risk passes once the goods are on board at shipment."
   },
-  "438": {
-    "question": "Which of the following refers to subsidies protected from countervailing action either because they are considered to be of particular value to have no or at most minimal trade-distorting effects?",
+  "193": {
+    "question": "Goods are sold EXW at the seller's factory, and the buyer's truck arrives to collect them. Who is obliged to load the truck?",
     "choices": {
-      "A": "Non-Actionable Subsidies",
-      "B": "Yellow Subsidies",
-      "C": "Actionable Subsidies",
-      "D": "Protected Subsidies"
+      "A": "The buyer; the seller has no duty to load",
+      "B": "Customs, before the export declaration",
+      "C": "The seller, but charged to the carrier",
+      "D": "The seller, at its own risk and expense"
     },
     "correct": "A",
-    "reason": "Non-Actionable Subsidies are protected from countervailing action due to minimal trade-distorting effects."
+    "reason": "Under EXW the seller makes the goods available and has no obligation to load them."
   },
-  "439": {
-    "question": "Which of the following refers to any specific assistance (e.g., financial contribution, income or price support schemes) provided directly or indirectly by the US government in respect of the product exported to the Philippines, which benefits the US producer or exporter?",
+  "194": {
+    "question": "Goods sold DAP buyer's warehouse arrive on the carrier's truck. Who is obliged to unload them?",
     "choices": {
-      "A": "Prohibited Subsidy",
-      "B": "Actionable Subsidy",
-      "C": "Non-actionable Subsidy",
-      "D": "All of the choices"
-    },
-    "correct": "B",
-    "reason": "A subsidy that is specific and causes injury is an Actionable Subsidy."
-  },
-  "440": {
-    "question": "What is the administrative review that is initiated when there is sufficient evidence that the expiry of the definitive anti-dumping duty would likely result in a continuation or recurrence of dumping and injury?",
-    "choices": {
-      "A": "Expiry Review",
-      "B": "Administrative Review",
-      "C": "Interim Review",
-      "D": "Judicial Review"
+      "A": "The buyer",
+      "B": "The shipping line",
+      "C": "The seller",
+      "D": "The export broker"
     },
     "correct": "A",
-    "reason": "An Expiry Review (Sunset Review) is initiated to determine if the expiry of duties would lead to recurrence of dumping and injury."
+    "reason": "DAP delivery takes place when the goods are placed at the buyer's disposal ready for unloading."
   },
-  "441": {
-    "question": "A general safeguard measure shall not be applied to a product originating from a country whose share of total imports of the product is less than three percent (3%), provided, however, that countries with less than three percent (3%) share collectively account for not more than nine percent (9%) of the total imports. Which one of the following countries is being referred to?",
+  "195": {
+    "question": "Under FOB, a crate falls and breaks on the quay before it is placed on board. Who bears the risk?",
     "choices": {
-      "A": "Developed country",
-      "B": "Developing country",
-      "C": "Underdeveloped country",
-      "D": "Any of the ASEAN Member States"
+      "A": "Both parties equally",
+      "B": "The buyer",
+      "C": "The seller",
+      "D": "The insurer of the buyer"
     },
-    "correct": "B",
-    "reason": "The de minimis exception applies to developing countries with a share of less than 3% and collectively not more than 9%."
+    "correct": "C",
+    "reason": "Under FOB risk passes only when the goods are on board the vessel at the named port of shipment."
   },
-  "442": {
-    "question": "Pursuant to the provisions of R.A. No. 8800, which one among the following choices is not a form of definitive safeguard measure?",
+  "196": {
+    "question": "A CIF contract price is US$50,000. What is the minimum amount for which the seller must insure the goods?",
     "choices": {
-      "A": "A decrease in the tariff-rate quota (MAV) applied on the product",
-      "B": "Imposition of quantitative restriction on imports",
-      "C": "Tariff rate increase",
-      "D": "Temporary prohibition of the product"
+      "A": "US$60,000",
+      "B": "US$52,500",
+      "C": "US$50,000",
+      "D": "US$55,000"
     },
     "correct": "D",
-    "reason": "Temporary prohibition is not a form of definitive safeguard measure; it would be a provisional or emergency measure."
+    "reason": "Incoterms 2020 requires cover of at least 110% of the contract price: 50,000 x 1.10."
   },
-  "443": {
-    "question": "Pursuant to the provisions of R.A. No. 8752, which one among the following choices applied only after the DTI-BIS or DA has made preliminary affirmative determination no sooner than 60 days from the initiation of the case?",
+  "197": {
+    "question": "A Davao buyer wants the seller to bear risk until the goods are unloaded at a named terminal in Davao. Which term fits?",
     "choices": {
-      "A": "Provisional measure",
-      "B": "Dumping bond",
-      "C": "Definitive duty",
-      "D": "Temporary measure"
+      "A": "CPT",
+      "B": "DPU",
+      "C": "FCA",
+      "D": "DAP"
+    },
+    "correct": "B",
+    "reason": "DPU is the only Incoterms 2020 rule that requires the seller to unload at destination."
+  },
+  "198": {
+    "question": "An exporter ships goods and sends the documents directly to the buyer, who is to pay 60 days later. Which payment mode is this?",
+    "choices": {
+      "A": "Advance payment",
+      "B": "Open account",
+      "C": "Documents against payment",
+      "D": "Documentary credit"
+    },
+    "correct": "B",
+    "reason": "Under open account the goods and documents go to the buyer before payment, so the exporter carries the most risk."
+  },
+  "199": {
+    "question": "What does a confirming bank add to a letter of credit under UCP 600?",
+    "choices": {
+      "A": "Its own definite undertaking to honour or negotiate",
+      "B": "An option to revoke the credit before shipment date",
+      "C": "A guarantee that the goods conform to the contract",
+      "D": "A promise only to advise the credit to the seller"
     },
     "correct": "A",
-    "reason": "Provisional measures may be applied no sooner than 60 days from initiation after a preliminary affirmative determination."
+    "reason": "A confirmation is the confirming bank's definite undertaking, in addition to that of the issuing bank."
   },
-  "444": {
-    "question": "Which one among the following choices are types of subsidies that disciplines under the WTO Agreement on Subsidies and Countervailing cannot be subjected to either countervailing measures or other measures because they are applied across-the-board to all industries and not limited to specific industry or enterprise or group of enterprises or industries?",
+  "200": {
+    "question": "Under UCP 600, a presentation includes an original transport document and the credit states no presentation period. When must it be made?",
     "choices": {
-      "A": "Yellow subsidies",
-      "B": "Green subsidies",
-      "C": "Actionable subsidies",
-      "D": "Red subsidies"
-    },
-    "correct": "B",
-    "reason": "Green subsidies are non-specific subsidies applied across-the-board and are not subject to countervailing measures."
-  },
-  "445": {
-    "question": "Under R.A. No. 8752, within (50) days from the receipt of the preliminary findings including records of the case from the Secretary, the Commission shall prepare and issue a Report which covers, among others, findings on product comparability, normal value, export price, volume of dumped imports, alleged injury to the domestic industry plus the evaluation of the results of the verification/ocular inspection conducted by the Commission. What is this Report being referred to?",
-    "choices": {
-      "A": "Preliminary Report",
-      "B": "Final Report",
-      "C": "Staff Report",
-      "D": "Report of Findings"
+      "A": "Within 45 days after the date of the invoice",
+      "B": "Within 5 days after shipment, even past expiry",
+      "C": "Within 21 days after shipment, and before expiry",
+      "D": "Within 21 days after expiry of the credit"
     },
     "correct": "C",
-    "reason": "Under the Tariff Commission's rules implementing R.A. No. 8752 (TC Commission Order 00-01), within fifty (50) days from receipt of the Secretary's preliminary findings and the case records, the Commission prepares and issues the Staff Report."
-  },
-  "446": {
-    "question": "What action plan which a domestic industry is required to submit, describes a set of quantified goals, specific plans, and timetables that a concerned industry commits to undertake in order to facilitate positive adjustment of the industry to import competition?",
-    "choices": {
-      "A": "Final Adjustment Plan",
-      "B": "Specific and Quantifiable Plan",
-      "C": "Final Positive Plan",
-      "D": "Final Management Plan"
-    },
-    "correct": "A",
-    "reason": "A Final Adjustment Plan describes quantified goals and timetables for industry adjustment to import competition."
-  },
-  "447": {
-    "question": "How much is the amount of the countervailing bond calculated during an investigation?",
-    "choices": {
-      "A": "Based on the product's market price.",
-      "B": "Equal to the provisionally calculated subsidy.",
-      "C": "Determined by the Secretary of Trade and Industry",
-      "D": "Fixed percentage of the import value."
-    },
-    "correct": "B",
-    "reason": "A countervailing bond is equal to the provisionally calculated subsidy amount."
-  },
-  "448": {
-    "question": "If a farm equipment manufacturer faces competition from subsidized imported machinery, can they request a countervailing investigation?",
-    "choices": {
-      "A": "No, only consumers can request investigations.",
-      "B": "Yes, any interested party can initiate an investigation.",
-      "C": "Only if the government approves.",
-      "D": "Only if the Secretary of Agriculture recommends it."
-    },
-    "correct": "B",
-    "reason": "Any interested party, including domestic manufacturers, can initiate a countervailing investigation."
-  },
-  "449": {
-    "question": "What is the primary purpose of the Anti-Dumping Act of 1999?",
-    "choices": {
-      "A": "To promote foreign trade",
-      "B": "To protect domestic industries against unfair foreign competition and trade practices",
-      "C": "To encourage price competition",
-      "D": "To facilitate cross-border investments"
-    },
-    "correct": "B",
-    "reason": "The Anti-Dumping Act of 1999 aims to protect domestic industries from unfair foreign competition."
-  },
-  "450": {
-    "question": "What is the 'normal value' in anti-dumping investigations?",
-    "choices": {
-      "A": "The price prevailing in the exporting country",
-      "B": "The lowest market price",
-      "C": "The cost of production",
-      "D": "The price set by the domestic industry"
-    },
-    "correct": "A",
-    "reason": "Normal value is the comparable price of the like product in the ordinary course of trade in the exporting country."
-  },
-  "451": {
-    "question": "Which of the following choices is mandated under the provisions of Republic Act 8800?",
-    "choices": {
-      "A": "The tariff classification of white chocolates imported in boxes in hexing-quadrimeg by the BOC. Said chocolates were not applied for advance classification ruling prior to importation.",
-      "B": "There was a sudden surge in the importation of white chocolates from various sources for the past three years. Due to this increased importation the domestic industry producing like products suffered loss in profits.",
-      "C": "Exports to the Philippines of bars and rods of steel from a US-based steel industry which was exclusively provided a price support scheme by the US government. Said importation is materially retarding the growth of local steel industry.",
-      "D": "A domestic industry manufacturing LPG steel tanks is petitioning the government to increase the MFN import duty rate of steel containers for liquefied gases under Heading 73.11 from the existing 3% to 20% ad valorem."
-    },
-    "correct": "B",
-    "reason": "RA 8800 covers safeguard measures; sudden surge in imports causing injury to domestic industry falls under its provisions."
-  },
-  "452": {
-    "question": "What does the term 'arm's length transaction' refer to in anti-dumping investigations?",
-    "choices": {
-      "A": "A transaction influenced by buyer-seller relationships",
-      "B": "A transaction where price is unaffected by relationships",
-      "C": "A transaction involving post-exportation charges",
-      "D": "A transaction with government intervention"
-    },
-    "correct": "B",
-    "reason": "Arm's length transaction is one where the price is not affected by any relationship between buyer and seller."
-  },
-  "453": {
-    "question": "What is the key factor in determining material injury caused by dumped imports?",
-    "choices": {
-      "A": "Volume of dumped imports",
-      "B": "Price difference between normal value and export price",
-      "C": "Impact on consumers",
-      "D": "Exporting country's economic situation"
-    },
-    "correct": "A",
-    "reason": "The volume of dumped imports is a key factor in determining material injury."
-  },
-  "454": {
-    "question": "Under R.A. No. 8800, within how many days from receipt of the Tariff Commission's recommendation shall the Secretary make a decision?",
-    "choices": {
-      "A": "15 days",
-      "B": "15 working days",
-      "C": "10 days",
-      "D": "10 working days"
-    },
-    "correct": "A",
-    "reason": "The Secretary must make a decision within fifteen (15) days from receipt of the TC recommendation."
-  },
-  "455": {
-    "question": "What is the causal link in anti-dumping investigations?",
-    "choices": {
-      "A": "The connection between dumping and injury to the domestic industry",
-      "B": "The relationship between exporters and importers",
-      "C": "The impact of exchange rates on export prices",
-      "D": "The correlation between export volume and market demand"
-    },
-    "correct": "A",
-    "reason": "Causal link is the connection between dumping and the resulting injury to the domestic industry."
-  },
-  "456": {
-    "question": "Which of the following choices is not an element of countervailing measures?",
-    "choices": {
-      "A": "Injury",
-      "B": "Like Product",
-      "C": "Causal Link",
-      "D": "Import Surge"
-    },
-    "correct": "D",
-    "reason": "Import Surge is an element of safeguard measures, not countervailing measures."
-  },
-  "457": {
-    "question": "What is a countervailing bond?",
-    "choices": {
-      "A": "A bond issued by the exporting country",
-      "B": "A security equal to the amount of the provisionally calculated subsidy",
-      "C": "A type of export subsidy",
-      "D": "A financial guarantee for importers"
-    },
-    "correct": "B",
-    "reason": "A countervailing bond is a security equal to the provisionally calculated subsidy amount."
-  },
-  "458": {
-    "question": "What does the Tariff Commission determine in countervailing cases?",
-    "choices": {
-      "A": "The amount of subsidy.",
-      "B": "The market price of the imported product.",
-      "C": "The level of injury to the domestic industry.",
-      "D": "The volume of imports."
-    },
-    "correct": "C",
-    "reason": "The Tariff Commission determines the level of injury to the domestic industry in countervailing cases."
-  },
-  "459": {
-    "question": "What is the purpose of the 'lesser duty rule' in anti-dumping investigations?",
-    "choices": {
-      "A": "To impose the highest possible duty on dumped imports",
-      "B": "To limit the duty rate to the minimum necessary to prevent injury",
-      "C": "To encourage domestic industries to compete globally",
-      "D": "To promote free trade agreements"
-    },
-    "correct": "B",
-    "reason": "The lesser duty rule limits anti-dumping duties to the minimum necessary to prevent injury."
-  },
-  "460": {
-    "question": "Which law provides protection against dumped products in the Philippines?",
-    "choices": {
-      "A": "Republic Act No. 8800",
-      "B": "Republic Act No. 8751",
-      "C": "Republic Act No. 8752",
-      "D": "Republic Act No. 8753"
-    },
-    "correct": "C",
-    "reason": "Republic Act No. 8752 is the Anti-Dumping Act of 1999."
-  },
-  "461": {
-    "question": "How many days should the Tariff Commission complete its investigation and submit its report to the Secretary from receipt of the referral by the Secretary under R.A. No. 8800?",
-    "choices": {
-      "A": "60 working days from receipt of the referral",
-      "B": "60 days from receipt of the referral",
-      "C": "120 working days from receipt of the referral",
-      "D": "120 days from receipt of the referral"
-    },
-    "correct": "D",
-    "reason": "Under R.A. No. 8800, the Tariff Commission must complete its formal investigation and submit its report to the Secretary within one hundred twenty (120) calendar days from receipt of the referral (which may be shortened in urgent cases, but 120 days is the standard period)."
-  },
-  "462": {
-    "question": "A country is experiencing an influx of subsidized steel imports. The domestic steel industry claims injury due to these imports. What steps should the government take to address this situation?",
-    "choices": {
-      "A": "Impose a countervailing duty on all steel imports.",
-      "B": "Investigate the existence of subsidies and injury.",
-      "C": "Encourage domestic steel producers to reduce prices.",
-      "D": "Ignore the issue as it doesn't impact consumers."
-    },
-    "correct": "B",
-    "reason": "The government must investigate the existence of subsidies and injury before imposing countervailing measures."
-  },
-  "463": {
-    "question": "Within how many days should the Secretary of Agriculture come up with a finding from the receipt of a request from any person, whether natural or juridical, to verify if a particular product can be imposed a special safeguard duty subject to the conditions set in Section 21 of R.A. No. 8800?",
-    "choices": {
-      "A": "5 days",
-      "B": "5 working days",
-      "C": "30 days",
-      "D": "30 working days"
-    },
-    "correct": "B",
-    "reason": "The Secretary of Agriculture must come up with a finding within five (5) working days from receipt of the request."
-  },
-  "464": {
-    "question": "What is the role of the Tariff Commission in anti-dumping investigations in the Philippines?",
-    "choices": {
-      "A": "To impose anti-dumping duties",
-      "B": "To investigate dumping practices",
-      "C": "To represent domestic industries",
-      "D": "To oversee tariff classification"
-    },
-    "correct": "B",
-    "reason": "The Tariff Commission investigates dumping practices and reports its findings in anti-dumping cases."
-  },
-  "465": {
-    "question": "During a countervailing investigation, how can the government protect domestic industries from injury caused by subsidized imports?",
-    "choices": {
-      "A": "Encourage consumers to buy local products.",
-      "B": "Subsidize domestic industries further.",
-      "C": "Impose provisional countervailing duties.",
-      "D": "Reduce import quotas."
-    },
-    "correct": "C",
-    "reason": "The government may impose provisional countervailing duties to protect domestic industries during investigation."
-  },
-  "466": {
-    "question": "Which of the following forms of definitive safeguard measures is NOT mandated by R.A. No. 8800?",
-    "choices": {
-      "A": "A decrease in or imposition of a tariff-rate quota (MAV) on the product",
-      "B": "A modification or imposition of any quantitative restriction on the importation of the product into the Philippines",
-      "C": "An increase in, or imposition of, any duty on the imported product (such increase shall be subject or limited to the maximum levels of tariff (100%) as set forth in Section 1608 (a) of the CMTA)",
-      "D": "A temporary prohibition on the importation of the product"
-    },
-    "correct": "D",
-    "reason": "RA 8800 lists these definitive safeguard measures: an increase in duty (not above 100%), a decrease/imposition of a tariff-rate quota, a modification/imposition of quantitative restrictions, and adjustment measures including trade adjustment assistance. A temporary import prohibition is not among them."
-  },
-  "467": {
-    "question": "Which agency is responsible for imposing anti-dumping duties in the Philippines?",
-    "choices": {
-      "A": "Department of Trade and Industry (DTI)",
-      "B": "Bureau of Customs (BOC)",
-      "C": "Tariff Commission",
-      "D": "Department of Finance (DOF)"
-    },
-    "correct": "B",
-    "reason": "The Bureau of Customs (BOC) is responsible for imposing anti-dumping duties."
-  },
-  "468": {
-    "question": "A local electronics company faces stiff competition from subsidized imports. How can they demonstrate injury caused by these imports?",
-    "choices": {
-      "A": "Show declining sales and profits.",
-      "B": "Lowered their own prices.",
-      "C": "Invested in marketing campaigns.",
-      "D": "Sought government bailouts."
-    },
-    "correct": "A",
-    "reason": "Declining sales and profits are evidence of injury caused by subsidized imports."
-  },
-  "469": {
-    "question": "Under R.A. No. 8800 and its IRRs, which of the following is one of the four elements of general safeguards that should be established to warrant imposition of safeguard measure?",
-    "choices": {
-      "A": "Level of subsidization",
-      "B": "Price difference",
-      "C": "Material injury or threat thereof",
-      "D": "Import surge"
-    },
-    "correct": "D",
-    "reason": "Import surge is one of the four elements of general safeguards under RA 8800."
-  },
-  "470": {
-    "question": "A shipbuilding company suspects that foreign shipyards are receiving subsidies. What role does the Tariff Commission play in investigating this?",
-    "choices": {
-      "A": "Determines the amount of provisional countervailing measure required.",
-      "B": "Assesses the impact on local shipbuilders.",
-      "C": "Recommends subsidies for domestic shipyards.",
-      "D": "Sets import quotas."
-    },
-    "correct": "B",
-    "reason": "The Tariff Commission assesses the impact on local shipbuilders in countervailing investigations."
-  },
-  "471": {
-    "question": "Which farm products are allowed to have a special safeguard measure applied if imports become too many (exceeding a set volume) or if their prices fall below a set level?",
-    "choices": {
-      "A": "All agricultural products under HS Chapter 1 to 24",
-      "B": "Products marked 'SSG' in Schedule LXXV of the Philippines (GATT Schedule of Concessions)",
-      "C": "Only on sensitive agricultural products, i.e., rice and sugar",
-      "D": "Only on agricultural products with quantitative restrictions"
-    },
-    "correct": "B",
-    "reason": "Special Safeguard (SSG) measures apply to products marked 'SSG' in Schedule LXXV."
-  },
-  "472": {
-    "question": "From which source does a general safeguard measure pursuant to R.A. No. 8800 shall not be applied if the share of the total imports of the product is less than 3%?",
-    "choices": {
-      "A": "All sources",
-      "B": "Developing countries",
-      "C": "Third country",
-      "D": "Domestic producers"
-    },
-    "correct": "B",
-    "reason": "The de minimis exception for safeguard measures applies to developing countries with less than 3% import share."
-  },
-  "473": {
-    "question": "Pursuant to Republic Act No. 8800 and its Implementing Rules and Regulations, to whom can an interested party file a request for special safeguard measures?",
-    "choices": {
-      "A": "Secretary of the Department of Finance",
-      "B": "Chairman of the Tariff Commission",
-      "C": "Secretary of the Department of Trade and Industry",
-      "D": "Secretary of the Department of Agriculture"
-    },
-    "correct": "D",
-    "reason": "For agricultural products, requests for special safeguard measures are filed with the Secretary of Agriculture."
-  },
-  "474": {
-    "question": "What is the purpose of the 'anti-circumvention' provision in anti-dumping investigations?",
-    "choices": {
-      "A": "To prevent evasion of anti-dumping duties",
-      "B": "To encourage fair competition",
-      "C": "To facilitate cross-border investments",
-      "D": "To promote foreign trade"
-    },
-    "correct": "A",
-    "reason": "Anti-circumvention provisions prevent evasion of anti-dumping duties through transshipment or assembly."
-  },
-  "475": {
-    "question": "If the domestic industry is suffering serious injury from a sudden increase in the imports of products like those being manufactured by them, which among the following trade remedy measure should be administered in order to rectify the injury?",
-    "choices": {
-      "A": "Anti-Dumping",
-      "B": "Countervailing Measure",
-      "C": "Import Prohibition",
-      "D": "Safeguard Measures"
-    },
-    "correct": "D",
-    "reason": "Safeguard measures address serious injury from sudden import increases."
-  },
-  "476": {
-    "question": "Which principle guides the determination of the 'constructed export price' in anti-dumping investigations?",
-    "choices": {
-      "A": "Market-based pricing",
-      "B": "Cost-based pricing",
-      "C": "Arm's length transaction",
-      "D": "Fair value pricing"
-    },
-    "correct": "C",
-    "reason": "Arm's length transaction principle guides the determination of constructed export price."
-  },
-  "477": {
-    "question": "What triggers the application of special safeguard measures?",
-    "choices": {
-      "A": "Increased imports",
-      "B": "Falling import prices",
-      "C": "Both 'a' and 'b'",
-      "D": "Injury to the domestic industry"
-    },
-    "correct": "C",
-    "reason": "Special safeguard measures are triggered by both increased imports and falling import prices."
-  },
-  "478": {
-    "question": "What is the purpose of the 'sunset review' in anti-dumping measures?",
-    "choices": {
-      "A": "To assess the impact of anti-dumping duties on consumers",
-      "B": "To determine the duration of anti-dumping measures",
-      "C": "To evaluate the continued need for anti-dumping duties",
-      "D": "To review the performance of domestic industries"
-    },
-    "correct": "C",
-    "reason": "Sunset review evaluates the continued need for anti-dumping duties."
-  },
-  "479": {
-    "question": "A local textile industry claims that imports of cheap fabric from Country Y are causing injury. What factors would you consider?",
-    "choices": {
-      "A": "Declining sales",
-      "B": "Reduced profits",
-      "C": "Layoffs in the domestic textile industry",
-      "D": "All of the above"
-    },
-    "correct": "D",
-    "reason": "Declining sales, reduced profits, and layoffs are all factors indicating injury to the domestic industry."
-  },
-  "480": {
-    "question": "A case involves imported ceramic tiles. How would you determine if locally produced tiles are 'like products' for anti-dumping purposes?",
-    "choices": {
-      "A": "Check if they are produced by the same company.",
-      "B": "Compare their prices.",
-      "C": "Assess whether the imported and domestic tiles have closely resembling characteristics.",
-      "D": "Based on the preference of buyers."
-    },
-    "correct": "C",
-    "reason": "Like products are determined by whether imported and domestic products have closely resembling characteristics."
-  },
-  "481": {
-    "question": "When can special safeguard measures be invoked?",
-    "choices": {
-      "A": "When import volume exceeds a trigger level",
-      "B": "When import prices fall below a trigger price",
-      "C": "Both 'a' and 'b'",
-      "D": "When injury to the domestic industry is established"
-    },
-    "correct": "C",
-    "reason": "Special safeguard measures are invoked when import volume exceeds a trigger level or prices fall below a trigger price."
-  },
-  "482": {
-    "question": "In relation to safeguard measures, what does 'critical circumstances' refer to?",
-    "choices": {
-      "A": "A situation where imports exceed domestic production.",
-      "B": "A situation where delay in taking action would cause irreparable damage to the industry.",
-      "C": "A situation where imports threaten domestic producers.",
-      "D": "All of the above"
-    },
-    "correct": "B",
-    "reason": "Critical circumstances refer to a situation where delay would cause irreparable damage to the industry."
-  },
-  "483": {
-    "question": "The local steel industry claims injury due to dumped steel bars. What evidence would you consider to assess material injury?",
-    "choices": {
-      "A": "Volume of dumped imports",
-      "B": "Impact on domestic prices",
-      "C": "Harm to local producers",
-      "D": "All of the above"
-    },
-    "correct": "D",
-    "reason": "Volume of dumped imports, impact on prices, and harm to producers are all considered in assessing material injury."
-  },
-  "484": {
-    "question": "An exporter agrees to raise its export price to avoid anti-dumping duties. How would you monitor compliance with the price undertaking?",
-    "choices": {
-      "A": "Regularly verify that the exporter adheres to the agreed-upon price.",
-      "B": "Impose additional duties if the price changes.",
-      "C": "Ignore any deviations.",
-      "D": "Report to the World Trade Organization."
-    },
-    "correct": "A",
-    "reason": "Compliance with price undertakings is monitored by regularly verifying that the exporter adheres to the agreed price."
-  },
-  "485": {
-    "question": "Who are considered 'interested parties' under the Safeguard Measures?",
-    "choices": {
-      "A": "Domestic producers only.",
-      "B": "Consumers only.",
-      "C": "Domestic producers, importers, exporters, and consumers.",
-      "D": "Importers and the government."
-    },
-    "correct": "C",
-    "reason": "Interested parties include domestic producers, importers, exporters, and consumers."
-  },
-  "486": {
-    "question": "Which one among the following GIRs was used in the classification of unworked human hair under AHTN code 0501.00.00? Heading 05.01 provides for 'Human hair, unworked, whether or not washed or scoured; waste of human hair.'",
-    "choices": {
-      "A": "GIR 2(a)",
-      "B": "GIRs 1 and 5",
-      "C": "GIR 1",
-      "D": "GIRs 3 and 6"
-    },
-    "correct": "C",
-    "reason": "GIR 1 is used when the heading specifically covers the goods as presented."
-  },
-  "487": {
-    "question": "In order for GIR 2(a) to be implemented in the classification of an incomplete appliance, said appliance, as presented to Customs, should exhibit this particular quality in relation to the same appliance in finished condition. What quality is being referred to?",
-    "choices": {
-      "A": "Completeness",
-      "B": "Essential character",
-      "C": "Its value in relation to the finished appliance",
-      "D": "Kinship"
-    },
-    "correct": "B",
-    "reason": "GIR 2(a) applies to incomplete or unfinished articles that have the essential character of the complete or finished article."
-  },
-  "488": {
-    "question": "Which one among the following GIRs were used in the classification of pure-bred parrots under AHTN code 0106.32.00? Heading 01.06 provides for 'Other live animals.'",
-    "choices": {
-      "A": "GIRs 1 and 6",
-      "B": "GIR 2(b)",
-      "C": "GIRs 3 and 6",
-      "D": "GIRs 4 and 6"
-    },
-    "correct": "A",
-    "reason": "GIRs 1 and 6 are used when the heading and subheading specifically cover the goods."
-  },
-  "489": {
-    "question": "Which one among the following GIRs was used in the classification of plastic refills for ball-pens comprising of the ball point and ink-reservoir under AHTN code 9608.60.10? Heading 96.08 provides for 'Ball point pens; felt tipped and other porous-tipped pens and markers; fountain pens, stylograph pens and other pens; duplicating stylos; propelling or sliding pencils; pen-holders, pencil-holders and similar holders; parts (including caps and clips) of the foregoing articles, other than those of heading 96.09.'",
-    "choices": {
-      "A": "GIRs 2(a) and 6",
-      "B": "GIRs 3 and 6",
-      "C": "GIRs 1 and 6",
-      "D": "GIRs 4 and 6"
-    },
-    "correct": "C",
-    "reason": "GIRs 1 and 6 apply when the goods are specifically covered by the heading and subheading."
-  },
-  "490": {
-    "question": "Which one among the following GIRs was used in the classification of Leopard 2A7 military tanks from Germany under AHTN code 8710.00.00? Heading 87.10 provides for 'Tanks and other armoured fighting vehicles, motorized, whether or not fitted with weapons, and parts of such vehicles.'",
-    "choices": {
-      "A": "GIRs 2(b) and 6",
-      "B": "GIR 1",
-      "C": "GIRs 4 and 6",
-      "D": "GIRs 1 and 6"
-    },
-    "correct": "B",
-    "reason": "Heading 87.10 specifically covers tanks and other armoured fighting vehicles and has no subheading breakdown, so GIR 1 alone governs; GIR 6 is not needed."
-  },
-  "491": {
-    "question": "Which one among the following GIRs was used in the classification of plastic Christmas trees imported unassembled under AHTN code 9505.10.00? Heading 95.05 provides for 'Festive, carnival or other entertainment articles, including conjuring tricks and novelty jokes.'",
-    "choices": {
-      "A": "GIRs 2(b) and 6",
-      "B": "GIRs 2(a) and 6",
-      "C": "GIRs 4 and 6",
-      "D": "GIRs 1 and 6"
-    },
-    "correct": "B",
-    "reason": "GIR 2(a) explicitly covers articles presented unassembled or disassembled. Plastic Christmas trees imported in unassembled parts still have the essential character of a festive article classifiable under Heading 95.05. GIR 2(b) applies to mixtures of materials, not to disassembled articles."
-  },
-  "492": {
-    "question": "Which one among the following GIRs were used in the classification of car seats imported without their head rests under AHTN code 9401.20.00? Heading 94.01 provides for 'Seats (other than those of heading 94.02), whether or not convertible into beds, and parts thereof.'",
-    "choices": {
-      "A": "GIRs 2(b) and 6",
-      "B": "GIRs 5 and 6",
-      "C": "GIRs 2(a) and 6",
-      "D": "GIRs 1 and 6"
-    },
-    "correct": "C",
-    "reason": "GIR 2(a) applies to incomplete articles that have the essential character of the complete article, combined with GIR 6."
-  },
-  "493": {
-    "question": "Which one among the following GIRs was used in the classification of steel swords imported without their cross-guards under AHTN code 9307.00.00? Heading 93.07 provides for 'Swords, cutlasses, bayonets, lances and similar arms and parts thereof and scabbards and sheaths therefor.'",
-    "choices": {
-      "A": "GIRs 1 and 6",
-      "B": "GIRs 2(a) and 6",
-      "C": "GIR 1",
-      "D": "GIR 2(a)"
-    },
-    "correct": "D",
-    "reason": "The swords are incomplete but have the essential character of complete swords, so GIR 2(a) applies. Heading 93.07 has no subheading breakdown, so GIR 6 is not used."
-  },
-  "494": {
-    "question": "Which one among the following GIRs were used in the classification of complete wall clock movements imported unassembled under AHTN code 9110.90.00? Heading 91.10 provides for 'Complete watch or clock movements, unassembled or partly assembled (movement sets); incomplete watch or clock movements, assembled; rough watch or clock movements.'",
-    "choices": {
-      "A": "GIRs 2(a) and 6",
-      "B": "GIRs 3(c) and 6",
-      "C": "GIRs 2(b) and 6",
-      "D": "GIRs 1 and 6"
-    },
-    "correct": "D",
-    "reason": "Heading 91.10 specifically provides for 'complete watch or clock movements, unassembled or partly assembled.' Because the heading text itself covers the goods as presented (unassembled), GIR 1 governs classification at the heading level, and GIR 6 governs the subheading level."
-  },
-  "495": {
-    "question": "Which one among the following GIRs is considered in the classification of goods that are imported in an unassembled state under a Heading which covers the goods in its assembled condition?",
-    "choices": {
-      "A": "GIR 4",
-      "B": "GIR 2(a)",
-      "C": "GIR 1",
-      "D": "GIR 6"
-    },
-    "correct": "B",
-    "reason": "GIR 2(a) applies to goods imported in an unassembled state that have the essential character of the assembled goods."
-  },
-  "496": {
-    "question": "Which one among the following GIRs were used in the classification of off-highway dump trucks with g.v.w. of 20 tons and imported in CKD condition under AHTN code 8704.10.11? Heading 87.04 provides for 'Motor vehicles for the transport of goods.'",
-    "choices": {
-      "A": "GIRs 2(a) and 6",
-      "B": "GIRs 1 and 6",
-      "C": "GIRs 3(a) and 6",
-      "D": "GIRs 2(b) and 6"
-    },
-    "correct": "A",
-    "reason": "CKD goods are classified under GIR 2(a) as incomplete/unfinished articles having essential character, combined with GIR 6."
-  },
-  "497": {
-    "question": "Which one among the following GIRs were used in the classification of pocket lighters imported without their metal shroud under AHTN code 9613.10.10? Heading 96.13 provides for 'Cigarette lighters and other lighters, whether or not mechanical or electrical, and parts thereof other than flints and wicks.'",
-    "choices": {
-      "A": "GIRs 2(a) and 6",
-      "B": "GIRs 1 and 6",
-      "C": "GIRs 3(a) and 6",
-      "D": "GIRs 2(b) and 6"
-    },
-    "correct": "A",
-    "reason": "GIR 2(a) applies as the lighter has essential character despite missing the shroud, combined with GIR 6."
-  },
-  "498": {
-    "question": "How many GIRs govern classification of goods at the Heading level?",
-    "choices": {
-      "A": "1",
-      "B": "5",
-      "C": "6",
-      "D": "4"
-    },
-    "correct": "B",
-    "reason": "General Interpretative Rules 1 through 5 govern the classification of goods at the Heading level. GIR 6 governs classification at the Subheading level. Therefore, five (5) GIRs govern heading-level classification."
-  },
-  "499": {
-    "question": "Which GIR governs classification of goods at the Subheading level?",
-    "choices": {
-      "A": "1",
-      "B": "4",
-      "C": "6",
-      "D": "5"
-    },
-    "correct": "C",
-    "reason": "GIR 6 governs classification at the Subheading level."
-  },
-  "500": {
-    "question": "Which of the following GIRs states that the classification of goods consisting of more than one material or substance shall be according to the principles of Rule 3?",
-    "choices": {
-      "A": "GIR 3(a)",
-      "B": "GIR 2(b)",
-      "C": "GIR 3(b)",
-      "D": "GIR 4"
-    },
-    "correct": "B",
-    "reason": "GIR 2(b) states that mixtures and combinations of materials shall be classified according to Rule 3."
-  },
-  "501": {
-    "question": "Pursuant to the provisions of the GIRs, how should packing containers which are clearly suitable for repetitive use be classified?",
-    "choices": {
-      "A": "Both content and packing container classified under the most specific Heading.",
-      "B": "The content and packing container are classified separately.",
-      "C": "Classified under the Heading which occurs last in numerical order",
-      "D": "Classified under the Heading appropriate to the content."
-    },
-    "correct": "B",
-    "reason": "Packing containers suitable for repetitive use are classified separately from their contents under GIR 5(b)."
-  },
-  "502": {
-    "question": "Under the principle of GIR 3, what is the minimum number of headings?",
-    "choices": {
-      "A": "3",
-      "B": "2",
-      "C": "1",
-      "D": "4"
-    },
-    "correct": "B",
-    "reason": "GIR 3 applies when goods are prima facie classifiable under two or more headings."
-  },
-  "503": {
-    "question": "Electric bass guitars, each imported with their leather traveling case were classified under Heading 92.07 covering 'Musical instruments, the sound of which is produced, or must be amplified, electrically (for example, organs, guitars, accordions).' What GIR/s was/were used in the classification of subject guitars at the heading level?",
-    "choices": {
-      "A": "GIRs 2(a) and 5(a)",
-      "B": "GIRs 1 and 6",
-      "C": "GIRs 1 and 5(a)",
-      "D": "GIRs 1 and 5(b)"
-    },
-    "correct": "C",
-    "reason": "GIR 1 applies to the goods themselves (guitars) and GIR 5(a) applies to the cases classified with the goods they contain."
-  },
-  "504": {
-    "question": "Two HS headings were considered in the classification of a glass flower vase imported with its iron stand. The subject article was classified under the heading covering the glass vase since it is the component which conveyed the essential character of the subject article as a whole. What GIR was utilized in this particular classification?",
-    "choices": {
-      "A": "GIR 3(a)",
-      "B": "GIR 3(b)",
-      "C": "GIR 2(b)",
-      "D": "GIR 3(c)"
-    },
-    "correct": "B",
-    "reason": "GIR 3(b) applies when goods are classifiable under more than one heading and one component gives the essential character."
-  },
-  "505": {
-    "question": "Battery chargers are classified under HS heading 85.04 while rechargeable batteries are under heading 85.07. An importation consisted of a set put up for retail sale and composed of a battery charger and 4 pcs. AA rechargeable batteries. The subject sets were classified under Heading 85.04 wherein the battery charger was the component that imparted the essential character of the set. What GIR was used in the classification of subject sets at the heading level?",
-    "choices": {
-      "A": "GIR 1",
-      "B": "GIR 3(b)",
-      "C": "GIR 5",
-      "D": "GIR 3(a)"
-    },
-    "correct": "B",
-    "reason": "GIR 3(b) applies as the set is classifiable under the heading of the component that gives the essential character."
-  },
-  "506": {
-    "question": "An importation consisted of 2-in-1 ball pen/pencil writing implement wherein the ball-pen and pencil are encased in the same plastic housing. Ball-pens are classified under Heading 96.08, while pencils on the other hand, are classified under Heading 96.09. Since both Headings are equally specific in covering the two writing components and both components are also equally important in purpose and function, classification therefore falls under Heading 96.09. What GIR was used in the classification of subject articles at the Heading level?",
-    "choices": {
-      "A": "GIR 3(a)",
-      "B": "GIR 1",
-      "C": "GIR 3(c)",
-      "D": "GIR 3(b)"
-    },
-    "correct": "C",
-    "reason": "GIR 3(c) applies when neither heading is more specific; classification falls under the heading that occurs last in numerical order."
-  },
-  "507": {
-    "question": "The provision of GIR 2(a) cannot be applied under which of the following commodities?",
-    "choices": {
-      "A": "Garden umbrellas",
-      "B": "Gold ores",
-      "C": "Blank plastic rulers",
-      "D": "Ball-point pens"
-    },
-    "correct": "B",
-    "reason": "GIR 2(a) cannot be applied to goods like gold ores that are not manufactured articles with essential character."
-  },
-  "508": {
-    "question": "What GIRs were applied in the classification of frozen boneless cow meat packed in disposable cartons under AHTN code 0202.30.00?",
-    "choices": {
-      "A": "GIRs 1 and 6",
-      "B": "GIRs 1, 5(b) and 6",
-      "C": "GIRs 2(a), 5(a) and 6",
-      "D": "GIRs 5(b) and 6"
-    },
-    "correct": "B",
-    "reason": "GIR 1 classifies the frozen boneless meat in heading 02.02; the disposable cartons are ordinary packing of a kind normally used for such goods, so they follow the goods under GIR 5(b); GIR 6 covers the subheading."
-  },
-  "509": {
-    "question": "What GIRs were used in the classification of unassembled unicycles under AHTN code 8712.00.90? Subject unicycles were wrapped in plastic then boxed in carton containers. Heading 87.12 provides for 'Bicycles and other cycles (including delivery tricycles), not motorised.'",
-    "choices": {
-      "A": "GIRs 1, 5(a) and 6",
-      "B": "GIRs 2(a), 5(b) and 6",
-      "C": "GIRs 5(b) and 6",
-      "D": "GIRs 2(a), 5(a) and 6"
-    },
-    "correct": "B",
-    "reason": "GIR 2(a) applies because the unicycles are presented unassembled. The plastic wrapping and carton boxes are not specially fitted for the unicycles; they are ordinary packing materials not suitable for repetitive use, so GIR 5(b) — not 5(a) — applies. GIR 6 governs the subheading."
-  },
-  "510": {
-    "question": "What GIRs were used in the classification of violins under AHTN code 9202.10.00, each imported inside a fiberglass case? Heading 92.02 covers 'Other string musical instruments (for example, guitars, violins, harps).'",
-    "choices": {
-      "A": "GIRs 5(a) and 6",
-      "B": "GIRs 1, 5(a) and 6",
-      "C": "GIRs 1, 5(b) and 6",
-      "D": "GIRs 2(a) and 5(a)"
-    },
-    "correct": "B",
-    "reason": "GIR 1 for the violin itself; GIR 5(a) for the case classified with the goods it contains; GIR 6 for subheading."
-  },
-  "511": {
-    "question": "What GIR/s was/were used in the classification of dynamites encased in wooden crates under AHTN code 3602.00.00? Heading 36.02 covers 'Prepared explosives, other than propellant powders.'",
-    "choices": {
-      "A": "GIRs 1 and 5(b)",
-      "B": "GIRs 3(b) and 6",
-      "C": "GIR 1",
-      "D": "GIRs 1 and 5(a)"
-    },
-    "correct": "A",
-    "reason": "GIR 1 for the goods; GIR 5(b) for the packing containers as they are not suitable for repetitive use."
-  },
-  "512": {
-    "question": "What GIR/s was/were utilized in the classification of fully-charged fire-extinguishing grenades under AHTN code 3813.00.00? Heading 38.13 covers 'Preparations and charges for fire-extinguishers; charged fire-extinguishing grenades.'",
-    "choices": {
-      "A": "GIRs 1 and 6",
-      "B": "GIRs 2(a) and 6",
-      "C": "GIRs 4 and 6",
-      "D": "GIR 1"
-    },
-    "correct": "D",
-    "reason": "GIR 1 alone applies as the heading specifically covers charged fire-extinguishing grenades."
-  },
-  "513": {
-    "question": "What GIRs were used in the classification of plastic boxes used for the conveyance of goods under AHTN code 3923.10.90? Heading 39.23 covers 'Articles for the conveyance or packing of goods, of plastics; stoppers, lids, caps and other closures, of plastics.'",
-    "choices": {
-      "A": "GIRs 1, 5(a) and 6",
-      "B": "GIRs 1, 5(b) and 6",
-      "C": "GIRs 5(a) and 6",
-      "D": "GIRs 1 and 6"
-    },
-    "correct": "D",
-    "reason": "GIRs 1 and 6 apply as the heading specifically covers plastic boxes and no special packing provisions apply."
-  },
-  "514": {
-    "question": "Which among the following GIRs were used in the classification of imported tableware, each comprising of 20 pcs. plastic spoons in blister packaging under AHTN code 3924.10.90? Heading 39.24 covers 'Tableware, kitchenware, other household articles and hygienic or toilet articles, of plastics.'",
-    "choices": {
-      "A": "GIRs 1 and 6",
-      "B": "GIRs 1, 5(a) and 6",
-      "C": "GIRs 5(b) and 6",
-      "D": "GIRs 1, 5(b) and 6"
-    },
-    "correct": "D",
-    "reason": "GIR 1 for the spoons; GIR 5(b) for blister packaging; GIR 6 for subheading."
-  },
-  "515": {
-    "question": "What GIRs were utilized in the classification of several glass containers each with 5 liters capacity and used for the conveyance of goods under AHTN code 7010.90.91? Heading 70.10 covers 'Carboys, bottles, flasks, jars, pots, phials, ampoules and other containers, of glass, of a kind used for the conveyance or packing of goods; preserving jars of glass; stoppers, lids and other closures, of glass.'",
-    "choices": {
-      "A": "GIRs 1, 5(a) and 6",
-      "B": "GIRs 1, 5(b) and 6",
-      "C": "GIRs 1 and 6",
-      "D": "GIRs 5(b) and 6"
-    },
-    "correct": "C",
-    "reason": "GIRs 1 and 6 apply as the containers are specifically covered by the heading and no special packing provisions apply."
-  },
-  "516": {
-    "question": "What GIRs were used in the classification of several travel sets for personal sewing each contained in a small plastic box specially formed for the sewing implements under AHTN code 9605.00.00? Heading 96.05 covers 'Travel sets for personal toilet, sewing or shoe or clothes cleaning.'",
-    "choices": {
-      "A": "GIRs 3(b), 5(a) and 6",
-      "B": "GIRs 1 and 5(a)",
-      "C": "GIRs 3(b) and 5(a)",
-      "D": "GIRs 1, 5(a) and 6"
-    },
-    "correct": "B",
-    "reason": "GIR 1 classifies the travel sewing sets in heading 96.05, and GIR 5(a) classifies the specially formed plastic box with them. Heading 96.05 has no subheading breakdown, so GIR 6 is not used."
-  },
-  "517": {
-    "question": "Which of the following GIRs were used in the classification of coin slot box made of steel for slot machines? Subject boxes are classified under AHTN code 9504.30.90 and Heading 95.04 covers 'Video game consoles and machines, articles for funfair, table or parlour games, including pintables, billiards, special tables for casino games and automatic bowling alley equipment.'",
-    "choices": {
-      "A": "GIRs 1 and 6",
-      "B": "GIRs 2(a) and 6",
-      "C": "GIRs 3(a) and 6",
-      "D": "GIRs 3(b) and 6"
-    },
-    "correct": "A",
-    "reason": "GIRs 1 and 6 apply as the heading specifically covers parts of gaming machines."
-  },
-  "518": {
-    "question": "The provisions of GIR 2(a) cannot be used under which one of the following imported goods?",
-    "choices": {
-      "A": "Fishing reels",
-      "B": "Travelling menageries",
-      "C": "Tennis rackets",
-      "D": "Ferris wheel"
-    },
-    "correct": "B",
-    "reason": "GIR 2(a) applies to articles presented incomplete, unfinished or unassembled. Fishing reels, tennis rackets and Ferris wheels are articles that can be so presented; a travelling menagerie (a collection of live animals) cannot, so GIR 2(a) cannot be applied to it."
-  },
-  "519": {
-    "question": "What GIRs were used in the classification of a carousel imported disassembled under AHTN code 9508.90.00? Heading 95.08 provides for 'Roundabouts, swings, shooting galleries and other fairground amusements; travelling circuses and travelling menageries; travelling theatres.'",
-    "choices": {
-      "A": "GIRs 1 and 6",
-      "B": "GIRs 3(b) and 6",
-      "C": "GIRs 2(a) and 6",
-      "D": "GIRs 2(b) and 6"
-    },
-    "correct": "C",
-    "reason": "GIR 2(a) covers finished articles presented unassembled or disassembled for ease of packing and transport. A carousel imported disassembled retains the essential character of the complete article classifiable under Heading 95.08. GIR 2(b) applies to mixtures/combinations of materials, not to disassembled articles."
-  },
-  "520": {
-    "question": "What GIRs were used in the classification of several incomplete watch movements imported assembled under AHTN code 9110.12.00? Heading 91.10 covers 'Complete watch or clock movements, unassembled or partly assembled (movement sets); incomplete watch or clock movements, assembled; rough watch or clock movements.'",
-    "choices": {
-      "A": "GIRs 2(a) and 6",
-      "B": "GIRs 2(b) and 6",
-      "C": "GIRs 4 and 6",
-      "D": "GIRs 1 and 6"
-    },
-    "correct": "D",
-    "reason": "GIRs 1 and 6 apply as the heading specifically covers incomplete watch movements assembled."
-  },
-  "521": {
-    "question": "What GIRs were used in the classification of several stainless steel watch cases under AHTN code 9111.80.00? Heading 91.11 provides for 'Watch cases and parts thereof.'",
-    "choices": {
-      "A": "GIRs 1 and 6",
-      "B": "GIRs 1, 5(a) and 6",
-      "C": "GIRs 1, 5(b) and 6",
-      "D": "GIRs 5(a) and 6"
-    },
-    "correct": "A",
-    "reason": "GIRs 1 and 6 apply as the heading specifically covers watch cases and parts thereof."
-  },
-  "522": {
-    "question": "What GIR should be used in the classification of a particular good at the Heading level, when the provisions of GIRs 1 to 3 were found out to be inapplicable?",
-    "choices": {
-      "A": "GIR 6",
-      "B": "GIR 5(b)",
-      "C": "GIR 4",
-      "D": "GIR 5(a)"
-    },
-    "correct": "C",
-    "reason": "GIR 4 applies when goods cannot be classified by GIRs 1 to 3; they shall be classified under the heading appropriate to the goods most akin."
-  },
-  "523": {
-    "question": "What GIRs were used in the classification of imported primates under AHTN code 0106.11.00? The importation consisted of several different species of monkeys and apes. Heading 01.06 provides for 'Other live animals' and Subheading 0106.11.00 is described 'Primates'.",
-    "choices": {
-      "A": "GIRs 3(a) and 6",
-      "B": "GIRs 3(b) and 6",
-      "C": "GIRs 2(b) and 6",
-      "D": "GIRs 1 and 6"
-    },
-    "correct": "D",
-    "reason": "GIRs 1 and 6 apply as the heading and subheading specifically cover primates."
-  },
-  "524": {
-    "question": "What GIR/s was/were used in the classification of umbrella frames made of steel under AHTN code 6603.20.00? Heading 66.03 covers 'Parts, trimmings and accessories of articles of heading 66.01 or 66.02.'",
-    "choices": {
-      "A": "GIRs 2(a) and 6",
-      "B": "GIR 1",
-      "C": "GIRs 1 and 6",
-      "D": "GIR 2(a)"
-    },
-    "correct": "C",
-    "reason": "GIRs 1 and 6 apply as the heading specifically covers parts of umbrellas."
-  },
-  "525": {
-    "question": "Which among the following GIRs pertains to the classification of a particular good according to the provisions cited under a Chapter Note?",
-    "choices": {
-      "A": "GIR 2(b)",
-      "B": "GIR 1",
-      "C": "GIR 4",
-      "D": "GIR 6"
-    },
-    "correct": "B",
-    "reason": "GIR 1 states that classification shall be determined according to the terms of the headings and any relative Section or Chapter Notes."
-  },
-  "526": {
-    "question": "In what way are the GIRs applied in the classification of goods?",
-    "choices": {
-      "A": "Case-to-case depending on the goods being classified",
-      "B": "In sequential order starting at GIR 1",
-      "C": "In any order",
-      "D": "Starting at GIR 6"
-    },
-    "correct": "B",
-    "reason": "GIRs are applied in sequential order starting at GIR 1."
-  },
-  "527": {
-    "question": "Under Rule 3 (a) of Section 1610 of the CMTA, goods that are classifiable under two or more headings shall be classified under the heading which provides for:",
-    "choices": {
-      "A": "the correct description",
-      "B": "the essential character",
-      "C": "the specific description",
-      "D": "the most specific description"
-    },
-    "correct": "D",
-    "reason": "GIR 3(a) states that goods classifiable under two or more headings shall be classified under the heading that provides the most specific description."
-  },
-  "528": {
-    "question": "Which one among the following GIRs is used as the guiding principle in the classification of a multi-function machine, not specifically covered by any heading but each of its functions are covered by different headings?",
-    "choices": {
-      "A": "Rule 1",
-      "B": "Rule 2",
-      "C": "Rule 3",
-      "D": "Rule 4"
-    },
-    "correct": "C",
-    "reason": "GIR 3 applies to multi-function machines classifiable under multiple headings."
-  },
-  "529": {
-    "question": "If an article was classified based on a Chapter Note, what GIR was used as basis of said classification? Which one is it?",
-    "choices": {
-      "A": "GIR 6",
-      "B": "GIR 3",
-      "C": "GIR 4",
-      "D": "GIR 1"
-    },
-    "correct": "D",
-    "reason": "GIR 1 states that classification shall be determined according to Section and Chapter Notes."
-  },
-  "530": {
-    "question": "This GIR is used as guiding principle when classifying finished articles that are imported unassembled for purposes of easy packing and transport.",
-    "choices": {
-      "A": "Rule 2(a)",
-      "B": "Rule 2(b)",
-      "C": "Rule 3(a)",
-      "D": "Rule 5(b)"
-    },
-    "correct": "A",
-    "reason": "GIR 2(a) applies to finished articles imported unassembled that have the essential character of the complete article."
-  },
-  "531": {
-    "question": "GIR 2(a) can only be applied under which one of the following Harmonized System Headings?",
-    "choices": {
-      "A": "Heading 91.09 'Clock movements, complete and assembled'",
-      "B": "Heading 02.03 'Frozen meat of swine'",
-      "C": "Heading 94.05 'Lamps and lighting fittings'",
-      "D": "Heading 30.06 'Waste pharmaceuticals'"
-    },
-    "correct": "C",
-    "reason": "GIR 2(a) applies to goods that are incomplete or unfinished but have essential character; lamps and lighting fittings can be imported unassembled."
-  },
-  "532": {
-    "question": "Mopeds with reciprocating internal combustion piston engine of a cylinder capacity of 50 cc, imported CKD, i.e., completely disassembled, classified under TAP-AHTN subheading 8711.10.12. Heading 87.11 provides for 'Motorcycles (including mopeds) and cycles fitted with an auxiliary motor, with or without side-cars; side-cars.'",
-    "choices": {
-      "A": "Rules 2(a) and 6",
-      "B": "Rules 2(a)",
-      "C": "Rules 4 and 6",
-      "D": "Rules 1 and 6"
-    },
-    "correct": "A",
-    "reason": "GIR 2(a) applies to CKD goods with essential character, combined with GIR 6 for subheading."
-  },
-  "533": {
-    "question": "A ship's hull made of steel, not having the essential character of a vessel of a particular kind was classified under HS heading 89.06 pursuant to the provision of Note 1 to Chapter 89. What GIR was used in the classification of subject hulls at the heading level?",
-    "choices": {
-      "A": "GIR 6",
-      "B": "GIR 2(a)",
-      "C": "GIR 3(b)",
-      "D": "GIR 1"
-    },
-    "correct": "D",
-    "reason": "GIR 1 applies as classification is determined by the Chapter Note and heading provisions."
-  },
-  "534": {
-    "question": "What were the applied GIRs in the classification of assorted kitchen knives in blister packaging under AHTN code 8211.10.00?",
-    "choices": {
-      "A": "GIRs 2(a) and 6",
-      "B": "GIRs 1, 5(b) and 6",
-      "C": "GIRs 3(b), 5(a) and 6",
-      "D": "GIRs 1 and 6"
-    },
-    "correct": "B",
-    "reason": "GIR 1 for the knives; GIR 5(b) for blister packaging; GIR 6 for subheading."
+    "reason": "UCP 600 Art. 14(c): not later than 21 calendar days after shipment, and in any event not later than the expiry date."
   }
 }```
 

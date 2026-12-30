@@ -927,7 +927,7 @@ function FeesView() {
 
       {pending.length > 0 && (
         <div className="flex items-start gap-2 rounded-xl border border-amber-300 bg-amber-50 px-4 py-3 text-sm text-amber-800 dark:border-amber-700 dark:bg-amber-950/30 dark:text-amber-300">
-          <NavIcon name="clock" className="mt-0.5 h-4 w-4 flex-shrink-0" /> Payment pending ({pending[pending.length - 1].referenceCode}) — waiting for confirmation.
+          <NavIcon name="clock" className="mt-0.5 h-4 w-4 flex-shrink-0" /> Payment pending — waiting for confirmation.
         </div>
       )}
 
@@ -946,7 +946,7 @@ function FeesView() {
             ))}
             <li className="flex items-center gap-1.5"><NavIcon name="check" className="h-3.5 w-3.5 flex-shrink-0 text-verdigris dark:text-verdigris-300" /> Full app access</li>
           </ul>
-          <p className="mt-3 flex items-center gap-1.5 text-xs font-semibold text-gold-600 dark:text-gold-400"><NavIcon name="clock" className="h-3.5 w-3.5" /> Valid for {plan.days} days only</p>
+          <p className="mt-3 flex items-center gap-1.5 text-xs font-semibold text-gold-600 dark:text-gold-400"><NavIcon name="clock" className="h-3.5 w-3.5" /> {plan.validity}</p>
           <button onClick={() => payNow(plan)} className="mt-4 flex min-h-[48px] w-full items-center justify-center rounded-xl bg-navy-900 px-4 py-3 text-sm font-bold text-white active:bg-navy-800 dark:bg-navy-700">
             {user ? (isPaid ? "Renew" : "Pay now") + " · ₱" + plan.price : "Sign in to get started"}
           </button>
@@ -962,7 +962,7 @@ function FeesView() {
         </div>
         <ol className="space-y-2 text-sm text-slate-600 dark:text-slate-300">
           <li>1. Tap <b>Pay now</b> above and choose GCash, Maya, or MariBank.</li>
-          <li>2. Scan the QR code and pay the exact price of your plan. Write your <b>email address</b> and the <b>reference code</b> in the payment note.</li>
+          <li>2. Scan the QR code and pay the exact price of your plan. Write your <b>email address</b> in the payment note.</li>
           <li>3. Tap <b>I've paid</b>. Payments are confirmed manually by the admin within a few hours.</li>
         </ol>
       </section>

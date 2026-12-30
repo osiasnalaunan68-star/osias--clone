@@ -157,7 +157,7 @@ function Paywall({ onFree }) {
 
         {pending.length > 0 && (
           <div className="flex items-center justify-center gap-1.5 rounded-xl border border-amber-300 bg-amber-50 p-3 text-center text-sm text-amber-800 dark:border-amber-700 dark:bg-amber-950/30 dark:text-amber-300">
-            <StepIcon name="clock" className="h-4 w-4 flex-shrink-0" /> You have a pending payment ({pending[pending.length - 1].referenceCode}). Please wait for confirmation.
+            <StepIcon name="clock" className="h-4 w-4 flex-shrink-0" /> You have a pending payment. Please wait for confirmation.
           </div>
         )}
 
@@ -169,7 +169,7 @@ function Paywall({ onFree }) {
                   <span className="block text-base font-extrabold text-navy-900 dark:text-parchment-50">{plan.label}</span>
                   <span className="mt-1 block text-xs text-slate-600 dark:text-slate-300">{plan.tagline}</span>
                   <span className="mt-1 block text-xs text-slate-600 dark:text-slate-300">Unlocks everything: RA 10863 (all levels) · CDP · TL · PC · TCP + full App Access</span>
-                  <span className="mt-1 flex items-center gap-1 text-xs font-semibold text-gold-600 dark:text-gold-400"><StepIcon name="clock" className="h-3.5 w-3.5" /> Valid for {plan.days} days only</span>
+                  <span className="mt-1 flex items-center gap-1 text-xs font-semibold text-gold-600 dark:text-gold-400"><StepIcon name="clock" className="h-3.5 w-3.5" /> {plan.validity}</span>
                 </span>
                 <span className="text-3xl font-extrabold text-navy-900 dark:text-parchment-50">₱{plan.price}</span>
               </span>

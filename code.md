@@ -1133,7 +1133,7 @@ export default function AccountOverlay() {
   const clTrial = getClTrialInfo(profile);
   const activeMethod = PAYMENT_METHODS.find((m) => m.id === selectedMethod) || null;
   const planNote = selectedPlan
-    ? "All Access · everything unlocked · valid for " + selectedPlan.days + " days"
+    ? "All Access · everything unlocked · " + selectedPlan.validity
     : "";
 
   let appAccessStatus = null;
@@ -1141,7 +1141,7 @@ export default function AccountOverlay() {
   else if (access?.state === "member") appAccessStatus = { icon: "check", text: "Access active (practice subscriber)" };
   else if (access?.state === "paid") appAccessStatus = { icon: "check", text: `Active until ${formatDateShort(access.app.expiresAt)} (${formatTimeLeft(access.msLeft)} left)` };
   else if (access?.state === "trial") appAccessStatus = { icon: "tag", text: `Free trial: ${formatTimeLeft(access.msLeft)} left` };
-  else if (access?.state === "expired" || access?.state === "loading") appAccessStatus = { icon: "clock", text: "Your trial has ended. Get the Promo bundle above." };
+  else if (access?.state === "expired" || access?.state === "loading") appAccessStatus = { icon: "clock", text: "Your trial has ended. Choose a plan above." };
 
   return (
     <div
@@ -1269,7 +1269,7 @@ export default function AccountOverlay() {
                   <span className="block text-sm font-extrabold">🔥 {plan.label} — ₱{plan.price}</span>
                   <span className="mt-1 block text-[11px] font-normal opacity-90">{plan.tagline}</span>
                   <span className="mt-1 block text-[11px] font-normal opacity-90">Unlocks EVERYTHING: RA 10863 (all 5 levels) · CDP · TL · PC · TCP + full App Access</span>
-                  <span className="mt-1 flex items-center justify-center gap-1 text-[11px] font-semibold text-gold-400"><Icon name="clock" className="h-3 w-3" /> Valid for {plan.days} days only</span>
+                  <span className="mt-1 flex items-center justify-center gap-1 text-[11px] font-semibold text-gold-400"><Icon name="clock" className="h-3 w-3" /> {plan.validity}</span>
                 </button>
               ))}
             </div>
@@ -1281,16 +1281,16 @@ export default function AccountOverlay() {
                 {access?.state === "member" && <span>✅ Access active (practice subscriber)</span>}
                 {access?.state === "paid" && <span>✅ Active until {formatDateShort(access.app.expiresAt)} ({formatTimeLeft(access.msLeft)} left)</span>}
                 {access?.state === "trial" && <span>🎁 Free trial: {formatTimeLeft(access.msLeft)} left</span>}
-                {(access?.state === "expired" || access?.state === "loading") && <span>⏳ Your trial has ended. Get the Promo bundle above.</span>}
+                {(access?.state === "expired" || access?.state === "loading") && <span>⏳ Your trial has ended. Choose a plan above.</span>}
               </div>
               {(profile?.pendingAccess || []).length > 0 && (
                 <p className="mb-2 flex items-center gap-1.5 rounded-lg bg-amber-50 px-3 py-2 text-xs text-amber-800 dark:bg-amber-950/20 dark:text-amber-300">
-                  <Icon name="clock" className="h-3.5 w-3.5 flex-shrink-0" /> App Access payment pending ({profile.pendingAccess[profile.pendingAccess.length - 1].referenceCode}) — waiting for confirmation.
+                  <Icon name="clock" className="h-3.5 w-3.5 flex-shrink-0" /> App Access payment pending — waiting for confirmation.
                 </p>
               )}
               {(profile?.pendingPurchases || []).length > 0 && (
                 <p className="mb-2 flex items-center gap-1.5 rounded-lg bg-amber-50 px-3 py-2 text-xs text-amber-800 dark:bg-amber-950/20 dark:text-amber-300">
-                  <Icon name="clock" className="h-3.5 w-3.5 flex-shrink-0" /> Practice payment pending ({profile.pendingPurchases[profile.pendingPurchases.length - 1].referenceCode}) — waiting for confirmation.
+                  <Icon name="clock" className="h-3.5 w-3.5 flex-shrink-0" /> Practice payment pending — waiting for confirmation.
                 </p>
               )}
 
@@ -1376,24 +1376,11 @@ export default function AccountOverlay() {
                   className="mx-auto w-full max-w-[280px] rounded-xl border border-parchment-200 dark:border-navy-700"
                 />
                 <a href={activeMethod.qr} download={activeMethod.id + "-qr.png"} className="mx-auto flex w-fit items-center gap-1.5 rounded-full border border-parchment-200 px-4 py-1.5 text-xs font-semibold text-slate-600 active:bg-parchment dark:border-navy-700 dark:text-slate-300"><Icon name="download" className="h-3.5 w-3.5" /> Save QR (or take a screenshot)</a>
-                <div className="rounded-xl bg-amber-50 p-3 text-center dark:bg-amber-950/30">
-                  <p className="text-xs text-slate-500 dark:text-slate-400">Reference Code — write it in the payment note</p>
-                  <div className="flex items-center justify-center gap-2">
-                    <p className="text-xl font-bold tracking-widest text-navy-900 dark:text-amber-400">{referenceCode}</p>
-                    <button onClick={() => copyText("ref", referenceCode)} className="flex-shrink-0 rounded-full border border-slate-300 px-2.5 py-0.5 text-[11px] font-semibold text-slate-600 active:bg-slate-100 dark:border-navy-700 dark:text-slate-300">{copied === "ref" ? "Copied ✓" : "Copy"}</button>
-                  </div>
-                </div>
-                <p className="text-center text-xs leading-relaxed text-slate-500 dark:text-slate-400">
-                  1. Scan the QR code with your {activeMethod.label} app.<br />
-                  2. Pay ₱{selectedPlan.price} and write your email address + the reference code in the note/message.<br />
-                  3. Tap "I've paid" below.
-                </p>
                 {/* Naka-pin sa baba ng popup: laging kita, hindi na kailangang mag-scroll */}
                 <div
                   className="sticky -bottom-5 -mx-5 -mb-7 border-t border-parchment-200 bg-parchment-50 px-5 pt-3 dark:border-navy-700 dark:bg-navy-800"
                   style={{ paddingBottom: "calc(env(safe-area-inset-bottom) + 12px)" }}
                 >
-                  <p className="mb-2 text-center text-[11px] text-slate-500 dark:text-slate-400">Tap only after you have sent the payment.</p>
                   <button
                     onClick={confirmPaid}
                     disabled={submitting}
@@ -1408,7 +1395,7 @@ export default function AccountOverlay() {
                 <span className="mx-auto flex h-12 w-12 items-center justify-center rounded-full border border-seal text-seal dark:border-gold-400 dark:text-gold-400" aria-hidden><Icon name="clock" className="h-6 w-6" /></span>
                 <p className="font-semibold text-navy-900 dark:text-parchment-50">Your purchase is pending</p>
                 <p className="text-sm text-slate-500 dark:text-slate-400">
-                  It will be confirmed manually within a few hours. Reference code: <span className="font-semibold">{referenceCode}</span>
+                  It will be confirmed manually within a few hours.
                 </p>
                 <button
                   onClick={backToProfile}
@@ -1624,7 +1611,7 @@ function Paywall({ onFree }) {
 
         {pending.length > 0 && (
           <div className="flex items-center justify-center gap-1.5 rounded-xl border border-amber-300 bg-amber-50 p-3 text-center text-sm text-amber-800 dark:border-amber-700 dark:bg-amber-950/30 dark:text-amber-300">
-            <StepIcon name="clock" className="h-4 w-4 flex-shrink-0" /> You have a pending payment ({pending[pending.length - 1].referenceCode}). Please wait for confirmation.
+            <StepIcon name="clock" className="h-4 w-4 flex-shrink-0" /> You have a pending payment. Please wait for confirmation.
           </div>
         )}
 
@@ -1636,7 +1623,7 @@ function Paywall({ onFree }) {
                   <span className="block text-base font-extrabold text-navy-900 dark:text-parchment-50">{plan.label}</span>
                   <span className="mt-1 block text-xs text-slate-600 dark:text-slate-300">{plan.tagline}</span>
                   <span className="mt-1 block text-xs text-slate-600 dark:text-slate-300">Unlocks everything: RA 10863 (all levels) · CDP · TL · PC · TCP + full App Access</span>
-                  <span className="mt-1 flex items-center gap-1 text-xs font-semibold text-gold-600 dark:text-gold-400"><StepIcon name="clock" className="h-3.5 w-3.5" /> Valid for {plan.days} days only</span>
+                  <span className="mt-1 flex items-center gap-1 text-xs font-semibold text-gold-600 dark:text-gold-400"><StepIcon name="clock" className="h-3.5 w-3.5" /> {plan.validity}</span>
                 </span>
                 <span className="text-3xl font-extrabold text-navy-900 dark:text-parchment-50">₱{plan.price}</span>
               </span>
@@ -4391,7 +4378,7 @@ function FeesView() {
 
       {pending.length > 0 && (
         <div className="flex items-start gap-2 rounded-xl border border-amber-300 bg-amber-50 px-4 py-3 text-sm text-amber-800 dark:border-amber-700 dark:bg-amber-950/30 dark:text-amber-300">
-          <NavIcon name="clock" className="mt-0.5 h-4 w-4 flex-shrink-0" /> Payment pending ({pending[pending.length - 1].referenceCode}) — waiting for confirmation.
+          <NavIcon name="clock" className="mt-0.5 h-4 w-4 flex-shrink-0" /> Payment pending — waiting for confirmation.
         </div>
       )}
 
@@ -4410,7 +4397,7 @@ function FeesView() {
             ))}
             <li className="flex items-center gap-1.5"><NavIcon name="check" className="h-3.5 w-3.5 flex-shrink-0 text-verdigris dark:text-verdigris-300" /> Full app access</li>
           </ul>
-          <p className="mt-3 flex items-center gap-1.5 text-xs font-semibold text-gold-600 dark:text-gold-400"><NavIcon name="clock" className="h-3.5 w-3.5" /> Valid for {plan.days} days only</p>
+          <p className="mt-3 flex items-center gap-1.5 text-xs font-semibold text-gold-600 dark:text-gold-400"><NavIcon name="clock" className="h-3.5 w-3.5" /> {plan.validity}</p>
           <button onClick={() => payNow(plan)} className="mt-4 flex min-h-[48px] w-full items-center justify-center rounded-xl bg-navy-900 px-4 py-3 text-sm font-bold text-white active:bg-navy-800 dark:bg-navy-700">
             {user ? (isPaid ? "Renew" : "Pay now") + " · ₱" + plan.price : "Sign in to get started"}
           </button>
@@ -4426,7 +4413,7 @@ function FeesView() {
         </div>
         <ol className="space-y-2 text-sm text-slate-600 dark:text-slate-300">
           <li>1. Tap <b>Pay now</b> above and choose GCash, Maya, or MariBank.</li>
-          <li>2. Scan the QR code and pay the exact price of your plan. Write your <b>email address</b> and the <b>reference code</b> in the payment note.</li>
+          <li>2. Scan the QR code and pay the exact price of your plan. Write your <b>email address</b> in the payment note.</li>
           <li>3. Tap <b>I've paid</b>. Payments are confirmed manually by the admin within a few hours.</li>
         </ol>
       </section>
@@ -5695,11 +5682,7 @@ const SUBJECT_LABELS = {
 
 // Subjects that are temporarily closed while being fixed.
 // To re-open a subject later, just delete its line here.
-const DISABLED_SUBJECTS = {
-  tl: { title: "Under maintenance", message: "This subject is under maintenance. We are currently preparing new practice questions based directly on the 2025–2026 Table of Specifications (TOS), so your review can focus on the topics most likely to be covered in the exam. Please check back soon." },
-  cdp: { title: "Under maintenance", message: "This subject is under maintenance. We are currently preparing new practice questions based directly on the 2025–2026 Table of Specifications (TOS), so your review can focus on the topics most likely to be covered in the exam. Please check back soon." },
-  pc: { title: "Under maintenance", message: "This subject is under maintenance. We are currently preparing new practice questions based directly on the 2025–2026 Table of Specifications (TOS), so your review can focus on the topics most likely to be covered in the exam. Please check back soon." },
-};
+const DISABLED_SUBJECTS = {};
 
 const IconWrench = (p) => (
   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" {...p}>
@@ -5812,7 +5795,7 @@ function SubjectCard({ subjectId, expanded, onToggle, onPlay }) {
   };
 
   return (
-    <div className={`overflow-hidden rounded-lg border border-parchment-200 bg-parchment-50 transition-all dark:border-navy-700 dark:bg-navy-800 ${expanded ? "col-span-2" : ""}`}>
+    <div className={`overflow-hidden rounded-lg border border-parchment-200 bg-parchment-50 transition-all dark:border-navy-700 dark:bg-navy-800 ${expanded || subjectId === "cl" ? "col-span-2" : ""}`}>
       <button onClick={onToggle} className="flex w-full items-center gap-3 p-4 text-left active:bg-parchment dark:active:bg-navy-700/50">
         <ProgressCircle progress={stats.percentAnswered} size={44} strokeWidth={5} color="#22c55e" />
         <div className="min-w-0 flex-1">
@@ -5943,7 +5926,7 @@ export default function QuizHub({ onExit, limited = false }) {
               onSelectTitle={() => setActiveView({ type: "ra10863-titles" })}
             />
             {!limited && <IssuanceQuizCard onOpen={() => setActiveView({ type: "issuance-quiz" })} />}
-            {["tl", "cdp", "pc", "tcp"].map((id) =>
+            {["cl", "tl", "cdp", "pc", "tcp"].map((id) =>
               DISABLED_SUBJECTS[id] ? (
                 <DisabledSubjectCard
                   key={id}
@@ -6201,7 +6184,7 @@ export default function AdminPanel() {
           const info = getSubjectInfo(d, code, now);
           if (info.lifetime) return; // never shorten a legacy lifetime subject
           const base = info.active ? info.expiresAt : now;
-          const end = base + span;
+          const end = plan.until ? Math.max(base, plan.until) : base + span;
           upd["subscriptions." + code] = true;
           upd["subscriptionExpiry." + code] = end;
           subsPatch[code] = true;
@@ -6209,7 +6192,8 @@ export default function AdminPanel() {
         });
 
         const curApp = getAppAccessInfo(d, now);
-        const appExpiresAt = (curApp.active ? curApp.expiresAt : now) + span;
+        const from = curApp.active ? curApp.expiresAt : now;
+        const appExpiresAt = plan.until ? Math.max(from, plan.until) : from + span;
         upd.appAccess = { plan: p.plan, expiresAt: appExpiresAt };
         upd.appAccessHistory = arrayUnion({ plan: p.plan, price: 0, referenceCode: p.referenceCode, method: "practice-purchase", approvedAt: now, expiresAt: appExpiresAt, days });
 
@@ -6297,6 +6281,7 @@ export default function AdminPanel() {
   // now, replacing any remaining time (does not stack). Legacy lifetime subjects
   // are left untouched.
   const restartAccess = async (u) => {
+    if (u.appAccess?.plan === "EXAM2027") { alert("Exam Pass ito, hindi puwedeng i-restart."); return; }
     if (!window.confirm("Restart " + (u.fullName || u.email) + " to a fresh " + PROMO_PLAN.days + " days? Any remaining time will be replaced, not added to.")) return;
     await txn(u.uid + ":acc", u, (d) => {
       const now = serverNow();
@@ -6342,7 +6327,7 @@ export default function AdminPanel() {
       const fresh = await loadUsers();
       const now = serverNow();
       const expiresAt = now + PROMO_PLAN.days * DAY_MS;
-      const eligible = fresh.filter((u) => !u.isAdmin && getAppAccessInfo(u, now).active);
+      const eligible = fresh.filter((u) => !u.isAdmin && u.appAccess?.plan !== "EXAM2027" && getAppAccessInfo(u, now).active);
 
       if (eligible.length === 0) {
         alert("Walang currently-paid user na ire-restart.");
@@ -6507,11 +6492,11 @@ export default function AdminPanel() {
     const mismatch = !!planDef && p.price !== planDef.price;
     const copyRef = async () => {
       try {
-        await navigator.clipboard.writeText(p.referenceCode);
+        await navigator.clipboard.writeText(u.email);
         setCopiedRef(p.referenceCode);
         setTimeout(() => setCopiedRef(""), 1200);
       } catch (_) {
-        window.prompt("Copy this:", p.referenceCode);
+        window.prompt("Copy this:", u.email);
       }
     };
     const warn = "rounded-full bg-red-100 px-2 py-0.5 text-[11px] font-semibold text-red-700 dark:bg-red-900/30 dark:text-red-300";
@@ -6528,8 +6513,7 @@ export default function AdminPanel() {
           {ALL_PLAN_LABELS[p.plan] || p.plan} · ₱{p.price} · {METHOD_LABELS[p.method] || p.method}
         </p>
         <div className="mt-0.5 flex flex-wrap items-center gap-x-2 gap-y-1 text-xs text-slate-500 dark:text-slate-400">
-          <span>Ref: <span className="font-semibold">{p.referenceCode}</span></span>
-          <button onClick={copyRef} className="rounded-full border border-slate-300 px-2 py-0.5 text-[11px] font-semibold text-slate-600 active:bg-slate-100 dark:border-slate-600 dark:text-slate-300">{copiedRef === p.referenceCode ? "Copied ✓" : "Copy"}</button>
+          <button onClick={copyRef} className="rounded-full border border-slate-300 px-2 py-0.5 text-[11px] font-semibold text-slate-600 active:bg-slate-100 dark:border-slate-600 dark:text-slate-300">{copiedRef === p.referenceCode ? "Copied ✓" : "Copy email"}</button>
           <span>· {formatDateTime(p.requestedAt)}</span>
         </div>
         <div className="mt-1.5 flex flex-wrap gap-1.5">
@@ -6552,7 +6536,7 @@ export default function AdminPanel() {
       <div>
         <h1 className="text-2xl font-bold text-navy-900 dark:text-slate-50">👑 Admin Panel</h1>
         <p className="text-sm text-slate-500 dark:text-slate-400">
-          All Access plans ({PLANS.map((pl) => "₱" + pl.price + "/" + pl.days + "d").join(" · ")}) — grant months, restart to {PROMO_PLAN.days} days, or approve pending payments below.
+          All Access plans ({PLANS.map((pl) => "₱" + pl.price + " (" + pl.validity + ")").join(" · ")}) — grant months, restart to {PROMO_PLAN.days} days, or approve pending payments below.
         </p>
       </div>
 
@@ -10389,76 +10373,48 @@ export const SUBJECT_LABELS = {
 // Lahat ng plan ay nag-a-unlock ng lahat; haba at presyo lang ang magkaiba.
 const ALL_SUBJECTS = ["CL", "TL", "CDP", "PC", "TCP"];
 
-// >>> SWITCH: true = Christmas promo LANG ang makikita.
-// >>> Sa susunod na taon: gawing false para bumalik ang 50/1mo at 150/3mo.
-export const XMAS_PROMO_ACTIVE = true;
+// Katapusan ng exam day 2: Nov 17, 2027, 11:59 PM (PH time)
+export const EXAM_END = Date.parse("2027-11-17T23:59:59+08:00");
 
-export const PLAN_XMAS = {
-  id: "XMAS100",
+export const PLAN_EXAM = {
+  id: "EXAM2027",
   kind: "promo",
-  label: "Christmas Promo · All Access",
-  tagline: "🎄 Everything unlocked for 6 months.",
-  price: 100,
-  days: 180,
+  label: "CuBLE 2027 Early Bird · All Access",
+  tagline: "Everything unlocked until exam day.",
+  validity: "Valid hanggang Nov 17, 2027 (exam day)",
+  price: 149,
+  until: EXAM_END,
+  get days() { return Math.max(0, Math.ceil((EXAM_END - Date.now()) / 86400000)); },
   months: 0,
   subjects: ALL_SUBJECTS,
 };
 
-// Lumang Christmas plan (99 / 90 days). Naka-hide; para lang sa lumang pending requests.
-export const PLAN_XMAS99 = {
-  id: "XMAS99",
-  kind: "promo",
-  label: "Christmas Promo · All Access",
-  tagline: "🎄 Everything unlocked for 3 months.",
-  price: 99,
-  days: 90,
-  months: 0,
-  subjects: ALL_SUBJECTS,
-};
-
-// HINDI BINURA — naka-hide lang habang XMAS_PROMO_ACTIVE = true.
 export const PLAN_1M = {
   id: "ALL1M",
   kind: "promo",
   label: "All Access · 1 Month",
   tagline: "Everything unlocked for 30 days.",
+  validity: "Valid for 30 days",
   price: 50,
   days: 30,
   months: 0,
   subjects: ALL_SUBJECTS,
 };
 
-export const PLAN_3M = {
-  id: "ALL3M",
-  kind: "promo",
-  label: "All Access · 3 Months",
-  tagline: "Everything unlocked for 90 days.",
-  price: 150,
-  days: 90,
-  months: 0,
-  subjects: ALL_SUBJECTS,
-};
+// Nakatago: para lang ma-approve pa ang mga lumang pending request.
+const oldPlan = (id, price, days) => ({ id, kind: "promo", label: "Old plan", price, days, months: 0, subjects: ALL_SUBJECTS });
+export const PLAN_3M = oldPlan("ALL3M", 150, 90);
+export const ALL_PLANS = [PLAN_EXAM, PLAN_1M, PLAN_3M, oldPlan("XMAS100", 100, 180), oldPlan("XMAS99", 99, 90)];
 
-// Lahat ng plan (para sa admin lookup ng lumang pending requests).
-export const ALL_PLANS = [PLAN_XMAS, PLAN_XMAS99, PLAN_1M, PLAN_3M];
+// Ito lang ang nakikita ng users.
+export const PLANS = Date.now() < EXAM_END ? [PLAN_EXAM, PLAN_1M] : [PLAN_1M];
 
-// Ito lang ang NAKIKITA ng users sa listahan.
-export const PLANS = XMAS_PROMO_ACTIVE ? [PLAN_XMAS] : [PLAN_1M, PLAN_3M];
-
-// Older app builds saved purchases under the id "PROMO". Those pending
-// requests can still be approved: they are treated as the 3-month plan
-// (the Admin Panel shows a price warning if the amount paid is different).
 export const LEGACY_PROMO_ID = "PROMO";
-
 export function getPlanById(id) {
   if (id === LEGACY_PROMO_ID) return PLAN_3M;
   return ALL_PLANS.find((p) => p.id === id) || null;
 }
-
-// Default plan for the admin Restart buttons = the 3-month plan.
-export const PROMO_PLAN = PLAN_3M;
-
-// Lowest price, for short "from ₱X" button labels.
+export const PROMO_PLAN = PLAN_1M;
 export const FROM_PRICE = Math.min(...PLANS.map((p) => p.price));
 
 export const PAYMENT_METHODS = [
@@ -11853,7 +11809,7 @@ export const LEGAL_SECTIONS = [
           "Device limit. One account can be signed in on up to 2 devices at a time.",
           "No copying or scraping. Do not copy, redistribute, resell or scrape the app's explanations, quizzes or other compiled content.",
           "Trial and plans. New accounts get a free trial. After that, access is time-limited and depends on the plan you pay for. Prices, plans and what each plan includes may change.",
-          "Manual payments. Payments are confirmed manually by the admin, so unlocking access may take some time. Keep your reference code until your access is confirmed.",
+          "Manual payments. Payments are confirmed manually by the admin, so unlocking access may take some time. Keep your payment receipt until your access is confirmed.",
           "Service provided \"as is\". We try to keep the app accurate and available, but we make no warranty that it is error-free, uninterrupted or fit for any particular purpose.",
           "Limit of liability. To the extent allowed by law, the developer is not liable for any loss or damage arising from your use of, or reliance on, the app or its content, including AI-generated content.",
           "Misuse. We may suspend or remove access for abuse, sharing, or attempts to bypass the trial, device limit or payment checks.",
