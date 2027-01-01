@@ -59,7 +59,7 @@ function Section({ section, open, onToggle }) {
   );
 }
 
-export function LegalContent({ defaultOpen = ["ai"] }) {
+export function LegalContent({ defaultOpen = [] }) {
   const [openIds, setOpenIds] = useState(() => new Set(defaultOpen));
   const toggle = (id) =>
     setOpenIds((prev) => {
@@ -203,12 +203,7 @@ export function LegalGate() {
           {KEY_POINTS.map((k, i) => (
             <div
               key={i}
-              className={
-                "rounded-2xl border p-4 shadow-card " +
-                (i === 0
-                  ? "border-amber-300 bg-amber-50 dark:border-amber-700 dark:bg-amber-950/30"
-                  : "border-slate-200 bg-white dark:border-slate-700 dark:bg-slate-900")
-              }
+              className="rounded-2xl border border-slate-200 bg-white p-4 shadow-card dark:border-slate-700 dark:bg-slate-900"
             >
               <p className="flex items-center gap-2 text-sm font-bold text-slate-800 dark:text-slate-100">
                 <span className="text-xl" aria-hidden>{k.icon}</span>{k.title}

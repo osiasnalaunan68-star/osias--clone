@@ -192,7 +192,7 @@ function getAll() {
 function toSummary(i) {
   return {
     id: i.id, type: i.type, number: i.number, label: i.label, year: i.year,
-    title: i.title, subject: i.subject, status: i.status, keywords: i.keywords,
+    title: i.title, subject: i.subject, headings: i.sections.map((s) => s.heading).filter(Boolean), status: i.status, keywords: i.keywords,
     paragraphCount: i.paragraphCount, aiCount: i.aiCount,
     hasAi: i.aiCount > 0 || !!i.ai, source: i.source,
   };

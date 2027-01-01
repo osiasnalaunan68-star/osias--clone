@@ -67,7 +67,7 @@ export function IssuanceSidebar({ kind, selectedId, onSelect }) {
   const filtered = useMemo(() => {
     const s = q.trim().toLowerCase();
     if (!s) return items;
-    return items.filter((i) => `${i.label} ${i.title} ${i.subject} ${i.keywords.join(" ")}`.toLowerCase().includes(s));
+    return items.filter((i) => [i.label, i.title, ...i.headings].join("\n").toLowerCase().includes(s));
   }, [items, q]);
 
   const groups = useMemo(() => {
@@ -87,7 +87,7 @@ export function IssuanceSidebar({ kind, selectedId, onSelect }) {
         <input
           value={q}
           onChange={(e) => setQ(e.target.value)}
-          placeholder={`Search ${meta?.label || ""} (number, title, topic)`}
+          placeholder={`Search ${meta?.label || ""} (number, title, section)`}
           style={{ fontSize: "16px" }}
           className="min-w-0 flex-1 border-none bg-transparent py-2 text-navy-900 placeholder:text-slate-400 focus:outline-none dark:text-parchment-50"
         />
@@ -439,7 +439,7 @@ export function IssuanceReader({ kind, issuanceId, mode, fontScale, focusMode, o
             <section key={sec.id} className="mb-6">
               {sec.heading && (
                 <div className="flex items-start gap-2">
-                  <h2 className="flex-1 font-serif font-bold text-navy-900 dark:text-parchment-50" style={{ fontSize: `${1.3 * fontScale}rem` }}>{sec.heading}</h2>
+                  <h2 className="flex-1 font-serif font-bold text-navy-900 dark:text-parchment-50" style={{ fontSize: "1.3rem" }}>{sec.heading}</h2>
                   {secAi}
                 </div>
               )}

@@ -18,7 +18,16 @@ const LAST_UID_KEY = "cuble_lastUid";
 // kinukuha pa niya mula sa indexedDB ang totoong naka-save na session — kahit may totoong
 // naka-login na account. Kung may alam tayong dating naka-login (LAST_UID_KEY), huwag agad
 // tanggapin ang unang "null": hintayin ang GRACE_MS na ito baka may susunod pang balita.
-const AUTH_FLASH_GRACE_MS = 1500;
+const AUTH_FLASH_GRACE_MS = 5000;
+
+function readSavedSession() {
+  try {
+    const uid = localStorage.getItem(LAST_UID_KEY);
+    const p = uid && JSON.parse(localStorage.getItem(PROFILE_CACHE_KEY + uid));
+    if (!p) return null;
+    return { user: { uid, email: p.email, displayName: p.displayName, photoURL: p.photoURL, pending: true }, profile: p };
+  } catch (_) { return null; }
+}
 
 function readLocalLegal(uid) {
   if (!uid) return null;
@@ -52,9 +61,10 @@ function guessDeviceLabel() {
 const AuthCtx = createContext(null);
 
 export function AuthProvider({ children }) {
-  const [user, setUser] = useState(null);
-  const [profile, setProfile] = useState(null);
-  const [loading, setLoading] = useState(true);
+  const [saved] = useState(readSavedSession);
+  const [user, setUser] = useState(saved ? saved.user : null);
+  const [profile, setProfile] = useState(saved ? saved.profile : null);
+  const [loading, setLoading] = useState(!saved);
   const [needsFullName, setNeedsFullName] = useState(false);
   const [deviceLimitReached, setDeviceLimitReached] = useState(false);
   const [overlayOpen, setOverlayOpen] = useState(() => localStorage.getItem(PENDING_SIGNIN_KEY) === "1");
@@ -69,7 +79,7 @@ export function AuthProvider({ children }) {
   const [tick, setTick] = useState(0);
   const [intentPlanId, setIntentPlanId] = useState(null);
   const initDoneFor = useRef(null);
-  const uid = user ? user.uid : null;
+  const uid = user && !user.pending ? user.uid : null;
 
   useEffect(() => {
     if (!uid) {
@@ -85,6 +95,9 @@ export function AuthProvider({ children }) {
       (snap) => {
         if (!snap.exists()) return;
         setServerData(snap.data());
+        if (!snap.metadata.fromCache && !snap.metadata.hasPendingWrites) {
+          try { localStorage.setItem(PROFILE_CACHE_KEY + uid, JSON.stringify(snap.data())); } catch (_) {}
+        }
         // Hintayin ang totoong datos ng server (hindi cache) bago gumawa ng trial.
         if (snap.metadata.fromCache || snap.metadata.hasPendingWrites || initDoneFor.current === uid) return;
         initDoneFor.current = uid;
@@ -165,13 +178,15 @@ export function AuthProvider({ children }) {
     return { ...profile, ...pick };
   }, [profile, serverData]);
 
-  const access = getAccess(mergedProfile, { clockReady });
+  const rawAccess = getAccess(mergedProfile, { clockReady });
+  const unconfirmed = !!user && (user.pending || !clockReady);
+  const access = unconfirmed && rawAccess.state === "expired" ? { ...rawAccess, state: "loading" } : rawAccess;
 
   // ── Privacy Notice / Terms acceptance ───────────────────────────────
   // Accepted version is kept in Firestore (users/{uid}.legalAccepted) AND in localStorage,
   // so an offline user is not asked again and a changed LEGAL_VERSION asks everyone once more.
   const [legalTick, setLegalTick] = useState(0);
-  const localLegal = useMemo(() => readLocalLegal(uid), [uid, legalTick]);
+  const localLegal = useMemo(() => readLocalLegal(user && user.uid), [user, legalTick]);
   const legalCandidates = [serverData && serverData.legalAccepted, mergedProfile && mergedProfile.legalAccepted, localLegal].filter(Boolean);
   const legalAccepted = legalCandidates.find((r) => r.version === LEGAL_VERSION) || legalCandidates[0] || null;
   const needsLegal = !!user && !!mergedProfile && !(legalAccepted && legalAccepted.version === LEGAL_VERSION);
@@ -247,7 +262,7 @@ export function AuthProvider({ children }) {
   }, [currentDeviceId]);
 
   useEffect(() => {
-    const loadGuard = setTimeout(() => setLoading(false), 8000);
+    const loadGuard = setTimeout(() => { if (!localStorage.getItem(LAST_UID_KEY)) setLoading(false); }, 8000);
     let settled = false; // naka-commit na ba tayo sa isang totoong auth state?
     let graceTimer = null;
 
@@ -367,7 +382,12 @@ export function AuthProvider({ children }) {
     }
   }, []);
 
-  const signOutUser = useCallback(() => signOut(auth), []);
+  const signOutUser = useCallback(() => {
+    try { localStorage.removeItem(LAST_UID_KEY); } catch (_) {}
+    setUser(null);
+    setProfile(null);
+    return signOut(auth);
+  }, []);
 
   const completeFullName = useCallback(async (fullName) => {
     if (!user) return;
@@ -395,7 +415,7 @@ export function AuthProvider({ children }) {
     setProfile((p) => ({ ...p, devices: updated }));
 
     if (deviceId === currentDeviceId) {
-      await signOut(auth);
+      await signOutUser();
       return;
     }
     if (deviceLimitReached) {

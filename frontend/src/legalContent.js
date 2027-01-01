@@ -59,7 +59,6 @@ export const LEGAL_SECTIONS = [
     id: "ai",
     icon: "🤖",
     title: "AI-generated content: use at your own risk",
-    tone: "warn",
     blocks: [
       { type: "p", text: "The Osias 6.7 explanations, summaries and some quiz material in this app were generated with the help of artificial intelligence. AI can be wrong, incomplete or out of date, and it can misread or oversimplify a legal provision." },
       {

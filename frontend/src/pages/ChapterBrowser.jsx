@@ -414,16 +414,17 @@ function ReadingNodeRenderer({ node, level = 0, fontScale, expandedSet = new Set
   }, [scrollToId, node.id]);
 
   const headingSize = node.node_type === "chapter" ? 1.6 : node.node_type === "section" ? 1.3 : 1;
+  const headingScale = node.node_type === "chapter" || node.node_type === "section" ? 1 : fontScale;
   return (
     <div ref={nodeRef} style={{ marginLeft: `${Math.min(level, 4) * 0.6}rem` }} className="my-5 rounded-lg transition-colors">
-      <div className={`font-serif ${READING_TYPE_STYLES[node.node_type] || "text-navy-900 dark:text-slate-200"}`} style={{ fontSize: `${headingSize * fontScale}rem` }}>
+      <div className={`font-serif ${READING_TYPE_STYLES[node.node_type] || "text-navy-900 dark:text-slate-200"}`} style={{ fontSize: `${headingSize * headingScale}rem` }}>
         {node.node_type === "section" && `Section ${node.node_number}. `}
         {node.node_type === "chapter" && `Chapter ${node.node_number}. `}
         {node.title || node.node_number}
         {notes.length > 0 && <span className="ml-1 inline-block align-middle text-sky-500 dark:text-sky-400" title="Has notes"><NavIcon name="note" className="h-3.5 w-3.5" /></span>}
         {aiEntry && <span className="ml-1 inline-block align-middle text-seal dark:text-gold-400" title="AI explanation available"><NavIcon name="spark" className="h-3.5 w-3.5" /></span>}
       </div>
-      {node.content && <HighlightableContent nodeId={node.id} content={node.content} highlights={highlights} addHighlight={addHighlight} removeHighlight={removeHighlight} armed={true} className="select-text font-serif leading-loose text-navy-900 dark:text-slate-300" />}
+      {node.content && <div style={{ fontSize: `${fontScale}rem` }}><HighlightableContent nodeId={node.id} content={node.content} highlights={highlights} addHighlight={addHighlight} removeHighlight={removeHighlight} armed={true} className="select-text font-serif leading-loose text-navy-900 dark:text-slate-300" /></div>}
       {node.content && (
         <div className="mt-2 flex flex-wrap items-center gap-2 font-sans">
           <button onClick={() => setNotesOpen((v) => !v)} className={`flex min-h-[36px] items-center gap-1.5 rounded-lg border px-3 py-1 text-sm font-medium transition-colors ${notesOpen ? "border-sky-400 bg-sky-100 text-sky-800 dark:border-sky-600 dark:bg-sky-900/40 dark:text-sky-300" : "border-sky-200 bg-sky-50 text-sky-700 active:bg-sky-100 dark:border-sky-700 dark:bg-sky-950/30 dark:text-sky-400 dark:active:bg-sky-950/50"}`}>
@@ -653,7 +654,7 @@ function SidebarSearch({ onOpen, children }) {
         <input
           value={q}
           onChange={(e) => setQ(e.target.value)}
-          placeholder="Search RA 10863 (section, keyword)"
+          placeholder="Search section no. or title"
           style={{ fontSize: "16px" }}
           className="min-w-0 flex-1 border-none bg-transparent py-2 text-navy-900 placeholder:text-slate-400 focus:outline-none dark:text-parchment-50"
         />
@@ -713,7 +714,7 @@ const TUTORIAL_STEPS = [
   { icon: "🖍️", title: "Highlights", body: "Long-press any text, then tap Highlight. Works in both Study and Reading mode, and is saved automatically — even offline." },
   { icon: "📝", title: "Notes", body: "Tap \"Add Note\" under any section to write your own explanation. Edit or delete your notes anytime." },
   { icon: "🤖", title: "Ask AI", body: "Tap Ask AI under any section for an instant offline explanation from Osias 6.7 — or hand off to Meta AI, ChatGPT, or Gemini with one tap." },
-  { icon: "🔍", title: "Search", body: "Open the menu (☰) and use the search box at the top. Try a section number like \"102\", or a keyword like \"smuggling\"." },
+  { icon: "🔍", title: "Search", body: "Open the menu (☰) and use the search box at the top. Try a section number like \"102\", or words from a section title." },
   { icon: "⏱️", title: "Resume Reading", body: "Close the app anytime — a \"Continue where you left off\" card will bring you right back to your spot." },
   { icon: "⚙️", title: "Settings", body: "Switch Dark Mode on or off, and replay this tour anytime from the Settings screen." },
 ];

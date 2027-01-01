@@ -293,61 +293,49 @@ function buildExcerpt(content, tokens, radius = 90) {
 }
 
 export async function search(queryText, filter = 'all', limit = 50) {
-  const trimmedQuery = queryText.trim();
-  const tokens = trimmedQuery.split(/\s+/).filter(t => t.length > 0);
-  if (!tokens.length) return [];
-
-  const likeConditions = tokens.map(() =>
-    '(n.node_number LIKE ? OR n.title LIKE ? OR n.content LIKE ?)'
-  ).join(' OR ');
-
-  const likeParams = [];
-  for (const token of tokens) {
-    const like = `%${token}%`;
-    likeParams.push(like, like, like);
-  }
-
-  let sql = `
-    SELECT
-      n.id AS node_id,
-      n.node_type,
-      n.node_number,
-      n.title,
-      n.content,
-      t_parent.node_number AS title_number,
-      t_parent.title AS title_title,
-      ch_parent.node_number AS chapter_number,
-      ch_parent.title AS chapter_title
+  const q = queryText.trim().toLowerCase().replace(/\s+/g, ' ');
+  if (!q) return [];
+  const rows = await query(`
+    SELECT n.id AS node_id, n.node_type, n.node_number, n.title,
+      CASE n.node_type
+        WHEN 'chapter' THEN n.node_number
+        WHEN 'title' THEN (SELECT c.node_number FROM legal_nodes c WHERE c.parent_id = n.id AND c.node_type = 'chapter' ORDER BY CAST(c.node_number AS INTEGER) LIMIT 1)
+        ELSE CASE WHEN p.node_type = 'chapter' THEN p.node_number END
+      END AS chapter_number,
+      CASE n.node_type
+        WHEN 'title' THEN n.node_number
+        WHEN 'chapter' THEN p.node_number
+        ELSE g.node_number
+      END AS title_number
     FROM legal_nodes n
-    LEFT JOIN legal_nodes ch_parent ON ch_parent.id = n.parent_id AND ch_parent.node_type = 'chapter'
-    LEFT JOIN legal_nodes t_parent ON t_parent.id = ch_parent.parent_id AND t_parent.node_type = 'title'
-    WHERE ${likeConditions}
-  `;
-
-  if (filter !== 'all') {
-    sql += " AND n.node_type = ?";
-    likeParams.push(filter);
+    LEFT JOIN legal_nodes p ON p.id = n.parent_id
+    LEFT JOIN legal_nodes g ON g.id = p.parent_id
+    WHERE n.node_type IN ('title', 'chapter', 'section')
+    ORDER BY CAST(n.node_number AS INTEGER)
+  `);
+  const sec = q.match(/^(?:sec(?:tion)?\.? ?)?(\d+[a-z]?)$/); // "102", "sec 102"
+  const head = q.match(/^(title|chapter) ([ivxl]+|\d+)$/); // "title ii", "chapter 3"
+  const words = q.split(' ');
+  const toNum = (s) => (/^\d+$/.test(s) ? Number(s) : romanToInt(s));
+  const hits = [];
+  for (const row of rows) {
+    if (filter !== 'all' && row.node_type !== filter) continue;
+    const num = String(row.node_number ?? '').toLowerCase();
+    const name = String(row.title ?? '').toLowerCase();
+    let match, exact;
+    if (sec) {
+      match = row.node_type === 'section' && num.startsWith(sec[1]);
+      exact = num === sec[1];
+    } else if (head) {
+      match = exact = row.node_type === head[1] && toNum(num) === toNum(head[2]);
+    } else {
+      match = words.every((w) => name.includes(w));
+      exact = name === q;
+    }
+    if (match) hits.push({ ...row, excerpt: '', exact_match: exact ? 1 : 0 });
   }
-
-  sql += " ORDER BY n.node_type, CAST(n.node_number AS INTEGER)";
-
-  const rows = await query(sql, likeParams);
-  const lowerQuery = trimmedQuery.toLowerCase();
-
-  const withMeta = rows.map((row) => {
-    const haystacks = [row.node_number, row.title, row.content]
-      .filter(Boolean)
-      .map((s) => String(s).toLowerCase());
-    const exact_match = haystacks.some((h) => h.includes(lowerQuery)) ? 1 : 0;
-    return {
-      ...row,
-      excerpt: buildExcerpt(row.content || '', tokens),
-      exact_match,
-    };
-  });
-
-  withMeta.sort((a, b) => b.exact_match - a.exact_match);
-  return withMeta.slice(0, limit);
+  hits.sort((a, b) => b.exact_match - a.exact_match);
+  return hits.slice(0, limit);
 }
 
 export async function getChapterForNode(nodeId) {
